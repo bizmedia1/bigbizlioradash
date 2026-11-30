@@ -1,0 +1,17 @@
+{
+  "transactions": [
+    {
+      "id": "TXN-E0D2AE8830AEC53BA56D16D5",
+      "paymentId": "PAY-PAGA-1d21642c0561b50f8e3a6329",
+      "customerName": "Inioluwa Akinola",
+      "email": "inibabyg@gmail.com",
+      "amount": 9500,
+      "method": "paga",
+      "reference": "lp_1796053374071_e939057ced",
+      "type": "credit",
+      "status": "successful",
+      "description": "MOVANTRA Paga payment",
+      "createdAt": "2026-11-30T15:44:16.101Z"
+    }
+  ]
+}
