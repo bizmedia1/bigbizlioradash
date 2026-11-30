@@ -18,5 +18,15 @@
     "passwordHash": "96be1ff40830655502c9ee5e7566ec9baa925dfd8447d76f742cf2c0093effa6089c1a25a889e99875c8751b07335b5d4831e50f019c67c129d6178935d9b3e1",
     "profileImage": "",
     "createdAt": "2026-11-30T15:29:25.341Z"
+  },
+  "inibabyg@gmail.com": {
+    "fullName": "Inioluwa Akinola",
+    "email": "inibabyg@gmail.com",
+    "country": "NG",
+    "phone": "08136060047",
+    "passwordSalt": "8b2e9df5a09a547941d071eca8191221",
+    "passwordHash": "a5dc042839eac1cfefa6b551c51d390367bb72c50c9bda72fddbb8b342e5a56f28f1ec066db21f84f969716c9743c01d04edc7eb6ccfe7d4e737df2aa05691b8",
+    "profileImage": "",
+    "createdAt": "2026-11-30T15:35:13.627Z"
   }
 }
