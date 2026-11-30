@@ -1,0 +1,60 @@
+{
+  "email": "inibaby@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 76850,
+    "video": 38545.8,
+    "total": 115395.8
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1796139086850",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T15:33:39.645Z"
+    },
+    {
+      "id": "bokku:d7a85e10-634f-4e07-908b-9716f9f13a79",
+      "type": "video",
+      "amount": 7765.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T15:33:39.645Z"
+    },
+    {
+      "id": "sun-king:da60c3d4-fb76-46c9-a727-c5d56d87b6b5",
+      "type": "video",
+      "amount": 9363.48,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T15:33:39.645Z"
+    },
+    {
+      "id": "moniepoint:34cb8e8b-8635-41ae-99e8-1368d29cef9d",
+      "type": "video",
+      "amount": 6956.82,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T15:33:39.645Z"
+    },
+    {
+      "id": "opay:aac48908-5ae2-4f8f-9321-e973fe41638c",
+      "type": "video",
+      "amount": 6690.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T15:33:39.645Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 7769.62,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T15:33:39.645Z"
+    }
+  ],
+  "updatedAt": "2026-11-30T15:33:39.645Z"
+}
