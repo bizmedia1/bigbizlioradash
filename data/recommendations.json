@@ -52,5 +52,23 @@
     ],
     "reward": 5050,
     "updatedAt": "2026-11-26T07:29:03.389Z"
+  },
+  "creator-1": {
+    "creatorId": "creator-1",
+    "creatorName": "Mr Babs",
+    "products": [
+      {
+        "name": "VEGETABLE OIL",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-1-df7cf21b-f1cd-4d94-99a0-5c0159cb779a-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-df7cf21b-f1cd-4d94-99a0-5c0159cb779a-product-1.jpg"
+      },
+      {
+        "name": "CHOCO SPREAD",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-1-df7cf21b-f1cd-4d94-99a0-5c0159cb779a-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-df7cf21b-f1cd-4d94-99a0-5c0159cb779a-product-2.jpg"
+      }
+    ],
+    "reward": 4750,
+    "updatedAt": "2026-11-30T08:54:42.486Z"
   }
 }
