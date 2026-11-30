@@ -70,5 +70,23 @@
     ],
     "reward": 4750,
     "updatedAt": "2026-11-30T08:54:42.486Z"
+  },
+  "creator-2": {
+    "creatorId": "creator-2",
+    "creatorName": "Purple Speedy",
+    "products": [
+      {
+        "name": "DANGOTE SUGAR",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-2-bb6a51a7-3132-4e27-b20c-db83230a2556-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-2-bb6a51a7-3132-4e27-b20c-db83230a2556-product-1.jpg"
+      },
+      {
+        "name": "DANGOTE CEMENT",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-2-bb6a51a7-3132-4e27-b20c-db83230a2556-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-2-bb6a51a7-3132-4e27-b20c-db83230a2556-product-2.jpg"
+      }
+    ],
+    "reward": 76850,
+    "updatedAt": "2026-11-30T15:31:46.799Z"
   }
 }
