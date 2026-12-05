@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 93568,
-    "video": 5986.36,
-    "total": 99554.36
+    "video": 23170.36,
+    "total": 116738.36
   },
   "transactions": [
     {
@@ -54,7 +54,23 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-05T20:44:15.548Z"
+    },
+    {
+      "id": "access-bank:a7b21041-f6eb-4efe-9523-e86fe8d4e1b3",
+      "type": "video",
+      "amount": 8318.37,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:46:31.060Z"
+    },
+    {
+      "id": "palmpay:55fbf9c1-c1d9-466a-9c87-0aac3aed76dc",
+      "type": "video",
+      "amount": 8865.63,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:46:31.060Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:44:15.548Z"
+  "updatedAt": "2026-12-05T20:46:31.060Z"
 }
