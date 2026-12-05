@@ -118,5 +118,15 @@
     "passwordHash": "c6ca81eb74d332f5792444d1a0d5397c50cddd0aa2e9e7e133b7aa2283107f26a179dcf6e8980fd7626c10e220a5912979d9dd56128fe15ef348732512b90288",
     "profileImage": "",
     "createdAt": "2026-12-05T20:26:24.259Z"
+  },
+  "danielomoyele00@gmail.com": {
+    "fullName": "Daniel Omoyele",
+    "email": "danielomoyele00@gmail.com",
+    "country": "NG",
+    "phone": "09133195622",
+    "passwordSalt": "5bbf10de5650ef26efe92ac392ec4de7",
+    "passwordHash": "13e7e17e51f716d665409e0fd026c058e14fed1480c7fa989316c0ad889289794a417a67e2ece4e437c81085eee9df6e7dc92f211a2fab5fb93644782bbdba1f",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:30:35.798Z"
   }
 }
