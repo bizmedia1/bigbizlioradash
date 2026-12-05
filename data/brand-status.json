@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "55fbf9c1-c1d9-466a-9c87-0aac3aed76dc",
+      "brandId": "palmpay",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/bv5M5z7D/IMG-5324.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-05T20:28:37.041Z"
+    },
+    {
       "id": "770d3ba4-8e13-478d-8d8b-88b144fbca06",
       "brandId": "moniepoint",
       "mediaType": "image",
