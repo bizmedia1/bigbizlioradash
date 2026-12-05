@@ -74,15 +74,6 @@
       "createdAt": "2026-11-26T07:44:46.760Z"
     },
     {
-      "id": "aac48908-5ae2-4f8f-9321-e973fe41638c",
-      "brandId": "opay",
-      "mediaType": "image",
-      "mediaUrl": "https://i.postimg.cc/kMp2PQ2w/f692231702deaeec08c5b21598142b65.jpg",
-      "caption": "Bank with us",
-      "active": true,
-      "createdAt": "2026-11-26T07:43:43.786Z"
-    },
-    {
       "id": "c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
       "brandId": "chowdeck",
       "mediaType": "image",
