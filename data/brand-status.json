@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "brandId": "indomie",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/9Q36mF0f/IMG-3612.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-05T20:23:12.086Z"
+    },
+    {
       "id": "f686803d-24ad-4b4a-ae4f-3f2a0d995821",
       "brandId": "sun-king",
       "mediaType": "image",
