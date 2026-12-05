@@ -108,5 +108,15 @@
     "passwordHash": "1a8a4c70c3dcad369035dce9eefae90a0e4d2cf7b39ca347e38d53d8709a284a149dab8f2354d864bf12096fc3095a38652275bc828e30e1c2647fa32d6f9932",
     "profileImage": "",
     "createdAt": "2026-12-05T20:17:19.076Z"
+  },
+  "victoradeyeye406@gmail.com": {
+    "fullName": "Oyeniran Opeyemi",
+    "email": "victoradeyeye406@gmail.com",
+    "country": "NG",
+    "phone": "08056201223",
+    "passwordSalt": "3fa6a5e3313e7f994957e90ef8b6462f",
+    "passwordHash": "c6ca81eb74d332f5792444d1a0d5397c50cddd0aa2e9e7e133b7aa2283107f26a179dcf6e8980fd7626c10e220a5912979d9dd56128fe15ef348732512b90288",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:26:24.259Z"
   }
 }
