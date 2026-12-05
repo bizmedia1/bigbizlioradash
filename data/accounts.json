@@ -98,5 +98,15 @@
     "passwordHash": "13f21070458102562d6dab59aa6beeae9cf36ccb4c2b6c724adc33716e14f21d1ebb1d963a92b23f9f1ea3f7955fa26c081a363182568573a00c075cea9e14ea",
     "profileImage": "",
     "createdAt": "2026-12-05T20:14:28.537Z"
+  },
+  "oliverdaniel7299@gmail.com": {
+    "fullName": "Oliver Daniel",
+    "email": "oliverdaniel7299@gmail.com",
+    "country": "NG",
+    "phone": "08024900232",
+    "passwordSalt": "ce8ff13804ad7ace25088c796a7166f1",
+    "passwordHash": "1a8a4c70c3dcad369035dce9eefae90a0e4d2cf7b39ca347e38d53d8709a284a149dab8f2354d864bf12096fc3095a38652275bc828e30e1c2647fa32d6f9932",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:17:19.076Z"
   }
 }
