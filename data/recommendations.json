@@ -52,5 +52,23 @@
     ],
     "reward": 3780,
     "updatedAt": "2026-12-05T20:13:11.787Z"
+  },
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "200X EDITION",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-4-47aae6e4-b3b4-4ed5-b596-eedc990120cb-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-47aae6e4-b3b4-4ed5-b596-eedc990120cb-product-1.jpg"
+      },
+      {
+        "name": "PANEL + BATTERY",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-4-47aae6e4-b3b4-4ed5-b596-eedc990120cb-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-47aae6e4-b3b4-4ed5-b596-eedc990120cb-product-2.jpg"
+      }
+    ],
+    "reward": 3950,
+    "updatedAt": "2026-12-05T20:14:32.844Z"
   }
 }
