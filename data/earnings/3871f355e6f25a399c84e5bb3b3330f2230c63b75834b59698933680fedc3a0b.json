@@ -1,0 +1,52 @@
+{
+  "email": "hoseasamuel264@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 93568,
+    "video": 0,
+    "total": 93568
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-4:1796504135096",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:57:50.552Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796504157391",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:57:50.552Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796504174151",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:57:50.552Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796504187859",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:57:50.552Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796504211594",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:57:50.552Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:57:50.552Z"
+}
