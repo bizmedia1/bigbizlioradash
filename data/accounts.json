@@ -168,5 +168,15 @@
     "passwordHash": "fa754c1306f25694a8b644e96cad7faab70ac1787eacceaf18f977ae683d4331d834445096f1299d1f24042e961d7ab2876d5695c0b6eb1c2cbe8639a03621f7",
     "profileImage": "",
     "createdAt": "2026-12-05T20:41:04.366Z"
+  },
+  "ugwucprine@gmail.com": {
+    "fullName": "Freedom chinedu",
+    "email": "ugwucprine@gmail.com",
+    "country": "NG",
+    "phone": "09157059196",
+    "passwordSalt": "8eb2cdc384dbd2063856aedb73fd6b8e",
+    "passwordHash": "82336bd8fc5bc466247d831c33a4ab67d1ebf826e1abc7fea2084d9700916eb5944e5ade3aa78516759077dd614f1c0766041840fc2ac166e71351f97bf394c5",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:46:56.556Z"
   }
 }
