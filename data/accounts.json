@@ -38,5 +38,15 @@
     "passwordHash": "6e2cfcf13de3a05feb70c47cbe606d1ed06eb83a58f1b55e6a19665e7f2dd792eed8406eb3b32b77251823d7ee9ec46e8d3e46d55162f49cfc398ab156cd512f",
     "profileImage": "",
     "createdAt": "2026-12-05T20:05:29.333Z"
+  },
+  "collinugwuanyi36@gmail.com": {
+    "fullName": "Ugwuanyi collins okafor",
+    "email": "collinugwuanyi36@gmail.com",
+    "country": "NG",
+    "phone": "08157331858",
+    "passwordSalt": "5fc24951f49e5f72c90d56d8b1870df7",
+    "passwordHash": "8dade99ab43ebed8101dc28bd2a0af6f8bf15312a2cd6652ffb350a436486d561189c506cbb5b33d9d7f7e1c0a9fa4557e087e175aa37d9557f7c5d8d342de7c",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:05:34.129Z"
   }
 }
