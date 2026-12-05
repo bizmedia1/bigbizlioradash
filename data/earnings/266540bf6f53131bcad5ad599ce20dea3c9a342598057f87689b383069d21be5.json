@@ -2,9 +2,9 @@
   "email": "danielvictoruduma@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 16718,
     "video": 60244.2,
-    "total": 60244.2
+    "total": 76962.2
   },
   "transactions": [
     {
@@ -70,7 +70,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-05T21:58:12.117Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796509386541",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:40:45.398Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796509403331",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:40:45.398Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796509419252",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:40:45.398Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796509452498",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:40:45.398Z"
     }
   ],
-  "updatedAt": "2026-12-05T21:58:12.117Z"
+  "updatedAt": "2026-12-05T22:40:45.398Z"
 }
