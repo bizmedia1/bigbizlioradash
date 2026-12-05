@@ -88,5 +88,15 @@
     "passwordHash": "4c8067651f98b56875d28e54b63dbc19539ca5b4920701f1af39ea2f5968dfd0663594fd30f96d2db4648090991122d53991876b59079865eaad90ee861c147d",
     "profileImage": "",
     "createdAt": "2026-12-05T20:10:57.821Z"
+  },
+  "hardeyshinarh@gmail.com": {
+    "fullName": "Jimoh Taofeek Ademola",
+    "email": "hardeyshinarh@gmail.com",
+    "country": "NG",
+    "phone": "09168102863",
+    "passwordSalt": "378c21fb2fe9507b11a6be5b6a25d3fe",
+    "passwordHash": "13f21070458102562d6dab59aa6beeae9cf36ccb4c2b6c724adc33716e14f21d1ebb1d963a92b23f9f1ea3f7955fa26c081a363182568573a00c075cea9e14ea",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:14:28.537Z"
   }
 }
