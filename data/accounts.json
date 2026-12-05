@@ -138,5 +138,15 @@
     "passwordHash": "967fe057534648ee0e843f4263be39f5d3fd0ff789b6a42dd9d93e80dfb567f8fe5a95f6564ee177264b0da82d5ddddf0890398dcaa465a6153e15e346a9b263",
     "profileImage": "",
     "createdAt": "2026-12-05T20:30:51.386Z"
+  },
+  "gayea9767@gmail.com": {
+    "fullName": "Amadou Bamba Gaye",
+    "email": "gayea9767@gmail.com",
+    "country": "NG",
+    "phone": "08157126736",
+    "passwordSalt": "e1136e47aacfac846be245716ef7126b",
+    "passwordHash": "d9f6ba8572031eb402207b4c2371e1d34d0e57827961eb108bcb3e310c0d7e0059ad48cd2047a435700d9c0e9506753cc3fbbf5b29402e45085a45e13d8db182",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:31:13.065Z"
   }
 }
