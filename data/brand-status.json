@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "brandId": "moniepoint",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/ZR2S6Pby/IMG-5323.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-05T20:25:40.890Z"
+    },
+    {
       "id": "a7b21041-f6eb-4efe-9523-e86fe8d4e1b3",
       "brandId": "access-bank",
       "mediaType": "image",
