@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "a7b21041-f6eb-4efe-9523-e86fe8d4e1b3",
+      "brandId": "access-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/c1Px3WCX/IMG-5322.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-05T20:24:30.123Z"
+    },
+    {
       "id": "fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
       "brandId": "indomie",
       "mediaType": "image",
