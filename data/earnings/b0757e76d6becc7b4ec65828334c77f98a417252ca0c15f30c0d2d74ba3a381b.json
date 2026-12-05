@@ -1,0 +1,52 @@
+{
+  "email": "saviourcelsius@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 93568,
+    "video": 0,
+    "total": 93568
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796503668698",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:52:29.350Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796503690451",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:52:29.350Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796503706690",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:52:29.350Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796503720556",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:52:29.350Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796503755075",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:52:29.350Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:52:29.350Z"
+}
