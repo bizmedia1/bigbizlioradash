@@ -68,5 +68,15 @@
     "passwordHash": "5674aa880f16d3dda1ac3b773b804d06523d3fff73a9c1f19253fa057e7d48846219c1c6ad2cc49aa2da4528f852e6dec8468d86b9da547acd01dfa3438ec3f1",
     "profileImage": "",
     "createdAt": "2026-12-05T20:07:11.804Z"
+  },
+  "awaisui044@gmail.com": {
+    "fullName": "Awaisu Iliyasu",
+    "email": "awaisui044@gmail.com",
+    "country": "NG",
+    "phone": "08139693647",
+    "passwordSalt": "74a8d0f78118bba71edc335a9fc16bb7",
+    "passwordHash": "35a6732896dffb614c370fbb36055278151dcdd33cf89cb165a94d1370c3ad9daf019eed1085fb624ad195d2411417bb933a6c804ed35fedbfdb1dd5a4f88bd0",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:09:22.638Z"
   }
 }
