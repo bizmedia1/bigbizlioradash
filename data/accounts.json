@@ -128,5 +128,15 @@
     "passwordHash": "13e7e17e51f716d665409e0fd026c058e14fed1480c7fa989316c0ad889289794a417a67e2ece4e437c81085eee9df6e7dc92f211a2fab5fb93644782bbdba1f",
     "profileImage": "",
     "createdAt": "2026-12-05T20:30:35.798Z"
+  },
+  "saviourcelsius@gmail.com": {
+    "fullName": "Saviour Celsius",
+    "email": "saviourcelsius@gmail.com",
+    "country": "NG",
+    "phone": "09072338915",
+    "passwordSalt": "512192deadde26db045477b9363272e2",
+    "passwordHash": "967fe057534648ee0e843f4263be39f5d3fd0ff789b6a42dd9d93e80dfb567f8fe5a95f6564ee177264b0da82d5ddddf0890398dcaa465a6153e15e346a9b263",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:30:51.386Z"
   }
 }
