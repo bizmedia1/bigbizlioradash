@@ -58,5 +58,15 @@
     "passwordHash": "92bcbe2762da0692601a51b729349c75e91aa0cd9e35d678547eff34e312137a4c13518460010dd6398f8065a3e7c8bb52b972f955a857fa60a5e8e5b1f4aa17",
     "profileImage": "",
     "createdAt": "2026-12-05T20:05:40.529Z"
+  },
+  "pleasantgentle989@gmail.com": {
+    "fullName": "Adesola Adeyemi adedayo",
+    "email": "pleasantgentle989@gmail.com",
+    "country": "NG",
+    "phone": "07082071081",
+    "passwordSalt": "7d047957bce6bdc43a3cbceaf99defda",
+    "passwordHash": "5674aa880f16d3dda1ac3b773b804d06523d3fff73a9c1f19253fa057e7d48846219c1c6ad2cc49aa2da4528f852e6dec8468d86b9da547acd01dfa3438ec3f1",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:07:11.804Z"
   }
 }
