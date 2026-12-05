@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16718,
-    "video": 0,
-    "total": 16718
+    "video": 36932.02,
+    "total": 53650.020000000004
   },
   "transactions": [
     {
@@ -38,7 +38,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-05T21:32:31.414Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 5590.19,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:45:31.683Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 8495.99,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:45:31.683Z"
+    },
+    {
+      "id": "sun-king:f686803d-24ad-4b4a-ae4f-3f2a0d995821",
+      "type": "video",
+      "amount": 9335.84,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:45:31.683Z"
+    },
+    {
+      "id": "sun-king:da60c3d4-fb76-46c9-a727-c5d56d87b6b5",
+      "type": "video",
+      "amount": 6629.62,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:45:31.683Z"
+    },
+    {
+      "id": "indomie:fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "type": "video",
+      "amount": 6880.38,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:45:31.683Z"
     }
   ],
-  "updatedAt": "2026-12-05T21:32:31.414Z"
+  "updatedAt": "2026-12-05T21:45:31.683Z"
 }
