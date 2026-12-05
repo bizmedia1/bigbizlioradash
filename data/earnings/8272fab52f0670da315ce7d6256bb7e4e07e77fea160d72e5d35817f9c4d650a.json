@@ -1,0 +1,52 @@
+{
+  "email": "calistaogoo50@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 94659,
+    "video": 0,
+    "total": 94659
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796503288744",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:43:57.889Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796503300698",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:43:57.889Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796503319113",
+      "type": "leisure",
+      "amount": 4010,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:43:57.889Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796503341782",
+      "type": "leisure",
+      "amount": 3999,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:43:57.889Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796503359507",
+      "type": "leisure",
+      "amount": 5050,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:43:57.889Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:43:57.889Z"
+}
