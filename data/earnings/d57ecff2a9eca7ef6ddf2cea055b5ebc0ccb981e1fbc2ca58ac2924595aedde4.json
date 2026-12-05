@@ -1,0 +1,44 @@
+{
+  "email": "ayomideolowoselu5@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16718,
+    "video": 0,
+    "total": 16718
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796508754189",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:14:38.413Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796508767010",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:14:38.413Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796508784515",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:14:38.413Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796508795163",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T22:14:38.413Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T22:14:38.413Z"
+}
