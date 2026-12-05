@@ -1,0 +1,52 @@
+{
+  "email": "hardeyshinarh@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 93568,
+    "video": 0,
+    "total": 93568
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796503122607",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796503156470",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796503178143",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796503207329",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796503227962",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T21:00:12.812Z"
+}
