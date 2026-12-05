@@ -2,9 +2,9 @@
   "email": "pleasantgentle989@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 4750,
     "video": 15104.02,
-    "total": 15104.02
+    "total": 19854.02
   },
   "transactions": [
     {
@@ -22,7 +22,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-05T20:11:22.722Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796501520839",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:12:44.425Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:11:22.722Z"
+  "updatedAt": "2026-12-05T20:12:44.425Z"
 }
