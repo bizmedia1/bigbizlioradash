@@ -148,5 +148,15 @@
     "passwordHash": "d9f6ba8572031eb402207b4c2371e1d34d0e57827961eb108bcb3e310c0d7e0059ad48cd2047a435700d9c0e9506753cc3fbbf5b29402e45085a45e13d8db182",
     "profileImage": "",
     "createdAt": "2026-12-05T20:31:13.065Z"
+  },
+  "badiratmuraina94@gmail.com": {
+    "fullName": "BADIRAT MURAINA",
+    "email": "badiratmuraina94@gmail.com",
+    "country": "NG",
+    "phone": "09046388957",
+    "passwordSalt": "312102ce4688b80f1c64a0bbd1472e6e",
+    "passwordHash": "59acd8906df5558589524d552f66c4fc3023426acc2216fb79d4f9f81f4ec6caca860fb3a3f0157da67ed9200a3be83abd9cd3d34de224a9091bfada59d73226",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:31:14.516Z"
   }
 }
