@@ -218,5 +218,15 @@
     "passwordHash": "4961fa214a1e760d4b9cebf509ef8b496b4bd5a9d06f45101dde44714fe5b41c01c7c3ef6a627b2294302be68d176b02374e8d187610fba2b0cfa43ab729e5af",
     "profileImage": "",
     "createdAt": "2026-12-05T21:53:31.673Z"
+  },
+  "ayomideolowoselu5@gmail.com": {
+    "fullName": "Ayomide Joshua Olowoselu",
+    "email": "ayomideolowoselu5@gmail.com",
+    "country": "NG",
+    "phone": "08079165218",
+    "passwordSalt": "673868fb2652b8595eac40515b1f89a1",
+    "passwordHash": "e017dcb49129e6a86aa845a27a495beb0b41123a06e2d469af45f244dab32b1eaec9a966636b1c97ebdaf9f6da5bbddf62d352c6ada9f40966b4fcb4a71b3a3c",
+    "profileImage": "",
+    "createdAt": "2026-12-05T22:12:51.161Z"
   }
 }
