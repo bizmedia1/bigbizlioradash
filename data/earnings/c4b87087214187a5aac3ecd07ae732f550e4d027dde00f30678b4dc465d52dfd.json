@@ -1,0 +1,52 @@
+{
+  "email": "gayea9767@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 93568,
+    "video": 0,
+    "total": 93568
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796502702948",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:37:03.420Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796502736308",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:37:03.420Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796502754870",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:37:03.420Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796502777669",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:37:03.420Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796502795542",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:37:03.420Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:37:03.420Z"
+}
