@@ -28,5 +28,15 @@
     "passwordHash": "a5dc042839eac1cfefa6b551c51d390367bb72c50c9bda72fddbb8b342e5a56f28f1ec066db21f84f969716c9743c01d04edc7eb6ccfe7d4e737df2aa05691b8",
     "profileImage": "",
     "createdAt": "2026-11-30T15:35:13.627Z"
+  },
+  "hassanbrightj@gmail.com": {
+    "fullName": "Hassan Bright",
+    "email": "hassanbrightj@gmail.com",
+    "country": "NG",
+    "phone": "07079169299",
+    "passwordSalt": "a670c8391b8047c2d59c8013ab99288b",
+    "passwordHash": "6e2cfcf13de3a05feb70c47cbe606d1ed06eb83a58f1b55e6a19665e7f2dd792eed8406eb3b32b77251823d7ee9ec46e8d3e46d55162f49cfc398ab156cd512f",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:05:29.333Z"
   }
 }
