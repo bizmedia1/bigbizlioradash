@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 93568,
-    "video": 0,
-    "total": 93568
+    "video": 15710.099999999999,
+    "total": 109278.1
   },
   "transactions": [
     {
@@ -46,7 +46,23 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-05T20:35:46.012Z"
+    },
+    {
+      "id": "moniepoint:770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "type": "video",
+      "amount": 6707.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:39:47.771Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 9002.97,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:39:47.771Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:35:46.012Z"
+  "updatedAt": "2026-12-05T20:39:47.771Z"
 }
