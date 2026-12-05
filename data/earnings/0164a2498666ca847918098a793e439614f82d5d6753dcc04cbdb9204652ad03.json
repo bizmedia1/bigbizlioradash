@@ -2,9 +2,9 @@
   "email": "collinugwuanyi36@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 4750,
+    "leisure": 85380,
     "video": 0,
-    "total": 4750
+    "total": 85380
   },
   "transactions": [
     {
@@ -14,7 +14,23 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-05T20:12:40.416Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796502854928",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:41:51.975Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796502887649",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:41:51.975Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:12:40.416Z"
+  "updatedAt": "2026-12-05T20:41:51.975Z"
 }
