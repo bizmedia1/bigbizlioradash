@@ -78,5 +78,15 @@
     "passwordHash": "35a6732896dffb614c370fbb36055278151dcdd33cf89cb165a94d1370c3ad9daf019eed1085fb624ad195d2411417bb933a6c804ed35fedbfdb1dd5a4f88bd0",
     "profileImage": "",
     "createdAt": "2026-12-05T20:09:22.638Z"
+  },
+  "okoyechristabel915@gmail.com": {
+    "fullName": "Okoye Chinaza christabel",
+    "email": "okoyechristabel915@gmail.com",
+    "country": "NG",
+    "phone": "09011745923",
+    "passwordSalt": "b322ecdab672e05bae550ee9aefc8bca",
+    "passwordHash": "4c8067651f98b56875d28e54b63dbc19539ca5b4920701f1af39ea2f5968dfd0663594fd30f96d2db4648090991122d53991876b59079865eaad90ee861c147d",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:10:57.821Z"
   }
 }
