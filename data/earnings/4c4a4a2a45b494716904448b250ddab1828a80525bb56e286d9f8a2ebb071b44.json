@@ -1,0 +1,68 @@
+{
+  "email": "hassanbrightj@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 94659,
+    "video": 13903.43,
+    "total": 108562.43
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796501269131",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.372Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796501288701",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.373Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796501308324",
+      "type": "leisure",
+      "amount": 4010,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.373Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796501319205",
+      "type": "leisure",
+      "amount": 3999,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.373Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796501333253",
+      "type": "leisure",
+      "amount": 5050,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.373Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 6967.14,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.373Z"
+    },
+    {
+      "id": "dangote:3d266b7d-013f-4e34-8c60-ef920895da4a",
+      "type": "video",
+      "amount": 6936.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:10:59.373Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:10:59.373Z"
+}
