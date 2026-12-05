@@ -1,0 +1,28 @@
+{
+  "email": "awaisui044@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 81600,
+    "video": 0,
+    "total": 81600
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796501722536",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:18:00.825Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796501740830",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:18:00.825Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:18:00.825Z"
+}
