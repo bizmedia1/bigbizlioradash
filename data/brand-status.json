@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "73a96e50-ef0f-4049-af77-ba853f64a255",
+      "brandId": "chowdeck",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/tT2b70f3/IMG-5319.jpg",
+      "caption": "Merry Christmas in Advance",
+      "active": true,
+      "createdAt": "2026-12-05T20:20:57.627Z"
+    },
+    {
       "id": "3d266b7d-013f-4e34-8c60-ef920895da4a",
       "brandId": "dangote",
       "mediaType": "image",
