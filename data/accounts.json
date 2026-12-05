@@ -178,5 +178,15 @@
     "passwordHash": "82336bd8fc5bc466247d831c33a4ab67d1ebf826e1abc7fea2084d9700916eb5944e5ade3aa78516759077dd614f1c0766041840fc2ac166e71351f97bf394c5",
     "profileImage": "",
     "createdAt": "2026-12-05T20:46:56.556Z"
+  },
+  "hoseasamuel264@gmail.com": {
+    "fullName": "Hosea Samuel",
+    "email": "hoseasamuel264@gmail.com",
+    "country": "NG",
+    "phone": "08133429056",
+    "passwordSalt": "34b1bdc7701ab03a6b00b4cd9bb825ca",
+    "passwordHash": "fb81cd9fc3e1245b1dfe88f65bfa7d4050d8478139624ab448c4bbc7c798bd8ef414c16dbcdd35947525b62abd47a6afad40dd936cb2c9f3e55f0b8f3a3295f2",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:52:06.477Z"
   }
 }
