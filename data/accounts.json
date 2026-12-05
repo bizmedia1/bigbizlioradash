@@ -208,5 +208,15 @@
     "passwordHash": "4bfc854e21ad440289e4952f012788817bd89c0bcc76576d74b9348fec410af2b7b398ac906556677e041067b2ccbec2b580f62ea135191aeffbcc29e320e08b",
     "profileImage": "",
     "createdAt": "2026-12-05T20:59:53.823Z"
+  },
+  "danielvictoruduma@gmail.com": {
+    "fullName": "Daniel Victor uduma",
+    "email": "danielvictoruduma@gmail.com",
+    "country": "NG",
+    "phone": "09015131011",
+    "passwordSalt": "b4cc0d259e88fad2aa050a2cca3bd592",
+    "passwordHash": "4961fa214a1e760d4b9cebf509ef8b496b4bd5a9d06f45101dde44714fe5b41c01c7c3ef6a627b2294302be68d176b02374e8d187610fba2b0cfa43ab729e5af",
+    "profileImage": "",
+    "createdAt": "2026-12-05T21:53:31.673Z"
   }
 }
