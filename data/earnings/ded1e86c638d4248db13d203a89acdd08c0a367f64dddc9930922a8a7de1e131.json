@@ -1,0 +1,28 @@
+{
+  "email": "abdulrahamanlawan2026@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 15172.41,
+    "total": 15172.41
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 5712.19,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:44:21.091Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 9460.22,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:44:21.091Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:44:21.091Z"
+}
