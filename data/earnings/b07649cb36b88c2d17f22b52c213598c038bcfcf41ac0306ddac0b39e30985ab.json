@@ -1,0 +1,28 @@
+{
+  "email": "pleasantgentle989@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 15104.02,
+    "total": 15104.02
+  },
+  "transactions": [
+    {
+      "id": "opay:aac48908-5ae2-4f8f-9321-e973fe41638c",
+      "type": "video",
+      "amount": 9878.63,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:11:22.722Z"
+    },
+    {
+      "id": "bokku:d7a85e10-634f-4e07-908b-9716f9f13a79",
+      "type": "video",
+      "amount": 5225.39,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:11:22.722Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:11:22.722Z"
+}
