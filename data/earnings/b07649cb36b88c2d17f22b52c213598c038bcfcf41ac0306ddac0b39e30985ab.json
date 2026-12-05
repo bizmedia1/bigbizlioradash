@@ -2,9 +2,9 @@
   "email": "pleasantgentle989@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 81600,
+    "leisure": 94659,
     "video": 15104.02,
-    "total": 96704.02
+    "total": 109763.02
   },
   "transactions": [
     {
@@ -38,7 +38,31 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-05T20:15:25.129Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796501732721",
+      "type": "leisure",
+      "amount": 4010,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:16:16.670Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796501745660",
+      "type": "leisure",
+      "amount": 3999,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:16:16.670Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796501753337",
+      "type": "leisure",
+      "amount": 5050,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:16:16.670Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:15:25.129Z"
+  "updatedAt": "2026-12-05T20:16:16.670Z"
 }
