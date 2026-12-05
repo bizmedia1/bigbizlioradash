@@ -48,5 +48,15 @@
     "passwordHash": "8dade99ab43ebed8101dc28bd2a0af6f8bf15312a2cd6652ffb350a436486d561189c506cbb5b33d9d7f7e1c0a9fa4557e087e175aa37d9557f7c5d8d342de7c",
     "profileImage": "",
     "createdAt": "2026-12-05T20:05:34.129Z"
+  },
+  "calistaogoo50@gmail.com": {
+    "fullName": "Calista perpetua",
+    "email": "calistaogoo50@gmail.com",
+    "country": "NG",
+    "phone": "09034809190",
+    "passwordSalt": "4dca99aa964ce1cd08c392d04fccd30d",
+    "passwordHash": "92bcbe2762da0692601a51b729349c75e91aa0cd9e35d678547eff34e312137a4c13518460010dd6398f8065a3e7c8bb52b972f955a857fa60a5e8e5b1f4aa17",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:05:40.529Z"
   }
 }
