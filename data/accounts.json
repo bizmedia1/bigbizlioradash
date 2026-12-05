@@ -188,5 +188,15 @@
     "passwordHash": "fb81cd9fc3e1245b1dfe88f65bfa7d4050d8478139624ab448c4bbc7c798bd8ef414c16dbcdd35947525b62abd47a6afad40dd936cb2c9f3e55f0b8f3a3295f2",
     "profileImage": "",
     "createdAt": "2026-12-05T20:52:06.477Z"
+  },
+  "favourjohn001fav@gmail.com": {
+    "fullName": "Favour john",
+    "email": "favourjohn001fav@gmail.com",
+    "country": "NG",
+    "phone": "09037291680",
+    "passwordSalt": "4bdbc1151521d4d72ac6eb4752343219",
+    "passwordHash": "6d71eb4de42d747f9a918edcd5a1ff63bb35f5b53e9092c3dbddf875e4cd9d2f2b32068c8f6c8d4955cffd62f970b9ce6be76ba36edeb9c5e432fda69c11485b",
+    "profileImage": "",
+    "createdAt": "2026-12-05T20:55:24.655Z"
   }
 }
