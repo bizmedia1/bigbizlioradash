@@ -1,0 +1,44 @@
+{
+  "email": "okonm6168@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16718,
+    "video": 0,
+    "total": 16718
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796505973240",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:32:31.414Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796505984545",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:32:31.414Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796506010013",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:32:31.414Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796506031260",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:32:31.414Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T21:32:31.414Z"
+}
