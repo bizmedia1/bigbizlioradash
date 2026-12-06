@@ -1,0 +1,28 @@
+{
+  "email": "mlawal20580@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 14883.64,
+    "total": 14883.64
+  },
+  "transactions": [
+    {
+      "id": "bokku:d7a85e10-634f-4e07-908b-9716f9f13a79",
+      "type": "video",
+      "amount": 7329.57,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:48:52.824Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 7554.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:48:52.824Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T09:48:52.824Z"
+}
