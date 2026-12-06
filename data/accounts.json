@@ -308,5 +308,15 @@
     "passwordHash": "e876a8b6b53cf44e9336bedbfdad5755ebe5411dfe0d1e8e8ea7db65f28bbcd22a9dc033da665461b9e3b9e1a3041d942ec6e38a44f589a6e51e8e0b62f007f1",
     "profileImage": "",
     "createdAt": "2026-12-06T10:01:44.595Z"
+  },
+  "adiejoseph951@gmail.com": {
+    "fullName": "adie Joseph abia",
+    "email": "adiejoseph951@gmail.com",
+    "country": "NG",
+    "phone": "07039556378",
+    "passwordSalt": "475d69f5654e4df0a8fc5208796e8d40",
+    "passwordHash": "1020cb6374b007c0a3b23492898ecb4a0ab38925a94ee973dc59925ea56affb1bd640151a8f222e571e15b15153b1ef57c1ab7c6c9dc96f4f6734608ba3d7d6e",
+    "profileImage": "",
+    "createdAt": "2026-12-06T11:13:05.057Z"
   }
 }
