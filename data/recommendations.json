@@ -34,5 +34,23 @@
     ],
     "reward": 4927,
     "updatedAt": "2026-12-06T09:55:32.790Z"
+  },
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "SOLAR GENERATOR",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-1.jpg"
+      },
+      {
+        "name": "DEEP CYCLE SER",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-2.jpg"
+      }
+    ],
+    "reward": 3089,
+    "updatedAt": "2026-12-06T09:57:15.467Z"
   }
 }
