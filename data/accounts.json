@@ -248,5 +248,15 @@
     "passwordHash": "de57ecfa3bcad1d4c643651051850559c218b1c0e7c254c154958a879e9505e03f344a52f4530ecd6c163a1501aff7edb5f34ee2dcc338c8cec7df4934c9ab58",
     "profileImage": "",
     "createdAt": "2026-12-06T07:58:30.964Z"
+  },
+  "aliabubakarh121@gmail.com": {
+    "fullName": "Hadiza Ali Abubakar",
+    "email": "aliabubakarh121@gmail.com",
+    "country": "NG",
+    "phone": "09039631653",
+    "passwordSalt": "c00ae1d1621b881ab184ec0747e0ea8e",
+    "passwordHash": "5531e814c1c55630c57d71edaf81767ff14e47559215223964db99533bf415cde320b186aa1562eaafc31f48084c8ede7600447088a2199462f35c10547991d1",
+    "profileImage": "",
+    "createdAt": "2026-12-06T08:17:49.851Z"
   }
 }
