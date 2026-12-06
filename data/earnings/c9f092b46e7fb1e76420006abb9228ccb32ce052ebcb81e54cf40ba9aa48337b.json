@@ -1,0 +1,44 @@
+{
+  "email": "chilgosenior1@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16718,
+    "video": 0,
+    "total": 16718
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796544121979",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:02:39.316Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796544128329",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:02:39.316Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796544136007",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:02:39.316Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796544141726",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:02:39.316Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T08:02:39.316Z"
+}
