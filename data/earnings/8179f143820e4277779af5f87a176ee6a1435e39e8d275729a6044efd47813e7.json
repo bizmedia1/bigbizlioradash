@@ -1,0 +1,36 @@
+{
+  "email": "alabisunday5648@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 22949.079999999998,
+    "total": 22949.079999999998
+  },
+  "transactions": [
+    {
+      "id": "sun-king:f686803d-24ad-4b4a-ae4f-3f2a0d995821",
+      "type": "video",
+      "amount": 5754.62,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:04:07.315Z"
+    },
+    {
+      "id": "sun-king:da60c3d4-fb76-46c9-a727-c5d56d87b6b5",
+      "type": "video",
+      "amount": 9639.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:04:07.315Z"
+    },
+    {
+      "id": "palmpay:55fbf9c1-c1d9-466a-9c87-0aac3aed76dc",
+      "type": "video",
+      "amount": 7555.39,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:04:07.315Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T09:04:07.315Z"
+}
