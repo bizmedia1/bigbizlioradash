@@ -328,5 +328,15 @@
     "passwordHash": "0f60d22cee4972e5dc3dd87a44e741cd9e2f851609e67f56eefac4de184e8c481978244880a3de356dfa3d044ef4fc2cf66610691eb656ca78f8255e530e24e0",
     "profileImage": "",
     "createdAt": "2026-12-06T11:14:31.185Z"
+  },
+  "bar_amy@yahoo.com": {
+    "fullName": "Amee sughter Barnabas",
+    "email": "bar_amy@yahoo.com",
+    "country": "UG",
+    "phone": "28646846498",
+    "passwordSalt": "8e80b36920016fed04ad078e931c1bca",
+    "passwordHash": "376c8598685b9d7e17e73753da0a7f3ef43427bb1a522db4b86d888bea50d103ffcfc18d90fa43f3593757c07fa34def1fa7d79afe92c6a4507529f23a34f083",
+    "profileImage": "",
+    "createdAt": "2026-12-06T11:25:58.686Z"
   }
 }
