@@ -368,5 +368,15 @@
     "passwordHash": "34f5df2cc72fc511743834be8edc3fa4d6c7298f5c07d587d8282117201388661a09ad3c7fc64463974bf54aa666bc474c2807a8bb3088ca80b6afafe10d25eb",
     "profileImage": "",
     "createdAt": "2026-12-06T17:35:41.839Z"
+  },
+  "ayomideopemiposi28@gmail.com": {
+    "fullName": "Olamilekan adedayo",
+    "email": "ayomideopemiposi28@gmail.com",
+    "country": "NG",
+    "phone": "09128575566",
+    "passwordSalt": "44e7a73d2040fbbff700976b027fc0ea",
+    "passwordHash": "b14e78f0df183b6c56822ebaef597d9b4e5736c2dcc95d51f6a6b57de74ad276afd2ef0c3d99e47d0f6f12f371b8f7b925276c04963c4673fdc007eda721d5d3",
+    "profileImage": "",
+    "createdAt": "2026-12-06T19:06:59.492Z"
   }
 }
