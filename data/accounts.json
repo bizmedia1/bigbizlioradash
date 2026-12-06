@@ -268,5 +268,15 @@
     "passwordHash": "f0eaed7a31ea618dc150cf82bfd774f983c89eea330d7e39fd850de55886bd5e509e3ec6b682cbb358058e8abb3319233892a84a41e98d164cabf7a25294fca2",
     "profileImage": "",
     "createdAt": "2026-12-06T08:36:41.235Z"
+  },
+  "alabisunday5648@gmail.com": {
+    "fullName": "Alabi Sunday",
+    "email": "alabisunday5648@gmail.com",
+    "country": "NG",
+    "phone": "23491305338",
+    "passwordSalt": "d3bf64c2213c13f704a511051601a4a8",
+    "passwordHash": "4c0b4ebd81e6244a92f53a266646b564ea0ffaeeb10aedcfd7d1c3aebd409480fc7994d8bb2294c01fed64252d2cc242b0089ae988db269cfd9a1e5a32dcd2f2",
+    "profileImage": "",
+    "createdAt": "2026-12-06T08:47:34.571Z"
   }
 }
