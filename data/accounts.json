@@ -318,5 +318,15 @@
     "passwordHash": "1020cb6374b007c0a3b23492898ecb4a0ab38925a94ee973dc59925ea56affb1bd640151a8f222e571e15b15153b1ef57c1ab7c6c9dc96f4f6734608ba3d7d6e",
     "profileImage": "",
     "createdAt": "2026-12-06T11:13:05.057Z"
+  },
+  "prosperbmw643@gmail.com": {
+    "fullName": "King of West",
+    "email": "prosperbmw643@gmail.com",
+    "country": "NG",
+    "phone": "09059707043",
+    "passwordSalt": "aeb3192c4924448c483cf41d6c19263a",
+    "passwordHash": "0f60d22cee4972e5dc3dd87a44e741cd9e2f851609e67f56eefac4de184e8c481978244880a3de356dfa3d044ef4fc2cf66610691eb656ca78f8255e530e24e0",
+    "profileImage": "",
+    "createdAt": "2026-12-06T11:14:31.185Z"
   }
 }
