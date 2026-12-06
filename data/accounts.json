@@ -338,5 +338,15 @@
     "passwordHash": "376c8598685b9d7e17e73753da0a7f3ef43427bb1a522db4b86d888bea50d103ffcfc18d90fa43f3593757c07fa34def1fa7d79afe92c6a4507529f23a34f083",
     "profileImage": "",
     "createdAt": "2026-12-06T11:25:58.686Z"
+  },
+  "davidoluebubemiracle360@gmail.com": {
+    "fullName": "David miracle",
+    "email": "davidoluebubemiracle360@gmail.com",
+    "country": "NG",
+    "phone": "08116215548",
+    "passwordSalt": "26acaed8532f6a2eb3b5f6432c2d9ebd",
+    "passwordHash": "1a751a8da496d5b26e3624cd76711df2fa282a18fdf479a18d1083cf165f04904831dcf30d84e25020ed03d01ce122d79cb3fdf5b71301eb32a0cd7b999cdbd8",
+    "profileImage": "",
+    "createdAt": "2026-12-06T13:20:50.624Z"
   }
 }
