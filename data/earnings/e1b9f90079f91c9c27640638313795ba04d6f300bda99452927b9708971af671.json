@@ -1,0 +1,44 @@
+{
+  "email": "percentstanley7@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16718,
+    "video": 0,
+    "total": 16718
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796523134383",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:14:14.268Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796523149897",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:14:14.268Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796523167220",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:14:14.268Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796523177099",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:14:14.268Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T02:14:14.268Z"
+}
