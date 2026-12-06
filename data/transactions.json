@@ -1,6 +1,19 @@
 {
   "transactions": [
     {
+      "id": "TXN-1796551537615",
+      "paymentId": "PAY-PAGA-ac338c781054e02cfb6581bf",
+      "customerName": "Okoye Chinaza christabel",
+      "email": "okoyechristabel915@gmail.com",
+      "amount": 9500,
+      "method": "paga",
+      "reference": "lp_1796551445709_cbef415e63",
+      "type": "credit",
+      "status": "successful",
+      "description": "Approved customer payment",
+      "createdAt": "2026-12-06T10:05:37.398Z"
+    },
+    {
       "id": "TXN-1796550151021",
       "paymentId": "PAY-PAGA-78d81884b196cf82b27b998c",
       "customerName": "Okoye Chinaza christabel",
