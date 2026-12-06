@@ -288,5 +288,15 @@
     "passwordHash": "a4d45dd457f828f8dfc1e877d8d6b806b3e6e70eedf664ce106fd449f1b6d9e13c31046e8ed59c47c4ba2df901cfb7c00484e0d8b4accf9c7aad32c5944d559c",
     "profileImage": "",
     "createdAt": "2026-12-06T09:37:58.934Z"
+  },
+  "mlawal20580@gmail.com": {
+    "fullName": "Lawal lawal",
+    "email": "mlawal20580@gmail.com",
+    "country": "NG",
+    "phone": "07031497689",
+    "passwordSalt": "d4093c273a2d38208003b5b39dd5d7f3",
+    "passwordHash": "103b7da33731e4d7bb936865b8f0420a8c203a226a25ae00804917c72e5632cd457a75ef2135a90239e0707c1f3bb5cfcdc6bef87ab6c8af13e7e747d58fa379",
+    "profileImage": "",
+    "createdAt": "2026-12-06T09:46:19.940Z"
   }
 }
