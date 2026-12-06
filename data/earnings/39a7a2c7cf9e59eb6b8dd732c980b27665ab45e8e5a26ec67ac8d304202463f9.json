@@ -1,0 +1,28 @@
+{
+  "email": "kiwamadegoke0@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 8905,
+    "video": 0,
+    "total": 8905
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796551336116",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T10:06:19.911Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796551355138",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T10:06:19.911Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T10:06:19.911Z"
+}
