@@ -298,5 +298,15 @@
     "passwordHash": "103b7da33731e4d7bb936865b8f0420a8c203a226a25ae00804917c72e5632cd457a75ef2135a90239e0707c1f3bb5cfcdc6bef87ab6c8af13e7e747d58fa379",
     "profileImage": "",
     "createdAt": "2026-12-06T09:46:19.940Z"
+  },
+  "kiwamadegoke0@gmail.com": {
+    "fullName": "Kuwamudeen mayowa",
+    "email": "kiwamadegoke0@gmail.com",
+    "country": "NG",
+    "phone": "07035402351",
+    "passwordSalt": "773a70567c6ed80eeb298e1433fbbd76",
+    "passwordHash": "e876a8b6b53cf44e9336bedbfdad5755ebe5411dfe0d1e8e8ea7db65f28bbcd22a9dc033da665461b9e3b9e1a3041d942ec6e38a44f589a6e51e8e0b62f007f1",
+    "profileImage": "",
+    "createdAt": "2026-12-06T10:01:44.595Z"
   }
 }
