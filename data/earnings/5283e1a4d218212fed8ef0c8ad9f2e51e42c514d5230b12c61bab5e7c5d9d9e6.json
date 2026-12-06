@@ -1,0 +1,36 @@
+{
+  "email": "ayomideopemiposi28@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11994,
+    "video": 0,
+    "total": 11994
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796584034490",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T19:08:11.925Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796584059519",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T19:08:11.925Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796584076060",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T19:08:11.925Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T19:08:11.925Z"
+}
