@@ -358,5 +358,15 @@
     "passwordHash": "10dbc505ea59157c91159cd8ea00885a591fe110a3f353909943b07e98a79670bd22b3a79132cec99abe8ef7a6c0e743785f65a1ed7cb61212ee2c54c117c9b4",
     "profileImage": "",
     "createdAt": "2026-12-06T16:31:35.964Z"
+  },
+  "maureenchinaza28@gmail.com": {
+    "fullName": "Chinaza Maureen",
+    "email": "maureenchinaza28@gmail.com",
+    "country": "NG",
+    "phone": "09122766163",
+    "passwordSalt": "844b623db66b4759a5032b31dfc28346",
+    "passwordHash": "34f5df2cc72fc511743834be8edc3fa4d6c7298f5c07d587d8282117201388661a09ad3c7fc64463974bf54aa666bc474c2807a8bb3088ca80b6afafe10d25eb",
+    "profileImage": "",
+    "createdAt": "2026-12-06T17:35:41.839Z"
   }
 }
