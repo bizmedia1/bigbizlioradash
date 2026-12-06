@@ -1,0 +1,52 @@
+{
+  "email": "bar_amy@yahoo.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11994,
+    "video": 15857.06,
+    "total": 27851.059999999998
+  },
+  "transactions": [
+    {
+      "id": "moniepoint:770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "type": "video",
+      "amount": 6251.33,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:16.398Z"
+    },
+    {
+      "id": "indomie:fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "type": "video",
+      "amount": 9605.73,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:16.398Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796556756576",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:16.398Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796556787945",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:16.398Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796556805597",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:16.398Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T11:36:16.398Z"
+}
