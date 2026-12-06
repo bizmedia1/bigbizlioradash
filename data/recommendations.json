@@ -16,5 +16,23 @@
     ],
     "reward": 4750,
     "updatedAt": "2026-11-30T08:54:42.486Z"
+  },
+  "creator-3": {
+    "creatorId": "creator-3",
+    "creatorName": "Two Glazzes",
+    "products": [
+      {
+        "name": "SMART SCREEN",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-1.jpg"
+      },
+      {
+        "name": "META GLASS",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-2.jpg"
+      }
+    ],
+    "reward": 4927,
+    "updatedAt": "2026-12-06T09:55:32.790Z"
   }
 }
