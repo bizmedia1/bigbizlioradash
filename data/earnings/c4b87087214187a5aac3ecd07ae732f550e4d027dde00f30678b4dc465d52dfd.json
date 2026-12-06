@@ -2,9 +2,9 @@
   "email": "gayea9767@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 93568,
-    "video": 0,
-    "total": 93568
+    "leisure": 110286,
+    "video": 4892.74,
+    "total": 115178.74
   },
   "transactions": [
     {
@@ -46,7 +46,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-05T20:37:03.420Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796545469356",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:00:20.310Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796545485829",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:00:20.310Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796545506900",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:00:20.310Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796545529637",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:00:20.310Z"
+    },
+    {
+      "id": "moniepoint:770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "type": "video",
+      "amount": 4892.74,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:00:20.310Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:37:05.100Z"
+  "updatedAt": "2026-12-06T09:00:20.310Z"
 }
