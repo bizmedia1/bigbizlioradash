@@ -278,5 +278,15 @@
     "passwordHash": "4c0b4ebd81e6244a92f53a266646b564ea0ffaeeb10aedcfd7d1c3aebd409480fc7994d8bb2294c01fed64252d2cc242b0089ae988db269cfd9a1e5a32dcd2f2",
     "profileImage": "",
     "createdAt": "2026-12-06T08:47:34.571Z"
+  },
+  "faithygal666@gmail.com": {
+    "fullName": "Faith Festus",
+    "email": "faithygal666@gmail.com",
+    "country": "NG",
+    "phone": "08110708013",
+    "passwordSalt": "b8dc860bf6a7506bdb934bf0e0083438",
+    "passwordHash": "a4d45dd457f828f8dfc1e877d8d6b806b3e6e70eedf664ce106fd449f1b6d9e13c31046e8ed59c47c4ba2df901cfb7c00484e0d8b4accf9c7aad32c5944d559c",
+    "profileImage": "",
+    "createdAt": "2026-12-06T09:37:58.934Z"
   }
 }
