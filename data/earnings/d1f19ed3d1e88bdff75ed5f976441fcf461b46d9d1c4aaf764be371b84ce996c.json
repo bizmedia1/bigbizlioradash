@@ -2,9 +2,9 @@
   "email": "ugwucprine@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 93568,
+    "leisure": 105562,
     "video": 0,
-    "total": 93568
+    "total": 105562
   },
   "transactions": [
     {
@@ -46,7 +46,31 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-06T15:48:56.810Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796572151677",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T15:51:41.775Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796572170554",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T15:51:41.775Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796572197281",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T15:51:41.775Z"
     }
   ],
-  "updatedAt": "2026-12-06T15:48:56.810Z"
+  "updatedAt": "2026-12-06T15:51:41.775Z"
 }
