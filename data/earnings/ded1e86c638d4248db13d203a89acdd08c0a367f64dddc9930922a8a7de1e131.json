@@ -2,9 +2,9 @@
   "email": "abdulrahamanlawan2026@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 11994,
     "video": 15172.41,
-    "total": 15172.41
+    "total": 27166.41
   },
   "transactions": [
     {
@@ -22,7 +22,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-05T20:44:21.091Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796554943559",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:24.878Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796554965333",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:24.878Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796554991018",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:36:24.878Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:44:21.091Z"
+  "updatedAt": "2026-12-06T11:36:24.878Z"
 }
