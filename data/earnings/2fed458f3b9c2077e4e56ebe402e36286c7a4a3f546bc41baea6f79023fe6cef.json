@@ -1,0 +1,76 @@
+{
+  "email": "adiejoseph951@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11994,
+    "video": 36939.76,
+    "total": 48933.76
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796555653183",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796555682848",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796555692166",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 6500.39,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 9228.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "sun-king:f686803d-24ad-4b4a-ae4f-3f2a0d995821",
+      "type": "video",
+      "amount": 5372.36,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "sun-king:da60c3d4-fb76-46c9-a727-c5d56d87b6b5",
+      "type": "video",
+      "amount": 6645.46,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    },
+    {
+      "id": "indomie:fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "type": "video",
+      "amount": 9192.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T11:47:04.122Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T11:47:04.122Z"
+}
