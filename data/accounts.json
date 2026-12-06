@@ -258,5 +258,15 @@
     "passwordHash": "5531e814c1c55630c57d71edaf81767ff14e47559215223964db99533bf415cde320b186aa1562eaafc31f48084c8ede7600447088a2199462f35c10547991d1",
     "profileImage": "",
     "createdAt": "2026-12-06T08:17:49.851Z"
+  },
+  "christbellasamuel129@gmail.com": {
+    "fullName": "Christbella Samuel",
+    "email": "christbellasamuel129@gmail.com",
+    "country": "NG",
+    "phone": "09134988580",
+    "passwordSalt": "46c29672e6698de88ae8032d96566930",
+    "passwordHash": "f0eaed7a31ea618dc150cf82bfd774f983c89eea330d7e39fd850de55886bd5e509e3ec6b682cbb358058e8abb3319233892a84a41e98d164cabf7a25294fca2",
+    "profileImage": "",
+    "createdAt": "2026-12-06T08:36:41.235Z"
   }
 }
