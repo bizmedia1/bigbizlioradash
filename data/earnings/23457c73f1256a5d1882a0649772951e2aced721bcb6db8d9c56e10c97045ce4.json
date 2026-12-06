@@ -1,0 +1,44 @@
+{
+  "email": "aliabubakarh121@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16718,
+    "video": 0,
+    "total": 16718
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796545184278",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:22:13.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796545195693",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:22:13.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796545212245",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:22:13.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796545223394",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T08:22:13.105Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T08:22:13.105Z"
+}
