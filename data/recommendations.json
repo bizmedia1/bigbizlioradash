@@ -52,23 +52,5 @@
     ],
     "reward": 3950,
     "updatedAt": "2026-12-05T20:14:32.844Z"
-  },
-  "creator-5": {
-    "creatorId": "creator-5",
-    "creatorName": "Luta Editz",
-    "products": [
-      {
-        "name": "AIR CONDITIONER",
-        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-5-32d92218-4a9e-48dc-b185-bebfc381a0c5-product-1.jpg",
-        "imagePath": "uploads/recommendations/creator-5-32d92218-4a9e-48dc-b185-bebfc381a0c5-product-1.jpg"
-      },
-      {
-        "name": "REFRIGERATOR",
-        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-5-32d92218-4a9e-48dc-b185-bebfc381a0c5-product-2.jpg",
-        "imagePath": "uploads/recommendations/creator-5-32d92218-4a9e-48dc-b185-bebfc381a0c5-product-2.jpg"
-      }
-    ],
-    "reward": 4238,
-    "updatedAt": "2026-12-05T20:17:44.250Z"
   }
 }
