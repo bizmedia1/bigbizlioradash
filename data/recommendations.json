@@ -34,5 +34,23 @@
     ],
     "reward": 3089,
     "updatedAt": "2026-12-06T09:57:15.467Z"
+  },
+  "creator-1": {
+    "creatorId": "creator-1",
+    "creatorName": "Mr Babs",
+    "products": [
+      {
+        "name": "SOYA OIL",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-1.jpg"
+      },
+      {
+        "name": "INSTANT NOODLES",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-2.jpg"
+      }
+    ],
+    "reward": 3978,
+    "updatedAt": "2026-12-06T09:59:00.887Z"
   }
 }
