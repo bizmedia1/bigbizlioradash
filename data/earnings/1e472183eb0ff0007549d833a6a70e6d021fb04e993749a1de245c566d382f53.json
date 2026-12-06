@@ -1,0 +1,76 @@
+{
+  "email": "davidoluebubemiracle360@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11994,
+    "video": 39665.36,
+    "total": 51659.36
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796563267751",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796563282157",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796563293483",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "moniepoint:770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "type": "video",
+      "amount": 8306.55,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 8241.2,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 5318.8,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "sun-king:f686803d-24ad-4b4a-ae4f-3f2a0d995821",
+      "type": "video",
+      "amount": 9382.93,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    },
+    {
+      "id": "sun-king:da60c3d4-fb76-46c9-a727-c5d56d87b6b5",
+      "type": "video",
+      "amount": 8415.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T13:33:39.653Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T13:33:39.653Z"
+}
