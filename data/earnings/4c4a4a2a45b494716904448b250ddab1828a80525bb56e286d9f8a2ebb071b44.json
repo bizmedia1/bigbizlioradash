@@ -2,9 +2,9 @@
   "email": "hassanbrightj@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 94659,
-    "video": 13903.43,
-    "total": 108562.43
+    "leisure": 106653,
+    "video": 22313.940000000002,
+    "total": 128966.93999999999
   },
   "transactions": [
     {
@@ -62,7 +62,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-05T20:10:59.373Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796593846617",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T21:52:58.957Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796593857090",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T21:52:58.957Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796593870273",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T21:52:58.957Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 8410.51,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T21:52:58.957Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:10:59.373Z"
+  "updatedAt": "2026-12-06T21:52:58.957Z"
 }
