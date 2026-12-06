@@ -348,5 +348,15 @@
     "passwordHash": "1a751a8da496d5b26e3624cd76711df2fa282a18fdf479a18d1083cf165f04904831dcf30d84e25020ed03d01ce122d79cb3fdf5b71301eb32a0cd7b999cdbd8",
     "profileImage": "",
     "createdAt": "2026-12-06T13:20:50.624Z"
+  },
+  "omodupeoluwa64@gmail.com": {
+    "fullName": "Odumosu Mary",
+    "email": "omodupeoluwa64@gmail.com",
+    "country": "NG",
+    "phone": "08166218630",
+    "passwordSalt": "242909554129e2867a5098b28a58a56a",
+    "passwordHash": "10dbc505ea59157c91159cd8ea00885a591fe110a3f353909943b07e98a79670bd22b3a79132cec99abe8ef7a6c0e743785f65a1ed7cb61212ee2c54c117c9b4",
+    "profileImage": "",
+    "createdAt": "2026-12-06T16:31:35.964Z"
   }
 }
