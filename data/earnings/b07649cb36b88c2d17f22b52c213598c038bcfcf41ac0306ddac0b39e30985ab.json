@@ -2,9 +2,9 @@
   "email": "pleasantgentle989@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 94659,
-    "video": 15104.02,
-    "total": 109763.02
+    "leisure": 111377,
+    "video": 20512.15,
+    "total": 131889.15000000002
   },
   "transactions": [
     {
@@ -62,7 +62,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-05T20:16:16.670Z"
+    },
+    {
+      "id": "indomie:fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "type": "video",
+      "amount": 5408.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:00:47.258Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796522384670",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:00:47.258Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796522391720",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:00:47.258Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796522400707",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:00:47.258Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796522415581",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T02:00:47.258Z"
     }
   ],
-  "updatedAt": "2026-12-05T20:16:16.670Z"
+  "updatedAt": "2026-12-06T02:00:47.258Z"
 }
