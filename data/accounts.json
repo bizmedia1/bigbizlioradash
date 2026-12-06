@@ -228,5 +228,15 @@
     "passwordHash": "e017dcb49129e6a86aa845a27a495beb0b41123a06e2d469af45f244dab32b1eaec9a966636b1c97ebdaf9f6da5bbddf62d352c6ada9f40966b4fcb4a71b3a3c",
     "profileImage": "",
     "createdAt": "2026-12-05T22:12:51.161Z"
+  },
+  "percentstanley7@gmail.com": {
+    "fullName": "Lotanna Stanley obelogu",
+    "email": "percentstanley7@gmail.com",
+    "country": "NG",
+    "phone": "09169528490",
+    "passwordSalt": "79cc98ce714f04bc3fb8e719e8f22df1",
+    "passwordHash": "439d9d8df894bf2f9b7e8dfef880f82cbc8e8d96f2c11d16bb70e3d4c5288d95390b339d56e64ff19cc10f29c7cfa0ab047d8d1b4df036bdca1b6098d821af70",
+    "profileImage": "",
+    "createdAt": "2026-12-06T01:54:11.266Z"
   }
 }
