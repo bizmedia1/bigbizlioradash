@@ -1,0 +1,36 @@
+{
+  "email": "omodupeoluwa64@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11994,
+    "video": 0,
+    "total": 11994
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796574719501",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T16:34:17.330Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796574735771",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T16:34:17.330Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796574754996",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T16:34:17.330Z"
+    }
+  ],
+  "updatedAt": "2026-12-06T16:34:17.330Z"
+}
