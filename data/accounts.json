@@ -238,5 +238,15 @@
     "passwordHash": "439d9d8df894bf2f9b7e8dfef880f82cbc8e8d96f2c11d16bb70e3d4c5288d95390b339d56e64ff19cc10f29c7cfa0ab047d8d1b4df036bdca1b6098d821af70",
     "profileImage": "",
     "createdAt": "2026-12-06T01:54:11.266Z"
+  },
+  "chilgosenior1@gmail.com": {
+    "fullName": "CHUKWUENYEM chidiogo",
+    "email": "chilgosenior1@gmail.com",
+    "country": "NG",
+    "phone": "09161183966",
+    "passwordSalt": "6b0490eb5dbdcb1adf592d13b8748841",
+    "passwordHash": "de57ecfa3bcad1d4c643651051850559c218b1c0e7c254c154958a879e9505e03f344a52f4530ecd6c163a1501aff7edb5f34ee2dcc338c8cec7df4934c9ab58",
+    "profileImage": "",
+    "createdAt": "2026-12-06T07:58:30.964Z"
   }
 }
