@@ -378,5 +378,15 @@
     "passwordHash": "b14e78f0df183b6c56822ebaef597d9b4e5736c2dcc95d51f6a6b57de74ad276afd2ef0c3d99e47d0f6f12f371b8f7b925276c04963c4673fdc007eda721d5d3",
     "profileImage": "",
     "createdAt": "2026-12-06T19:06:59.492Z"
+  },
+  "abdulbariadamujibrin93@gmail.com": {
+    "fullName": "ABDULBARI ADAMUJIBRIN",
+    "email": "abdulbariadamujibrin93@gmail.com",
+    "country": "NG",
+    "phone": "08087784737",
+    "passwordSalt": "1f9946f5a91e60afcd28d6b23b9533d8",
+    "passwordHash": "91e16305cead5072bf0e39805e95bcc3cb5deb9267334fcfe96006ee165d82bf7bab7f186035d46b484eaabf5182b3e6735e5a2b06d8bf1ddf405bea02cb8554",
+    "profileImage": "",
+    "createdAt": "2026-12-07T09:13:33.752Z"
   }
 }
