@@ -2,9 +2,9 @@
   "email": "gayea9767@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 122280,
+    "leisure": 134274,
     "video": 13612.25,
-    "total": 135892.25
+    "total": 147886.25
   },
   "transactions": [
     {
@@ -118,7 +118,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-06T23:14:01.966Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796685395670",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T23:17:37.689Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796685408444",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T23:17:37.689Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796685418773",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T23:17:37.689Z"
     }
   ],
-  "updatedAt": "2026-12-06T23:14:01.966Z"
+  "updatedAt": "2026-12-07T23:17:37.689Z"
 }
