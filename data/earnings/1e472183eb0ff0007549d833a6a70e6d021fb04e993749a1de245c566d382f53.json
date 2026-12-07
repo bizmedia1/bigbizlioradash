@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 23988,
-    "video": 50845.11,
-    "total": 74833.11
+    "video": 57522.87,
+    "total": 81510.87
   },
   "transactions": [
     {
@@ -110,7 +110,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-07T04:24:24.152Z"
+    },
+    {
+      "id": "access-bank:a7b21041-f6eb-4efe-9523-e86fe8d4e1b3",
+      "type": "video",
+      "amount": 6677.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T04:30:45.078Z"
     }
   ],
-  "updatedAt": "2026-12-07T04:24:24.152Z"
+  "updatedAt": "2026-12-07T04:30:45.078Z"
 }
