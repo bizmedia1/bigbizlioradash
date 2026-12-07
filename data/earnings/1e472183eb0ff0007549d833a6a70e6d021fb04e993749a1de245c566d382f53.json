@@ -2,9 +2,9 @@
   "email": "davidoluebubemiracle360@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 11994,
-    "video": 45325.32,
-    "total": 57319.32
+    "leisure": 23988,
+    "video": 50845.11,
+    "total": 74833.11
   },
   "transactions": [
     {
@@ -78,7 +78,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-06T13:51:30.220Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796617344520",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T04:24:24.152Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796617356267",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T04:24:24.152Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796617369654",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T04:24:24.152Z"
+    },
+    {
+      "id": "bokku:d7a85e10-634f-4e07-908b-9716f9f13a79",
+      "type": "video",
+      "amount": 5519.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T04:24:24.152Z"
     }
   ],
-  "updatedAt": "2026-12-06T13:51:30.220Z"
+  "updatedAt": "2026-12-07T04:24:24.152Z"
 }
