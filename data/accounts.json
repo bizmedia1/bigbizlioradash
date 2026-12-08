@@ -398,5 +398,15 @@
     "passwordHash": "2f8486197a2a8885e3e9a5375364504bba6ca7ba53ac789bc1432a8e63160d4eb391f1afc987c12089e5a0afe6baaf67d9959bb915254fd6d8ca6b6c9d97823a",
     "profileImage": "",
     "createdAt": "2026-12-08T06:05:49.363Z"
+  },
+  "gospelohwesiri7@gmail.com": {
+    "fullName": "Ohwesiri Gospel",
+    "email": "gospelohwesiri7@gmail.com",
+    "country": "NG",
+    "phone": "07036789320",
+    "passwordSalt": "de8c5531bc327ff745c548f5647b0d90",
+    "passwordHash": "3f090baa2157de40ff4d586b6d21278eb5705db4d1514ab1385fac6df2d59bc8a9dd006e27b88f42f9f82e7ae4006d7f8456a4eb373c35dba58c036a8b7da469",
+    "profileImage": "",
+    "createdAt": "2026-12-08T23:18:08.808Z"
   }
 }
