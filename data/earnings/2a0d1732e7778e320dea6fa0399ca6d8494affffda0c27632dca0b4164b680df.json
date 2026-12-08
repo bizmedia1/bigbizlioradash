@@ -2,9 +2,9 @@
   "email": "gospelohwesiri7@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3978,
+    "leisure": 8905,
     "video": 0,
-    "total": 3978
+    "total": 8905
   },
   "transactions": [
     {
@@ -14,7 +14,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-08T23:23:07.551Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796772312563",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T23:26:48.308Z"
     }
   ],
-  "updatedAt": "2026-12-08T23:23:07.551Z"
+  "updatedAt": "2026-12-08T23:26:48.308Z"
 }
