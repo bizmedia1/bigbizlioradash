@@ -2,9 +2,9 @@
   "email": "faithygal666@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 16718,
-    "video": 56469.600000000006,
-    "total": 73187.6
+    "leisure": 28712,
+    "video": 65329.19,
+    "total": 94041.19
   },
   "transactions": [
     {
@@ -102,7 +102,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-08T13:18:30.805Z"
+    },
+    {
+      "id": "bokku:d7a85e10-634f-4e07-908b-9716f9f13a79",
+      "type": "video",
+      "amount": 8859.59,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T13:25:35.932Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796736279925",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T13:25:35.932Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796736293654",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T13:25:35.932Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796736307718",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T13:25:35.932Z"
     }
   ],
-  "updatedAt": "2026-12-08T13:18:30.805Z"
+  "updatedAt": "2026-12-08T13:25:35.932Z"
 }
