@@ -388,5 +388,15 @@
     "passwordHash": "91e16305cead5072bf0e39805e95bcc3cb5deb9267334fcfe96006ee165d82bf7bab7f186035d46b484eaabf5182b3e6735e5a2b06d8bf1ddf405bea02cb8554",
     "profileImage": "",
     "createdAt": "2026-12-07T09:13:33.752Z"
+  },
+  "pstrickalex@gmail.com": {
+    "fullName": "Tolulope Harry",
+    "email": "pstrickalex@gmail.com",
+    "country": "NG",
+    "phone": "09061424789",
+    "passwordSalt": "25ab1244655cd5d7e689d84e46603508",
+    "passwordHash": "2f8486197a2a8885e3e9a5375364504bba6ca7ba53ac789bc1432a8e63160d4eb391f1afc987c12089e5a0afe6baaf67d9959bb915254fd6d8ca6b6c9d97823a",
+    "profileImage": "",
+    "createdAt": "2026-12-08T06:05:49.363Z"
   }
 }
