@@ -2,9 +2,9 @@
   "email": "bar_amy@yahoo.com",
   "balances": {
     "commission": 0,
-    "leisure": 11994,
+    "leisure": 15972,
     "video": 60500.83,
-    "total": 72494.83
+    "total": 76472.83
   },
   "transactions": [
     {
@@ -94,7 +94,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-07T19:25:33.486Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796671546270",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:12:40.315Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:25:33.486Z"
+  "updatedAt": "2026-12-08T12:12:40.315Z"
 }
