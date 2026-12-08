@@ -2,9 +2,9 @@
   "email": "okoyechristabel915@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 110312,
+    "leisure": 122306,
     "video": 0,
-    "total": 110312
+    "total": 122306
   },
   "transactions": [
     {
@@ -78,7 +78,31 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-07T13:47:30.146Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796731093237",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:10:01.892Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796731101241",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:10:01.892Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796731109403",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:10:01.892Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:47:30.146Z"
+  "updatedAt": "2026-12-08T12:10:01.892Z"
 }
