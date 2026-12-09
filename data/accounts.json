@@ -438,5 +438,15 @@
     "passwordHash": "559868d9600b40a34eca268ccec5671a47505d8c6bb65413c3c881ba44aada5c31ed419d7d1df5235493a999e1c3a7ee91230136a8f66a555d228124aadef15e",
     "profileImage": "",
     "createdAt": "2026-12-09T17:12:27.340Z"
+  },
+  "sabitu0942@gmail.com": {
+    "fullName": "Sabitu Umar mkr",
+    "email": "sabitu0942@gmail.com",
+    "country": "NG",
+    "phone": "08133797939",
+    "passwordSalt": "e5e40fee21a38682165530cf3761fe99",
+    "passwordHash": "5839257cd0edd449f8cdd5e8cd868bacb6d6b027b57fe9575a50aa0e0617a8009518f3939c0a3e77c3a6a7f568536af6d561e36121cf7b4f34b323001144e557",
+    "profileImage": "",
+    "createdAt": "2026-12-09T20:09:32.138Z"
   }
 }
