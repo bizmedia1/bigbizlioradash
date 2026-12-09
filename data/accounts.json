@@ -428,5 +428,15 @@
     "passwordHash": "4bec2dbc689bd8336e17884b4081c88623a2295788a38ae83221a257ad7b5ccb24c5bba7365bf756b7cf0622f8539e2ef69fcf4f7209b24aee697c839e600d2a",
     "profileImage": "",
     "createdAt": "2026-12-09T10:58:42.948Z"
+  },
+  "synergyassociates2012@gmail.com": {
+    "fullName": "Chinyere Odibo",
+    "email": "synergyassociates2012@gmail.com",
+    "country": "NG",
+    "phone": "09067422801",
+    "passwordSalt": "772e168f6494aefd2476dbe01655851d",
+    "passwordHash": "559868d9600b40a34eca268ccec5671a47505d8c6bb65413c3c881ba44aada5c31ed419d7d1df5235493a999e1c3a7ee91230136a8f66a555d228124aadef15e",
+    "profileImage": "",
+    "createdAt": "2026-12-09T17:12:27.340Z"
   }
 }
