@@ -418,5 +418,15 @@
     "passwordHash": "32d4b72d1cfbb1fd5f61c610c50fd23051f9e8cee993ec5d1373666497b3ee6ad0c593397bd4d9d8c12f1250b1212ad0e423d08ef426f59fa9f6cf7a81fa93ef",
     "profileImage": "",
     "createdAt": "2026-12-09T06:57:45.268Z"
+  },
+  "deekenny092@gmail.com": {
+    "fullName": "Kenny dee",
+    "email": "deekenny092@gmail.com",
+    "country": "NG",
+    "phone": "07037648587",
+    "passwordSalt": "4443542fa4a09b30471636760eb0842e",
+    "passwordHash": "4bec2dbc689bd8336e17884b4081c88623a2295788a38ae83221a257ad7b5ccb24c5bba7365bf756b7cf0622f8539e2ef69fcf4f7209b24aee697c839e600d2a",
+    "profileImage": "",
+    "createdAt": "2026-12-09T10:58:42.948Z"
   }
 }
