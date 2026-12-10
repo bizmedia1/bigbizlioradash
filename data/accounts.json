@@ -458,5 +458,15 @@
     "passwordHash": "66dd103d633c0afda409af9e7cfb2a2b7f71a7f26c694c03cb638df453d058b558f2be8d6b0172555c6122f42343e77e930a44c7e4f0c7e8179ca42a171b044a",
     "profileImage": "",
     "createdAt": "2026-12-09T23:42:13.108Z"
+  },
+  "donaldhack83@gmail.com": {
+    "fullName": "David David",
+    "email": "donaldhack83@gmail.com",
+    "country": "NG",
+    "phone": "08125563845",
+    "passwordSalt": "9f5fc145e7175161091f991bc146395a",
+    "passwordHash": "dcee2b2fc7487e276ca34ff9395d316721a59cf04cd35a702be3e7b6f9194c333010f1c0e1ffe387167e88274ce0ae1c20530d3d5174e50cdd384032d178183b",
+    "profileImage": "",
+    "createdAt": "2026-12-10T19:10:56.241Z"
   }
 }
