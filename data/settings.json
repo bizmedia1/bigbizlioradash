@@ -1,5 +1,5 @@
 {
-  "paymentAmount": 9500,
+  "paymentAmount": 100,
   "paymentMethods": {
     "paga": true,
     "manualBank": false
