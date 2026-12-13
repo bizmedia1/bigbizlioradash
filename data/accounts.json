@@ -468,5 +468,22 @@
     "passwordHash": "dcee2b2fc7487e276ca34ff9395d316721a59cf04cd35a702be3e7b6f9194c333010f1c0e1ffe387167e88274ce0ae1c20530d3d5174e50cdd384032d178183b",
     "profileImage": "",
     "createdAt": "2026-12-10T19:10:56.241Z"
+  },
+  "omalicha@gmail.com": {
+    "fullName": "Oma Kaisen",
+    "email": "omalicha@gmail.com",
+    "country": "NG",
+    "phone": "09124848484",
+    "passwordSalt": "0cddc4b3b9d55f2fddb69a3efcce65ac",
+    "passwordHash": "6b81f9c859bb93f714120c20e0b94c50106f89b69d16ea6b91e1520d4f621dbde25fb07e3ee0494d56598d1f43cfd20cdb634e5c839e58f96f30d004314dd972",
+    "profileImage": "",
+    "createdAt": "2026-12-13T19:21:13.059Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
