@@ -1009,10 +1009,14 @@ button:disabled { cursor:not-allowed; opacity:.55; }
     </div>
 
     <div class="panel">
-      <h2>Payment Amount</h2>
+      <h2>Activation Fees</h2>
       <div class="field">
-        <label for="paymentAmount">Amount (₦)</label>
-        <input id="paymentAmount" type="number" min="100">
+        <label for="businessPaymentAmount">Business Activation Fee (₦)</label>
+        <input id="businessPaymentAmount" type="number" min="100" step="1">
+      </div>
+      <div class="field">
+        <label for="individualPaymentAmount">Individual Activation Fee (₦)</label>
+        <input id="individualPaymentAmount" type="number" min="100" step="1">
       </div>
     </div>
 
@@ -1359,7 +1363,13 @@ function loadForm(data) {
     `${data.adminName || "Liora"}'s Admin Dashboard`;
 
   $("adminName").value = data.adminName || "";
-  $("paymentAmount").value = data.paymentAmount || 15000;
+
+  $("businessPaymentAmount").value =
+    data.businessPaymentAmount ?? 6300;
+
+  $("individualPaymentAmount").value =
+    data.individualPaymentAmount ?? 3100;
+
   $("paga").checked = Boolean(data.paymentMethods?.paga);
   $("manualBankEnabled").checked =
     Boolean(data.paymentMethods?.manualBank);
@@ -1787,20 +1797,41 @@ $("save-settings").addEventListener("click",async()=>{
     return;
   }
 
-  const amount = Number($("paymentAmount").value);
+  const businessAmount = Number(
+    $("businessPaymentAmount").value
+  );
 
-  if (!Number.isFinite(amount) || amount < 100) {
-    showMessage("Enter a valid payment amount.","error");
+  const individualAmount = Number(
+    $("individualPaymentAmount").value
+  );
+
+  if (!Number.isFinite(businessAmount) || businessAmount < 100) {
+    showMessage(
+      "Enter a valid Business activation fee (minimum ₦100).",
+      "error"
+    );
+    return;
+  }
+
+  if (!Number.isFinite(individualAmount) || individualAmount < 100) {
+    showMessage(
+      "Enter a valid Individual activation fee (minimum ₦100).",
+      "error"
+    );
     return;
   }
 
   const payload = {
     adminName:$("adminName").value.trim(),
-    paymentAmount:amount,
+
+    businessPaymentAmount:businessAmount,
+    individualPaymentAmount:individualAmount,
+
     paymentMethods:{
       paga:$("paga").checked,
       manualBank:$("manualBankEnabled").checked
     },
+
     manualBank:{
       accountNumber:$("accountNumber").value.trim(),
       bankName:$("bankName").value.trim(),
@@ -1876,82 +1907,21 @@ function formatBrandStatusDate(value) {
 
   const date = new Date(value);
 
-  if (Number.isNaN(date.getTime())) {
-    return "Recently published";
-  }
+  if (Number.isNaN(date.getTime())) return "Recently published";
 
-  return date.toLocaleString();
-}
-
-function renderBrandStatusPosts() {
-  const list = $("brand-posts-list");
-  const count = $("brand-post-count");
-
-  count.textContent =
-    `${brandStatusPosts.length} ${
-      brandStatusPosts.length === 1 ? "post" : "posts"
-    }`;
-
-  if (!brandStatusPosts.length) {
-    list.innerHTML = `
-      <div class="brand-post-empty">
-        No status posts have been published yet.
-      </div>
-    `;
-    return;
-  }
-
-  list.innerHTML = brandStatusPosts.map(post=>{
-    const brandName = escapeHTML(
-      getBrandStatusName(post.brandId)
-    );
-
-    const caption = escapeHTML(
-      post.caption || "No caption"
-    );
-
-    const mediaUrl = escapeHTML(post.mediaUrl);
-
-    const thumbnail = post.mediaType === "image"
-      ? `<img class="brand-post-thumb"
-          src="${mediaUrl}"
-          alt=""
-          loading="lazy"
-          onerror="this.style.display='none'">`
-      : `<div class="brand-post-thumb brand-post-video">VIDEO</div>`;
-
-    return `
-      <article class="brand-post-item">
-        ${thumbnail}
-
-        <div class="brand-post-info">
-          <strong>${brandName}</strong>
-          <p>${caption}</p>
-          <small>
-            ${post.mediaType === "video" ? "Video" : "Image"}
-            · ${escapeHTML(formatBrandStatusDate(post.createdAt))}
-          </small>
-        </div>
-
-        <button type="button"
-          class="brand-post-delete"
-          data-delete-brand-post="${escapeHTML(post.id)}">
-          Delete
-        </button>
-      </article>
-    `;
-  }).join("");
+  return date.toLocaleString("en-NG",{
+    dateStyle:"medium",
+    timeStyle:"short"
+  });
 }
 
 async function loadBrands() {
-  if (!adminSecret) return;
+  if (!adminSecret || brandStatusBusy) return;
 
-  $("refresh-brand-posts").disabled = true;
-  $("refresh-brand-posts").textContent = "Loading...";
+  brandStatusBusy = true;
 
-  $("brand-posts-list").innerHTML = `
-    <div class="brand-post-empty">Loading published posts...</div>
-  `;
+  $("brand-posts-list").innerHTML =
+    '<div class="loading-state">Loading published posts...</div>';
 
   try {
     const response = await fetch(BRAND_API,{
@@ -1962,111 +1932,67 @@ async function loadBrands() {
 
     const result = await response.json();
 
-    if (!response.ok || !result.ok) {
-      throw new Error(result.message || "Unable to load published posts.");
+    if (!response.ok) {
+      throw new Error(result.message || "Unable to load brand posts.");
     }
 
     brandStatusPosts = Array.isArray(result.posts)
       ? result.posts
       : [];
 
-    renderBrandStatusPosts();
+    renderBrandPosts();
 
   } catch(error) {
-    console.error("Load brand status posts:",error);
-
-    $("brand-posts-list").innerHTML = `
-      <div class="brand-post-empty">
-        ${escapeHTML(error.message || "Unable to load posts.")}
-      </div>
-    `;
-
+    $("brand-posts-list").innerHTML =
+      `<div class="brand-post-empty">${escapeHTML(error.message)}</div>`;
   } finally {
-    $("refresh-brand-posts").disabled = false;
-    $("refresh-brand-posts").textContent = "↻ Refresh";
+    brandStatusBusy = false;
   }
 }
 
-$("brand-status-form").addEventListener("submit",async event=>{
-  event.preventDefault();
+function renderBrandPosts() {
+  $("brand-post-count").textContent =
+    `${brandStatusPosts.length} ${brandStatusPosts.length===1?"post":"posts"}`;
 
-  if (brandStatusBusy) return;
-
-  const brandId = $("status-brand").value;
-  const mediaType = $("status-media-type").value;
-  const mediaUrl = $("status-media-url").value.trim();
-  const caption = $("status-caption").value.trim();
-
-  if (!brandId || !mediaUrl) {
-    showBrandStatusMessage(
-      "Select a brand and provide a media URL.",
-      "error"
-    );
+  if (!brandStatusPosts.length) {
+    $("brand-posts-list").innerHTML =
+      '<div class="brand-post-empty">No published posts yet.</div>';
     return;
   }
 
-  brandStatusBusy = true;
+  $("brand-posts-list").innerHTML = brandStatusPosts.map(post=>{
+    const brand = getBrandStatusName(post.brand);
+    const mediaType = post.mediaType || "image";
+    const mediaURL = post.mediaUrl || post.mediaURL || "";
+    const caption = post.caption || "";
 
-  const button = $("publish-brand-status");
-  button.disabled = true;
-  button.textContent = "Publishing...";
+    const thumb = mediaType==="video"
+      ? `<div class="brand-post-thumb brand-post-video">VIDEO</div>`
+      : `<img class="brand-post-thumb" src="${escapeHTML(mediaURL)}" alt="">`;
 
-  clearBrandStatusMessage();
+    return `
+      <article class="brand-post-item">
+        ${thumb}
+        <div class="brand-post-info">
+          <strong>${escapeHTML(brand)}</strong>
+          <p>${escapeHTML(caption || "No caption")}</p>
+          <small>${escapeHTML(formatBrandStatusDate(post.createdAt))}</small>
+        </div>
+        <button class="brand-post-delete"
+          data-delete-brand-post="${escapeHTML(post.id)}">Delete</button>
+      </article>`;
+  }).join("");
 
-  try {
-    const response = await fetch(BRAND_API,{
-      method:"POST",
-      headers:brandStatusHeaders(),
-      body:JSON.stringify({
-        brandId,
-        mediaType,
-        mediaUrl,
-        caption
-      })
+  document.querySelectorAll("[data-delete-brand-post]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      deleteBrandPost(button.dataset.deleteBrandPost,button);
     });
+  });
+}
 
-    const result = await response.json();
+async function deleteBrandPost(id,button) {
+  if (!id || !confirm("Delete this published brand post?")) return;
 
-    if (!response.ok || !result.ok) {
-      throw new Error(result.message || "Unable to publish status.");
-    }
-
-    $("brand-status-form").reset();
-
-    showBrandStatusMessage(
-      "Status published successfully.",
-      "success"
-    );
-
-    await loadBrands();
-
-  } catch(error) {
-    console.error("Publish brand status:",error);
-
-    showBrandStatusMessage(
-      error.message || "Unable to publish status.",
-      "error"
-    );
-
-  } finally {
-    brandStatusBusy = false;
-    button.disabled = false;
-    button.textContent = "Publish Status";
-  }
-});
-
-$("brand-posts-list").addEventListener("click",async event=>{
-  const button = event.target.closest("[data-delete-brand-post]");
-
-  if (!button || brandStatusBusy) return;
-
-  const postId = button.getAttribute("data-delete-brand-post");
-
-  if (!postId) return;
-
-  if (!confirm("Delete this published status?")) return;
-
-  brandStatusBusy = true;
   button.disabled = true;
   button.textContent = "Deleting...";
 
@@ -2074,35 +2000,68 @@ $("brand-posts-list").addEventListener("click",async event=>{
     const response = await fetch(BRAND_API,{
       method:"DELETE",
       headers:brandStatusHeaders(),
-      body:JSON.stringify({id:postId})
+      body:JSON.stringify({id})
     });
 
     const result = await response.json();
 
-    if (!response.ok || !result.ok) {
-      throw new Error(result.message || "Unable to delete status.");
+    if (!response.ok) {
+      throw new Error(result.message || "Unable to delete post.");
     }
 
-    showBrandStatusMessage(
-      "Status deleted successfully.",
-      "success"
-    );
-
+    showBrandStatusMessage("Post deleted successfully.");
     await loadBrands();
 
   } catch(error) {
-    console.error("Delete brand status:",error);
-
-    showBrandStatusMessage(
-      error.message || "Unable to delete status.",
-      "error"
-    );
-
+    showBrandStatusMessage(error.message,"error");
     button.disabled = false;
     button.textContent = "Delete";
+  }
+}
 
+$("brand-status-form").addEventListener("submit",async event=>{
+  event.preventDefault();
+
+  if (!adminSecret) return;
+
+  const payload = {
+    brand:$("status-brand").value,
+    mediaType:$("status-media-type").value,
+    mediaUrl:$("status-media-url").value.trim(),
+    caption:$("status-caption").value.trim()
+  };
+
+  if (!payload.brand || !payload.mediaUrl) {
+    showBrandStatusMessage("Complete the required fields.","error");
+    return;
+  }
+
+  $("publish-brand-status").disabled = true;
+  $("publish-brand-status").textContent = "Publishing...";
+  clearBrandStatusMessage();
+
+  try {
+    const response = await fetch(BRAND_API,{
+      method:"POST",
+      headers:brandStatusHeaders(),
+      body:JSON.stringify(payload)
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.message || "Unable to publish status.");
+    }
+
+    $("brand-status-form").reset();
+    showBrandStatusMessage("Brand status published successfully.");
+    await loadBrands();
+
+  } catch(error) {
+    showBrandStatusMessage(error.message,"error");
   } finally {
-    brandStatusBusy = false;
+    $("publish-brand-status").disabled = false;
+    $("publish-brand-status").textContent = "Publish Status";
   }
 });
 
@@ -2112,128 +2071,56 @@ $("refresh-brand-posts").addEventListener("click",loadBrands);
    PRODUCT RECOMMENDATIONS
 ========================================= */
 
-function recommendationMessage(message,type="success") {
+function recommendationHeaders() {
+  return {
+    "Authorization":`Bearer ${adminSecret}`
+  };
+}
+
+function showRecommendationMessage(message,type="success") {
   const element = $("recommendation-message");
+
   element.textContent = message;
   element.className = `recommend-message ${type}`;
 }
 
-function creatorName(id) {
+function getRecommendationCreatorName(id) {
   const creator = RECOMMENDATION_CREATORS.find(item=>item.id===id);
   return creator ? creator.name : id;
 }
 
-function previewRecommendationImage(input,previewId) {
-  const file = input.files?.[0];
+function previewRecommendationImage(inputId,previewId) {
+  const input = $(inputId);
   const preview = $(previewId);
 
-  if (!file) {
-    preview.textContent = "Product image preview";
-    return;
-  }
+  input.addEventListener("change",()=>{
+    const file = input.files?.[0];
 
-  if (!["image/jpeg","image/png","image/webp"].includes(file.type)) {
-    input.value = "";
-    preview.textContent = "Product image preview";
-    recommendationMessage("Use a JPEG, PNG or WebP image.","error");
-    return;
-  }
+    if (!file) {
+      preview.textContent = "Product image preview";
+      return;
+    }
 
-  if (file.size > 1400000) {
-    input.value = "";
-    preview.textContent = "Product image preview";
-    recommendationMessage("Each image must be smaller than 1.4 MB.","error");
-    return;
-  }
+    if (!file.type.startsWith("image/")) {
+      input.value = "";
+      preview.textContent = "Please select an image.";
+      return;
+    }
 
-  const url = URL.createObjectURL(file);
-  recommendationPreviewURLs.push(url);
+    const url = URL.createObjectURL(file);
+    recommendationPreviewURLs.push(url);
 
-  preview.innerHTML = "";
-
-  const img = document.createElement("img");
-  img.src = url;
-  img.alt = "Product preview";
-
-  preview.appendChild(img);
-}
-
-$("recommend-image-1").addEventListener("change",event=>{
-  previewRecommendationImage(event.target,"recommend-preview-1");
-});
-
-$("recommend-image-2").addEventListener("change",event=>{
-  previewRecommendationImage(event.target,"recommend-preview-2");
-});
-
-function fileToBase64(file) {
-  return new Promise((resolve,reject)=>{
-    const reader = new FileReader();
-
-    reader.onload = ()=>{
-      const result = String(reader.result || "");
-      resolve(result);
-    };
-
-    reader.onerror = ()=>{
-      reject(new Error("Unable to read selected image."));
-    };
-
-    reader.readAsDataURL(file);
+    preview.innerHTML = `<img src="${url}" alt="Product preview">`;
   });
 }
 
-function renderRecommendationSettings() {
-  const container = $("recommendation-brands");
-  const entries = Object.entries(recommendationData || {});
-
-  if (!entries.length) {
-    container.innerHTML = `
-      <div class="empty-state">
-        No recommendations have been uploaded yet.
-      </div>
-    `;
-    return;
-  }
-
-  container.innerHTML = entries.map(([id,item])=>{
-    const products = Array.isArray(item.products) ? item.products : [];
-
-    return `
-      <article class="recommend-saved-card">
-
-        <div class="recommend-saved-top">
-          <strong>${escapeHTML(creatorName(id))}</strong>
-
-          <button type="button"
-            class="recommend-delete"
-            data-delete-recommendation="${escapeHTML(id)}">
-            Delete
-          </button>
-        </div>
-
-        <div class="recommend-saved-products">
-          ${products.map(product=>`
-            <div class="recommend-saved-product">
-              <img src="${escapeHTML(product.image || "")}"
-                alt="${escapeHTML(product.name || "Product")}"
-                loading="lazy">
-              <p>${escapeHTML(product.name || "Unnamed product")}</p>
-            </div>
-          `).join("")}
-        </div>
-
-        <div class="recommend-saved-reward">
-          Reward: ${escapeHTML(formatMoney(item.reward))}
-        </div>
-
-      </article>
-    `;
-  }).join("");
-}
+previewRecommendationImage("recommend-image-1","recommend-preview-1");
+previewRecommendationImage("recommend-image-2","recommend-preview-2");
 
 async function loadRecommendationSettings() {
-  if (!adminSecret) return;
+  if (!adminSecret || recommendationBusy) return;
+
+  recommendationBusy = true;
 
   $("recommendation-brands").innerHTML =
     '<div class="loading-state">Loading recommendations...</div>';
@@ -2241,171 +2128,203 @@ async function loadRecommendationSettings() {
   try {
     const response = await fetch(RECOMMENDATION_API,{
       method:"GET",
-      headers:authHeaders(),
+      headers:recommendationHeaders(),
       cache:"no-store"
     });
 
     const result = await response.json();
 
-    if (!response.ok || !result.ok) {
+    if (!response.ok) {
       throw new Error(result.message || "Unable to load recommendations.");
     }
 
     recommendationData = result.recommendations || {};
-    renderRecommendationSettings();
+    renderRecommendations();
 
   } catch(error) {
     $("recommendation-brands").innerHTML =
       `<div class="empty-state">${escapeHTML(error.message)}</div>`;
+  } finally {
+    recommendationBusy = false;
   }
 }
 
-$("recommendation-form").addEventListener("submit",async event=>{
-  event.preventDefault();
+function renderRecommendations() {
+  const recommendations = Array.isArray(recommendationData)
+    ? recommendationData
+    : Object.values(recommendationData || {});
 
-  if (!adminSecret || recommendationBusy) return;
-
-  const creatorId = $("recommend-creator").value;
-  const imageOne = $("recommend-image-1").files?.[0];
-  const imageTwo = $("recommend-image-2").files?.[0];
-  const nameOne = $("recommend-name-1").value.trim();
-  const nameTwo = $("recommend-name-2").value.trim();
-  const reward = Number($("recommend-reward").value);
-
-  if (!creatorId || !imageOne || !imageTwo || !nameOne || !nameTwo) {
-    recommendationMessage(
-      "Complete all fields and select both product images.",
-      "error"
-    );
+  if (!recommendations.length) {
+    $("recommendation-brands").innerHTML =
+      '<div class="empty-state">No recommendations uploaded yet.</div>';
     return;
   }
 
-  if (
-    !Number.isSafeInteger(reward) ||
-    reward < 1 ||
-    reward > 100000000
-  ) {
-    recommendationMessage("Enter a valid reward amount.","error");
-    return;
-  }
+  $("recommendation-brands").innerHTML = recommendations.map(item=>{
+    const creatorName = getRecommendationCreatorName(item.creator);
+    const products = Array.isArray(item.products) ? item.products : [];
 
-  const validTypes = ["image/jpeg","image/png","image/webp"];
+    const productHTML = products.map(product=>`
+      <div class="recommend-saved-product">
+        <img src="${escapeHTML(product.imageUrl || product.image || "")}"
+          alt="${escapeHTML(product.name || "Product")}">
+        <p>${escapeHTML(product.name || "Unnamed product")}</p>
+      </div>
+    `).join("");
 
-  if (
-    !validTypes.includes(imageOne.type) ||
-    !validTypes.includes(imageTwo.type)
-  ) {
-    recommendationMessage("Only JPEG, PNG and WebP images are accepted.","error");
-    return;
-  }
+    return `
+      <article class="recommend-saved-card">
+        <div class="recommend-saved-top">
+          <strong>${escapeHTML(creatorName)}</strong>
+          <button class="recommend-delete"
+            data-delete-recommendation="${escapeHTML(item.id)}">Delete</button>
+        </div>
 
-  if (imageOne.size > 1400000 || imageTwo.size > 1400000) {
-    recommendationMessage("Each image must be smaller than 1.4 MB.","error");
-    return;
-  }
+        <div class="recommend-saved-products">
+          ${productHTML}
+        </div>
 
-  const button = $("save-recommendation");
+        <div class="recommend-saved-reward">
+          Reward: ${escapeHTML(formatMoney(item.rewardAmount || item.reward || 0))}
+        </div>
+      </article>`;
+  }).join("");
 
-  recommendationBusy = true;
-  button.disabled = true;
-  button.textContent = "Uploading...";
-
-  try {
-    const [productOneImage,productTwoImage] = await Promise.all([
-      fileToBase64(imageOne),
-      fileToBase64(imageTwo)
-    ]);
-
-    const response = await fetch(RECOMMENDATION_API,{
-      method:"POST",
-      headers:authHeaders(),
-      body:JSON.stringify({
-        creatorId,
-        productOneName:nameOne,
-        productTwoName:nameTwo,
-        productOneImage,
-        productTwoImage,
-        reward
-      })
+  document.querySelectorAll("[data-delete-recommendation]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      deleteRecommendation(button.dataset.deleteRecommendation,button);
     });
+  });
+}
 
-    const result = await response.json();
+async function deleteRecommendation(id,button) {
+  if (!id || !confirm("Delete this recommendation?")) return;
 
-    if (!response.ok || !result.ok) {
-      throw new Error(result.message || "Unable to save recommendation.");
-    }
-
-    recommendationData = result.recommendations || {};
-
-    $("recommendation-form").reset();
-    clearRecommendationPreviews();
-
-    $("recommend-preview-1").textContent = "Product image preview";
-    $("recommend-preview-2").textContent = "Product image preview";
-
-    renderRecommendationSettings();
-
-    recommendationMessage(
-      "Recommendation saved successfully.",
-      "success"
-    );
-
-  } catch(error) {
-    recommendationMessage(error.message,"error");
-
-  } finally {
-    recommendationBusy = false;
-    button.disabled = false;
-    button.textContent = "Save Recommendation";
-  }
-});
-
-$("recommendation-brands").addEventListener("click",async event=>{
-  const button = event.target.closest("[data-delete-recommendation]");
-
-  if (!button || recommendationBusy) return;
-
-  const creatorId = button.dataset.deleteRecommendation;
-
-  if (!creatorId) return;
-
-  if (!confirm(`Delete ${creatorName(creatorId)}'s recommendation?`)) {
-    return;
-  }
-
-  recommendationBusy = true;
   button.disabled = true;
   button.textContent = "Deleting...";
 
   try {
     const response = await fetch(RECOMMENDATION_API,{
       method:"DELETE",
-      headers:authHeaders(),
-      body:JSON.stringify({creatorId})
+      headers:{
+        ...recommendationHeaders(),
+        "Content-Type":"application/json"
+      },
+      body:JSON.stringify({id})
     });
 
     const result = await response.json();
 
-    if (!response.ok || !result.ok) {
+    if (!response.ok) {
       throw new Error(result.message || "Unable to delete recommendation.");
     }
 
-    recommendationData = result.recommendations || {};
-    renderRecommendationSettings();
-
-    recommendationMessage(
-      "Recommendation deleted successfully.",
-      "success"
-    );
+    showRecommendationMessage("Recommendation deleted successfully.");
+    await loadRecommendationSettings();
 
   } catch(error) {
-    recommendationMessage(error.message,"error");
+    showRecommendationMessage(error.message,"error");
+    button.disabled = false;
+    button.textContent = "Delete";
+  }
+}
 
+function fileToDataURL(file) {
+  return new Promise((resolve,reject)=>{
+    const reader = new FileReader();
+
+    reader.onload = ()=>resolve(reader.result);
+    reader.onerror = ()=>reject(new Error("Unable to read selected image."));
+
+    reader.readAsDataURL(file);
+  });
+}
+
+$("recommendation-form").addEventListener("submit",async event=>{
+  event.preventDefault();
+
+  if (!adminSecret) return;
+
+  const creator = $("recommend-creator").value;
+  const image1 = $("recommend-image-1").files?.[0];
+  const image2 = $("recommend-image-2").files?.[0];
+  const name1 = $("recommend-name-1").value.trim();
+  const name2 = $("recommend-name-2").value.trim();
+  const rewardAmount = Number($("recommend-reward").value);
+
+  if (!creator || !image1 || !image2 || !name1 || !name2) {
+    showRecommendationMessage("Complete all recommendation fields.","error");
+    return;
+  }
+
+  if (!Number.isFinite(rewardAmount) || rewardAmount < 1) {
+    showRecommendationMessage("Enter a valid reward amount.","error");
+    return;
+  }
+
+  $("save-recommendation").disabled = true;
+  $("save-recommendation").textContent = "Saving...";
+  showRecommendationMessage("");
+
+  try {
+    const [imageData1,imageData2] = await Promise.all([
+      fileToDataURL(image1),
+      fileToDataURL(image2)
+    ]);
+
+    const payload = {
+      creator,
+      rewardAmount,
+      products:[
+        {
+          name:name1,
+          imageData:imageData1
+        },
+        {
+          name:name2,
+          imageData:imageData2
+        }
+      ]
+    };
+
+    const response = await fetch(RECOMMENDATION_API,{
+      method:"POST",
+      headers:{
+        ...recommendationHeaders(),
+        "Content-Type":"application/json"
+      },
+      body:JSON.stringify(payload)
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.message || "Unable to save recommendation.");
+    }
+
+    $("recommendation-form").reset();
+    $("recommend-preview-1").textContent = "Product image preview";
+    $("recommend-preview-2").textContent = "Product image preview";
+
+    clearRecommendationPreviews();
+
+    showRecommendationMessage("Recommendation saved successfully.");
+    await loadRecommendationSettings();
+
+  } catch(error) {
+    showRecommendationMessage(error.message,"error");
   } finally {
-    recommendationBusy = false;
+    $("save-recommendation").disabled = false;
+    $("save-recommendation").textContent = "Save Recommendation";
   }
 });
 
+/* =========================================
+   INITIAL STATE
+========================================= */
+
+$("login-screen").classList.remove("hidden");
+$("dashboard").classList.remove("unlocked");
 </script>
 
 </body>
