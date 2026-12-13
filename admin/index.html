@@ -12,914 +12,152 @@
 
 <style>
 :root {
-  --dark:#080808;
-  --green:#111111;
-  --sage:#A8A29A;
-  --light:#202020;
-  --cream:#0B0B0B;
-  --yellow:#F8B719;
-  --gold:#D6A62E;
-  --white:#FFFFFF;
-  --text:#F5F0E6;
-  --muted:#A8A29A;
-  --border:#292929;
-  --red:#D94B43;
-  --success:#38B875;
-  --panel:#141414;
-  --input:#0D0D0D;
+  --dark:#080808;--green:#111111;--sage:#A8A29A;--light:#202020;
+  --cream:#0B0B0B;--yellow:#F8B719;--gold:#D6A62E;--white:#FFFFFF;
+  --text:#F5F0E6;--muted:#A8A29A;--border:#292929;
+  --red:#D94B43;--success:#38B875;--panel:#141414;--input:#0D0D0D;
 }
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--text);font-family:'Inter',sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.55}
+.hidden{display:none!important}
 
-* { box-sizing:border-box; }
-
-body {
-  margin:0;
-  background:var(--cream);
-  color:var(--text);
-  font-family:'Inter',sans-serif;
+#login-screen{
+  position:fixed;inset:0;z-index:9999;display:flex;align-items:center;
+  justify-content:center;padding:24px;
+  background:radial-gradient(circle at top right,rgba(248,183,25,.15),transparent 48%),
+  radial-gradient(circle at bottom left,rgba(214,166,46,.10),transparent 45%),
+  linear-gradient(145deg,#000000,#101010 65%,#1A160B)
 }
-
-button,input,textarea,select { font:inherit; }
-button { cursor:pointer; }
-button:disabled { cursor:not-allowed; opacity:.55; }
-.hidden { display:none !important; }
-
-#login-screen {
-  position:fixed;
-  inset:0;
-  z-index:9999;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:24px;
-  background:
-    radial-gradient(circle at top right,rgba(248,183,25,.15),transparent 48%),
-    radial-gradient(circle at bottom left,rgba(214,166,46,.10),transparent 45%),
-    linear-gradient(145deg,#000000,#101010 65%,#1A160B);
+.login-card{
+  width:100%;max-width:410px;padding:34px 26px;border:1px solid #393124;
+  border-radius:25px;background:#141414;box-shadow:0 25px 80px rgba(0,0,0,.55)
 }
-
-.login-card {
-  width:100%;
-  max-width:410px;
-  padding:34px 26px;
-  border:1px solid #393124;
-  border-radius:25px;
-  background:#141414;
-  box-shadow:0 25px 80px rgba(0,0,0,.55);
+.login-brand{font-family:'Unbounded',sans-serif;font-size:27px;font-weight:700;color:var(--yellow);margin-bottom:9px}
+.login-subtitle{color:var(--muted);font-size:14px;line-height:1.6;margin-bottom:28px}
+.login-label{display:block;font-size:13px;font-weight:700;margin-bottom:9px}
+.password-box{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:13px;background:var(--input);overflow:hidden}
+.password-box:focus-within{border-color:var(--gold);box-shadow:0 0 0 4px rgba(214,166,46,.10)}
+.password-box input{width:100%;min-width:0;padding:16px;border:0;outline:0;background:transparent;color:var(--text)}
+.password-box button{border:0;padding:14px;background:transparent;color:var(--yellow);font-weight:700}
+.login-button{
+  width:100%;padding:16px;margin-top:20px;border:0;border-radius:13px;
+  background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;font-weight:800
 }
+#login-message{min-height:20px;margin-top:14px;font-size:13px;color:var(--red);line-height:1.5}
 
-.login-brand {
-  font-family:'Unbounded',sans-serif;
-  font-size:27px;
-  font-weight:700;
-  color:var(--yellow);
-  margin-bottom:9px;
+#dashboard{display:none;max-width:1000px;margin:auto;padding:26px 17px 60px}
+#dashboard.unlocked{display:block}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px}
+.admin-heading{font-family:'Unbounded',sans-serif;font-size:18px;line-height:1.5;font-weight:600;color:var(--text)}
+.icon-button{border:1px solid var(--border);background:var(--panel);color:var(--yellow);border-radius:12px;padding:11px 14px;font-size:13px;font-weight:700}
+.balance-card{
+  position:relative;padding:27px 23px;margin-bottom:25px;border:1px solid #3B3020;
+  border-radius:21px;background:radial-gradient(circle at 90% 10%,rgba(248,183,25,.15),transparent 45%),
+  linear-gradient(135deg,#080808,#17130A);color:white;overflow:hidden
 }
-
-.login-subtitle {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.6;
-  margin-bottom:28px;
+.balance-card::after{content:"";position:absolute;width:180px;height:180px;right:-65px;top:-90px;border-radius:50%;background:rgba(248,183,25,.07);pointer-events:none}
+.balance-label{color:#C6B99A;font-size:13px}
+.balance-value{margin-top:14px;font-family:'Unbounded',sans-serif;font-size:27px;font-weight:600;color:var(--yellow);overflow-wrap:anywhere}
+.tabs{display:flex;gap:9px;margin-bottom:20px;flex-wrap:wrap}
+.tab{flex:1;min-width:100px;padding:15px 9px;border:1px solid var(--border);border-radius:13px;background:#151515;color:#B8B1A5;font-weight:700}
+.tab.active{background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;border-color:var(--gold)}
+.panel{padding:23px 20px;margin-bottom:17px;border:1px solid var(--border);border-radius:20px;background:var(--panel);box-shadow:0 8px 25px rgba(0,0,0,.18)}
+.panel h2{margin:0 0 22px;font-family:'Unbounded',sans-serif;font-size:15px;font-weight:600;line-height:1.6;color:var(--yellow)}
+.field{margin:17px 0}
+.field label{display:block;margin-bottom:9px;font-size:13px;font-weight:700;color:var(--text)}
+.field input,.field textarea,.field select{
+  width:100%;padding:14px;border:1.5px solid var(--border);border-radius:12px;
+  background:var(--input);outline:none;color:var(--text)
 }
-
-.login-label {
-  display:block;
-  font-size:13px;
-  font-weight:700;
-  margin-bottom:9px;
-}
-
-.password-box {
-  display:flex;
-  align-items:center;
-  border:1.5px solid var(--border);
-  border-radius:13px;
-  background:var(--input);
-  overflow:hidden;
-}
-
-.password-box:focus-within {
-  border-color:var(--gold);
-  box-shadow:0 0 0 4px rgba(214,166,46,.10);
-}
-
-.password-box input {
-  width:100%;
-  min-width:0;
-  padding:16px;
-  border:0;
-  outline:0;
-  background:transparent;
-  color:var(--text);
-}
-
-.password-box button {
-  border:0;
-  padding:14px;
-  background:transparent;
-  color:var(--yellow);
-  font-weight:700;
-}
-
-.login-button {
-  width:100%;
-  padding:16px;
-  margin-top:20px;
-  border:0;
-  border-radius:13px;
-  background:linear-gradient(135deg,#F8B719,#D6A62E);
-  color:#080808;
-  font-weight:800;
-}
-
-#login-message {
-  min-height:20px;
-  margin-top:14px;
-  font-size:13px;
-  color:var(--red);
-  line-height:1.5;
-}
-
-#dashboard {
-  display:none;
-  max-width:1000px;
-  margin:auto;
-  padding:26px 17px 60px;
-}
-
-#dashboard.unlocked { display:block; }
-
-.topbar {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  margin-bottom:25px;
-}
-
-.admin-heading {
-  font-family:'Unbounded',sans-serif;
-  font-size:18px;
-  line-height:1.5;
-  font-weight:600;
-  color:var(--text);
-}
-
-.icon-button {
-  border:1px solid var(--border);
-  background:var(--panel);
-  color:var(--yellow);
-  border-radius:12px;
-  padding:11px 14px;
-  font-size:13px;
-  font-weight:700;
-}
-
-.balance-card {
-  position:relative;
-  padding:27px 23px;
-  margin-bottom:25px;
-  border:1px solid #3B3020;
-  border-radius:21px;
-  background:
-    radial-gradient(circle at 90% 10%,rgba(248,183,25,.15),transparent 45%),
-    linear-gradient(135deg,#080808,#17130A);
-  color:white;
-  overflow:hidden;
-}
-
-.balance-card::after {
-  content:"";
-  position:absolute;
-  width:180px;
-  height:180px;
-  right:-65px;
-  top:-90px;
-  border-radius:50%;
-  background:rgba(248,183,25,.07);
-  pointer-events:none;
-}
-
-.balance-label { color:#C6B99A; font-size:13px; }
-
-.balance-value {
-  margin-top:14px;
-  font-family:'Unbounded',sans-serif;
-  font-size:27px;
-  font-weight:600;
-  color:var(--yellow);
-  overflow-wrap:anywhere;
-}
-
-.tabs {
-  display:flex;
-  gap:9px;
-  margin-bottom:20px;
-  flex-wrap:wrap;
-}
-
-.tab {
-  flex:1;
-  min-width:100px;
-  padding:15px 9px;
-  border:1px solid var(--border);
-  border-radius:13px;
-  background:#151515;
-  color:#B8B1A5;
-  font-weight:700;
-}
-
-.tab.active {
-  background:linear-gradient(135deg,#F8B719,#D6A62E);
-  color:#080808;
-  border-color:var(--gold);
-}
-
-.panel {
-  padding:23px 20px;
-  margin-bottom:17px;
-  border:1px solid var(--border);
-  border-radius:20px;
-  background:var(--panel);
-  box-shadow:0 8px 25px rgba(0,0,0,.18);
-}
-
-.panel h2 {
-  margin:0 0 22px;
-  font-family:'Unbounded',sans-serif;
-  font-size:15px;
-  font-weight:600;
-  line-height:1.6;
-  color:var(--yellow);
-}
-
-.field { margin:17px 0; }
-
-.field label {
-  display:block;
-  margin-bottom:9px;
-  font-size:13px;
-  font-weight:700;
-  color:var(--text);
-}
-
-.field input,
-.field textarea,
-.field select {
-  width:100%;
-  padding:14px;
-  border:1.5px solid var(--border);
-  border-radius:12px;
-  background:var(--input);
-  outline:none;
-  color:var(--text);
-}
-
-.field input::placeholder,
-.field textarea::placeholder {
-  color:#77716A;
-}
-
-.field textarea {
-  min-height:85px;
-  resize:vertical;
-  line-height:1.5;
-}
-
-.field input:focus,
-.field textarea:focus,
-.field select:focus {
-  border-color:var(--gold);
-  box-shadow:0 0 0 3px rgba(214,166,46,.08);
-}
-
-.field select option {
-  background:#141414;
-  color:#F5F0E6;
-}
-
-.toggle-row {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  padding:17px 0;
-  border-bottom:1px solid var(--border);
-  font-size:14px;
-  font-weight:600;
-}
-
-.toggle-row:last-child { border-bottom:0; }
-
-.toggle-row input {
-  width:21px;
-  height:21px;
-  accent-color:var(--yellow);
-}
-
-.save-button {
-  width:100%;
-  padding:16px;
-  border:0;
-  border-radius:13px;
-  background:linear-gradient(135deg,#F8B719,#D6A62E);
-  color:#080808;
-  font-weight:800;
-}
-
-#message {
-  margin:12px 0;
-  font-size:13px;
-  line-height:1.5;
-}
-
-.success { color:var(--success); }
-.error { color:var(--red); }
-
-.payment-heading-row {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  margin-bottom:18px;
-}
-
-.payment-heading-row h2 { margin:0; }
-
-.refresh-button {
-  padding:10px 13px;
-  border:1px solid var(--border);
-  border-radius:11px;
-  background:#202020;
-  color:var(--yellow);
-  font-size:12px;
-  font-weight:700;
-}
-
-.payment-tabs {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:8px;
-  margin-bottom:18px;
-}
-
-.payment-tab {
-  padding:12px 5px;
-  border:1px solid var(--border);
-  border-radius:11px;
-  background:#1A1A1A;
-  color:#B8B1A5;
-  font-size:12px;
-  font-weight:700;
-}
-
-.payment-tab.active {
-  background:#D6A62E;
-  border-color:#D6A62E;
-  color:#080808;
-}
-
-.count {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-width:21px;
-  height:21px;
-  padding:0 5px;
-  margin-left:3px;
-  border-radius:20px;
-  background:rgba(248,183,25,.15);
-  color:var(--yellow);
-  font-size:10px;
-}
-
-.payment-tab.active .count {
-  background:rgba(0,0,0,.12);
-  color:#080808;
-}
-
-.payment-list { display:grid; gap:14px; }
-
-.payment-card {
-  padding:17px;
-  border:1px solid var(--border);
-  border-radius:15px;
-  background:#101010;
-}
-
-.payment-card-top {
-  display:flex;
-  justify-content:space-between;
-  align-items:flex-start;
-  gap:10px;
-  margin-bottom:15px;
-}
-
-.customer-name {
-  font-weight:700;
-  font-size:15px;
-  overflow-wrap:anywhere;
-}
-
-.customer-email {
-  margin-top:5px;
-  color:var(--muted);
-  font-size:12px;
-  overflow-wrap:anywhere;
-}
-
-.status-badge {
-  flex-shrink:0;
-  padding:7px 9px;
-  border-radius:30px;
-  font-size:10px;
-  font-weight:700;
-  text-transform:uppercase;
-}
-
-.status-pending { color:#F8B719; background:#392D12; }
-.status-approved { color:#5BD18D; background:#123321; }
-.status-rejected { color:#FF8B82; background:#3B1715; }
-
-.payment-details {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:13px;
-  margin-bottom:15px;
-}
-
-.detail-label {
-  display:block;
-  margin-bottom:5px;
-  color:var(--muted);
-  font-size:10px;
-  font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.04em;
-}
-
-.detail-value {
-  font-size:13px;
-  font-weight:600;
-  overflow-wrap:anywhere;
-}
-
-.proof-section {
-  padding-top:13px;
-  border-top:1px solid var(--border);
-}
-
-.proof-title {
-  margin-bottom:9px;
-  color:var(--muted);
-  font-size:11px;
-  font-weight:700;
-}
-
-.proof-viewer {
-  min-height:30px;
-  color:var(--muted);
-  font-size:12px;
-  line-height:1.6;
-}
-
-.proof-image {
-  display:block;
-  width:100%;
-  max-width:260px;
-  max-height:280px;
-  object-fit:contain;
-  object-position:left center;
-  border:1px solid var(--border);
-  border-radius:10px;
-  background:#080808;
-}
-
-.proof-link {
-  display:inline-block;
-  margin-top:8px;
-  color:var(--yellow);
-  font-size:12px;
-  font-weight:700;
-}
-
-.payment-actions {
-  display:flex;
-  gap:9px;
-  margin-top:16px;
-}
-
-.action-button {
-  flex:1;
-  padding:12px 8px;
-  border:0;
-  border-radius:10px;
-  font-size:12px;
-  font-weight:700;
-}
-
-.approve-button { background:#123321; color:#5BD18D; }
-.reject-button { background:#3B1715; color:#FF8B82; }
-
-.disabled-note {
-  margin-top:9px;
-  color:var(--muted);
-  font-size:11px;
-  line-height:1.5;
-}
-
-.empty-state,.loading-state {
-  padding:35px 15px;
-  text-align:center;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.7;
-  border:1px dashed var(--border);
-  border-radius:14px;
-  background:#101010;
-}
-
-.empty-icon {
-  display:block;
-  margin-bottom:10px;
-  font-size:27px;
-  color:var(--yellow);
-}
+.field input::placeholder,.field textarea::placeholder{color:#77716A}
+.field textarea{min-height:85px;resize:vertical;line-height:1.5}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,166,46,.08)}
+.field select option{background:#141414;color:#F5F0E6}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:600}
+.toggle-row:last-child{border-bottom:0}
+.toggle-row input{width:21px;height:21px;accent-color:var(--yellow)}
+.save-button{width:100%;padding:16px;border:0;border-radius:13px;background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;font-weight:800}
+#message{margin:12px 0;font-size:13px;line-height:1.5}
+.success{color:var(--success)}.error{color:var(--red)}
+.payment-heading-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.payment-heading-row h2{margin:0}
+.refresh-button{padding:10px 13px;border:1px solid var(--border);border-radius:11px;background:#202020;color:var(--yellow);font-size:12px;font-weight:700}
+.payment-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.payment-tab{padding:12px 5px;border:1px solid var(--border);border-radius:11px;background:#1A1A1A;color:#B8B1A5;font-size:12px;font-weight:700}
+.payment-tab.active{background:#D6A62E;border-color:#D6A62E;color:#080808}
+.count{display:inline-flex;align-items:center;justify-content:center;min-width:21px;height:21px;padding:0 5px;margin-left:3px;border-radius:20px;background:rgba(248,183,25,.15);color:var(--yellow);font-size:10px}
+.payment-tab.active .count{background:rgba(0,0,0,.12);color:#080808}
+.payment-list{display:grid;gap:14px}
+.payment-card{padding:17px;border:1px solid var(--border);border-radius:15px;background:#101010}
+.payment-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:15px}
+.customer-name{font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.customer-email{margin-top:5px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.status-badge{flex-shrink:0;padding:7px 9px;border-radius:30px;font-size:10px;font-weight:700;text-transform:uppercase}
+.status-pending{color:#F8B719;background:#392D12}
+.status-approved{color:#5BD18D;background:#123321}
+.status-rejected{color:#FF8B82;background:#3B1715}
+.payment-details{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-bottom:15px}
+.detail-label{display:block;margin-bottom:5px;color:var(--muted);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.detail-value{font-size:13px;font-weight:600;overflow-wrap:anywhere}
+.proof-section{padding-top:13px;border-top:1px solid var(--border)}
+.proof-title{margin-bottom:9px;color:var(--muted);font-size:11px;font-weight:700}
+.proof-viewer{min-height:30px;color:var(--muted);font-size:12px;line-height:1.6}
+.proof-image{display:block;width:100%;max-width:260px;max-height:280px;object-fit:contain;object-position:left center;border:1px solid var(--border);border-radius:10px;background:#080808}
+.proof-link{display:inline-block;margin-top:8px;color:var(--yellow);font-size:12px;font-weight:700}
+.payment-actions{display:flex;gap:9px;margin-top:16px}
+.action-button{flex:1;padding:12px 8px;border:0;border-radius:10px;font-size:12px;font-weight:700}
+.approve-button{background:#123321;color:#5BD18D}
+.reject-button{background:#3B1715;color:#FF8B82}
+.disabled-note{margin-top:9px;color:var(--muted);font-size:11px;line-height:1.5}
+.empty-state,.loading-state{padding:35px 15px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7;border:1px dashed var(--border);border-radius:14px;background:#101010}
+.empty-icon{display:block;margin-bottom:10px;font-size:27px;color:var(--yellow)}
 
 /* BRAND STATUS PUBLISHER */
-
-.brand-publisher {
-  padding:20px;
-  margin-top:18px;
-  border:1px solid var(--border);
-  border-radius:16px;
-  background:#101010;
+.brand-publisher{padding:20px;margin-top:18px;border:1px solid var(--border);border-radius:16px;background:#101010}
+.brand-publisher .field{display:flex;flex-direction:column;gap:8px;margin:0 0 16px}
+.brand-publisher .field label{color:var(--text);font-size:13px;font-weight:700}
+.brand-publisher input,.brand-publisher select,.brand-publisher textarea{
+  width:100%;min-height:46px;padding:12px 14px;border:1px solid var(--border);
+  border-radius:10px;background:var(--input);color:var(--text);font:inherit;font-size:14px;outline:none
 }
+.brand-publisher textarea{min-height:90px;resize:vertical}
+.brand-publisher input:focus,.brand-publisher select:focus,.brand-publisher textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,166,46,.08)}
+.brand-publisher-row{display:grid;grid-template-columns:1fr 2fr;gap:14px}
+.brand-status-message{display:none;padding:11px 13px;margin-bottom:14px;border-radius:9px;font-size:13px;font-weight:600;line-height:1.5}
+.brand-status-message.success{display:block;background:#123321;color:#5BD18D}
+.brand-status-message.error{display:block;background:#3B1715;color:#FF8B82}
+.brand-publish-button{width:100%;padding:15px;border:0;border-radius:12px;background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;font-size:14px;font-weight:800}
+.brand-posts-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px}
+.brand-posts-heading h3{margin:0;color:var(--yellow);font-size:16px}
+#brand-post-count{color:var(--gold);font-size:12px;font-weight:700}
+.brand-posts-list{display:grid;gap:12px}
+.brand-post-item{display:flex;align-items:center;gap:14px;min-width:0;padding:13px;border:1px solid var(--border);border-radius:13px;background:#101010}
+.brand-post-thumb{width:66px;height:66px;flex:0 0 66px;object-fit:cover;border-radius:10px;background:#202020}
+.brand-post-video{display:flex;align-items:center;justify-content:center;color:var(--yellow);font-size:11px;font-weight:800}
+.brand-post-info{flex:1;min-width:0}
+.brand-post-info strong{display:block;margin-bottom:5px;color:var(--text);font-size:13px}
+.brand-post-info p{margin:0 0 5px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.brand-post-info small{color:#817A6E;font-size:10px}
+.brand-post-delete{flex-shrink:0;padding:9px 12px;border:0;border-radius:8px;background:#3B1715;color:#FF8B82;font-size:12px;font-weight:700}
+.brand-post-empty{padding:25px 15px;text-align:center;color:var(--muted);background:#101010;border:1px dashed var(--border);border-radius:12px;font-size:13px}
 
-.brand-publisher .field {
-  display:flex;
-  flex-direction:column;
-  gap:8px;
-  margin:0 0 16px;
-}
-
-.brand-publisher .field label {
-  color:var(--text);
-  font-size:13px;
-  font-weight:700;
-}
-
-.brand-publisher input,
-.brand-publisher select,
-.brand-publisher textarea {
-  width:100%;
-  min-height:46px;
-  padding:12px 14px;
-  border:1px solid var(--border);
-  border-radius:10px;
-  background:var(--input);
-  color:var(--text);
-  font:inherit;
-  font-size:14px;
-  outline:none;
-}
-
-.brand-publisher textarea {
-  min-height:90px;
-  resize:vertical;
-}
-
-.brand-publisher input:focus,
-.brand-publisher select:focus,
-.brand-publisher textarea:focus {
-  border-color:var(--gold);
-  box-shadow:0 0 0 3px rgba(214,166,46,.08);
-}
-
-.brand-publisher-row {
-  display:grid;
-  grid-template-columns:1fr 2fr;
-  gap:14px;
-}
-
-.brand-status-message {
-  display:none;
-  padding:11px 13px;
-  margin-bottom:14px;
-  border-radius:9px;
-  font-size:13px;
-  font-weight:600;
-  line-height:1.5;
-}
-
-.brand-status-message.success {
-  display:block;
-  background:#123321;
-  color:#5BD18D;
-}
-
-.brand-status-message.error {
-  display:block;
-  background:#3B1715;
-  color:#FF8B82;
-}
-
-.brand-publish-button {
-  width:100%;
-  padding:15px;
-  border:0;
-  border-radius:12px;
-  background:linear-gradient(135deg,#F8B719,#D6A62E);
-  color:#080808;
-  font-size:14px;
-  font-weight:800;
-}
-
-.brand-posts-heading {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  margin:28px 0 14px;
-}
-
-.brand-posts-heading h3 {
-  margin:0;
-  color:var(--yellow);
-  font-size:16px;
-}
-
-#brand-post-count {
-  color:var(--gold);
-  font-size:12px;
-  font-weight:700;
-}
-
-.brand-posts-list {
-  display:grid;
-  gap:12px;
-}
-
-.brand-post-item {
-  display:flex;
-  align-items:center;
-  gap:14px;
-  min-width:0;
-  padding:13px;
-  border:1px solid var(--border);
-  border-radius:13px;
-  background:#101010;
-}
-
-.brand-post-thumb {
-  width:66px;
-  height:66px;
-  flex:0 0 66px;
-  object-fit:cover;
-  border-radius:10px;
-  background:#202020;
-}
-
-.brand-post-video {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:var(--yellow);
-  font-size:11px;
-  font-weight:800;
-}
-
-.brand-post-info {
-  flex:1;
-  min-width:0;
-}
-
-.brand-post-info strong {
-  display:block;
-  margin-bottom:5px;
-  color:var(--text);
-  font-size:13px;
-}
-
-.brand-post-info p {
-  margin:0 0 5px;
-  color:var(--muted);
-  font-size:12px;
-  overflow-wrap:anywhere;
-}
-
-.brand-post-info small {
-  color:#817A6E;
-  font-size:10px;
-}
-
-.brand-post-delete {
-  flex-shrink:0;
-  padding:9px 12px;
-  border:0;
-  border-radius:8px;
-  background:#3B1715;
-  color:#FF8B82;
-  font-size:12px;
-  font-weight:700;
-}
-
-.brand-post-empty {
-  padding:25px 15px;
-  text-align:center;
-  color:var(--muted);
-  background:#101010;
-  border:1px dashed var(--border);
-  border-radius:12px;
-  font-size:13px;
-}
-
-/* PRODUCT RECOMMENDATIONS */
-
-.recommend-intro {
-  margin:-9px 0 20px;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.7;
-}
-
-.recommend-form {
-  padding:17px;
-  border:1px solid var(--border);
-  border-radius:15px;
-  background:#101010;
-}
-
-.recommend-upload-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:13px;
-}
-
-.recommend-upload {
-  min-width:0;
-  padding:13px;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:#171717;
-}
-
-.recommend-upload h3 {
-  margin:0 0 13px;
-  color:var(--yellow);
-  font-size:12px;
-}
-
-.recommend-preview {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  width:100%;
-  height:145px;
-  margin-bottom:12px;
-  overflow:hidden;
-  border:1px dashed #49402D;
-  border-radius:10px;
-  background:#0B0B0B;
-  color:var(--muted);
-  font-size:12px;
-  text-align:center;
-}
-
-.recommend-preview img {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.recommend-form .field {
-  margin:13px 0;
-}
-
-.recommend-form input[type="file"] {
-  padding:10px;
-  font-size:11px;
-}
-
-.recommend-save-button {
-  width:100%;
-  padding:16px;
-  margin-top:17px;
-  border:0;
-  border-radius:12px;
-  background:linear-gradient(135deg,#F8B719,#D6A62E);
-  color:#080808;
-  font-weight:800;
-}
-
-.recommend-save-button:disabled {
-  opacity:.6;
-}
-
-.recommend-message {
-  min-height:20px;
-  margin-top:12px;
-  font-size:13px;
-  line-height:1.5;
-}
-
-.recommend-message.success { color:#5BD18D; }
-.recommend-message.error { color:#FF8B82; }
-
-.recommend-saved-heading {
-  margin:30px 0 14px;
-  color:var(--yellow);
-  font-family:'Unbounded',sans-serif;
-  font-size:13px;
-}
-
-.recommend-saved-list {
-  display:grid;
-  gap:13px;
-}
-
-.recommend-saved-card {
-  padding:15px;
-  border:1px solid var(--border);
-  border-radius:14px;
-  background:#101010;
-}
-
-.recommend-saved-top {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-  margin-bottom:13px;
-}
-
-.recommend-saved-top strong {
-  color:var(--yellow);
-  font-size:14px;
-}
-
-.recommend-saved-products {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10px;
-}
-
-.recommend-saved-product {
-  min-width:0;
-}
-
-.recommend-saved-product img {
-  width:100%;
-  height:115px;
-  object-fit:cover;
-  border-radius:9px;
-  background:#202020;
-}
-
-.recommend-saved-product p {
-  margin:7px 0;
-  font-size:12px;
-  overflow-wrap:anywhere;
-}
-
-.recommend-saved-reward {
-  margin-top:12px;
-  color:#D6A62E;
-  font-size:13px;
-  font-weight:800;
-}
-
-.recommend-delete {
-  padding:9px 12px;
-  border:0;
-  border-radius:9px;
-  background:#3B1715;
-  color:#FF8B82;
-  font-size:11px;
-  font-weight:700;
-}
-
-@media(max-width:600px) {
-  .recommend-upload-grid {
-    grid-template-columns:1fr;
-  }
-}
-
-@media (max-width:480px) {
-  #dashboard { padding:20px 13px 45px; }
-  .admin-heading { font-size:15px; }
-  .balance-value { font-size:22px; }
-  .panel { padding:19px 15px; }
-  .payment-details { grid-template-columns:1fr 1fr; }
-  .payment-tab { font-size:10px; }
-  .tabs { gap:7px; }
-  .tab { padding:13px 5px; font-size:11px; }
-  .brand-publisher { padding:15px; }
-  .brand-publisher-row { grid-template-columns:1fr; gap:0; }
-  .brand-post-item { gap:10px; padding:10px; }
-  .brand-post-thumb { width:54px; height:54px; flex-basis:54px; }
-  .brand-post-delete { padding:8px; }
-  .recommend-saved-card { padding:12px; }
+@media(max-width:480px){
+  #dashboard{padding:20px 13px 45px}
+  .admin-heading{font-size:15px}
+  .balance-value{font-size:22px}
+  .panel{padding:19px 15px}
+  .payment-details{grid-template-columns:1fr 1fr}
+  .payment-tab{font-size:10px}
+  .tabs{gap:7px}
+  .tab{padding:13px 5px;font-size:11px}
+  .brand-publisher{padding:15px}
+  .brand-publisher-row{grid-template-columns:1fr;gap:0}
+  .brand-post-item{gap:10px;padding:10px}
+  .brand-post-thumb{width:54px;height:54px;flex-basis:54px}
+  .brand-post-delete{padding:8px}
 }
 </style>
 </head>
@@ -965,13 +203,11 @@ button:disabled { cursor:not-allowed; opacity:.55; }
     <button class="tab active" data-tab="payments">Payments</button>
     <button class="tab" data-tab="management">Management</button>
     <button class="tab" data-tab="brand-status">Brand Status</button>
-    <button class="tab" data-tab="recommendations">Recommendations</button>
   </nav>
 
   <div id="message"></div>
 
   <!-- PAYMENTS -->
-
   <section id="payments-section">
     <div class="panel">
       <div class="payment-heading-row">
@@ -998,7 +234,6 @@ button:disabled { cursor:not-allowed; opacity:.55; }
   </section>
 
   <!-- MANAGEMENT -->
-
   <section id="management-section" class="hidden">
     <div class="panel">
       <h2>Admin Profile</h2>
@@ -1052,7 +287,6 @@ button:disabled { cursor:not-allowed; opacity:.55; }
   </section>
 
   <!-- BRAND STATUS PUBLISHER -->
-
   <section id="brand-status-section" class="hidden">
     <div class="panel">
       <div class="payment-heading-row">
@@ -1063,7 +297,6 @@ button:disabled { cursor:not-allowed; opacity:.55; }
       </div>
 
       <form id="brand-status-form" class="brand-publisher">
-
         <div class="field">
           <label for="status-brand">Select Existing Brand</label>
           <select id="status-brand" required>
@@ -1160,102 +393,6 @@ button:disabled { cursor:not-allowed; opacity:.55; }
       </div>
     </div>
   </section>
-
-  <!-- PRODUCT RECOMMENDATIONS -->
-
-  <section id="recommendations-section" class="hidden">
-    <div class="panel">
-      <h2>Product Recommendations</h2>
-
-      <p class="recommend-intro">
-        Select a creator, upload two product photos, enter their names
-        and set the reward amount.
-      </p>
-
-      <form id="recommendation-form" class="recommend-form">
-
-        <div class="field">
-          <label for="recommend-creator">Select Creator</label>
-          <select id="recommend-creator" required>
-            <option value="">Choose creator</option>
-            <option value="creator-1">Mr Babs</option>
-            <option value="creator-2">Purple Speedy</option>
-            <option value="creator-3">Two Glazzes</option>
-            <option value="creator-4">Smart BM</option>
-            <option value="creator-5">Luta Editz</option>
-          </select>
-        </div>
-
-        <div class="recommend-upload-grid">
-
-          <div class="recommend-upload">
-            <h3>PRODUCT 1</h3>
-
-            <div class="recommend-preview" id="recommend-preview-1">
-              Product image preview
-            </div>
-
-            <div class="field">
-              <label for="recommend-image-1">Product 1 Image</label>
-              <input type="file" id="recommend-image-1"
-                accept="image/jpeg,image/png,image/webp" required>
-            </div>
-
-            <div class="field">
-              <label for="recommend-name-1">Product 1 Name</label>
-              <input type="text" id="recommend-name-1"
-                maxlength="100" placeholder="Enter product name" required>
-            </div>
-          </div>
-
-          <div class="recommend-upload">
-            <h3>PRODUCT 2</h3>
-
-            <div class="recommend-preview" id="recommend-preview-2">
-              Product image preview
-            </div>
-
-            <div class="field">
-              <label for="recommend-image-2">Product 2 Image</label>
-              <input type="file" id="recommend-image-2"
-                accept="image/jpeg,image/png,image/webp" required>
-            </div>
-
-            <div class="field">
-              <label for="recommend-name-2">Product 2 Name</label>
-              <input type="text" id="recommend-name-2"
-                maxlength="100" placeholder="Enter product name" required>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="field">
-          <label for="recommend-reward">Amount to Earn (₦)</label>
-          <input type="number" id="recommend-reward"
-            min="1" max="100000000" step="1"
-            placeholder="2500" required>
-        </div>
-
-        <div id="recommendation-message"
-          class="recommend-message" role="status"></div>
-
-        <button type="submit" class="recommend-save-button"
-          id="save-recommendation">
-          Save Recommendation
-        </button>
-
-      </form>
-
-      <h3 class="recommend-saved-heading">
-        Uploaded Recommendations
-      </h3>
-
-      <div id="recommendation-brands" class="recommend-saved-list">
-        <div class="loading-state">Loading recommendations...</div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <script>
@@ -1263,15 +400,6 @@ button:disabled { cursor:not-allowed; opacity:.55; }
 
 const API = "/api";
 const BRAND_API = `${API}/admin/brand-status`;
-const RECOMMENDATION_API = `${API}/admin/recommendations`;
-
-const RECOMMENDATION_CREATORS = [
-  {id:"creator-1",name:"Mr Babs"},
-  {id:"creator-2",name:"Purple Speedy"},
-  {id:"creator-3",name:"Two Glazzes"},
-  {id:"creator-4",name:"Smart BM"},
-  {id:"creator-5",name:"Luta Editz"}
-];
 
 const $ = id => document.getElementById(id);
 
@@ -1283,10 +411,6 @@ let proofObjectURLs = [];
 
 let brandStatusPosts = [];
 let brandStatusBusy = false;
-
-let recommendationData = {};
-let recommendationBusy = false;
-let recommendationPreviewURLs = [];
 
 /* =========================================
    SHARED HELPERS
@@ -1355,7 +479,6 @@ function unlockDashboard(data,secret) {
   loadForm(data);
   refreshPayments();
   loadBrands();
-  loadRecommendationSettings();
 }
 
 function loadForm(data) {
@@ -1431,22 +554,14 @@ function clearProofObjectURLs() {
   proofObjectURLs = [];
 }
 
-function clearRecommendationPreviews() {
-  recommendationPreviewURLs.forEach(url=>URL.revokeObjectURL(url));
-  recommendationPreviewURLs = [];
-}
-
 $("logout-button").addEventListener("click",()=>{
   clearProofObjectURLs();
-  clearRecommendationPreviews();
 
   adminSecret = null;
   settings = null;
   allPayments = [];
   brandStatusPosts = [];
   brandStatusBusy = false;
-  recommendationData = {};
-  recommendationBusy = false;
 
   $("dashboard").classList.remove("unlocked");
   $("login-screen").classList.remove("hidden");
@@ -1455,7 +570,6 @@ $("logout-button").addEventListener("click",()=>{
   $("balance").textContent = "₦0.00";
   $("payment-list").innerHTML = "";
   $("brand-posts-list").innerHTML = "";
-  $("recommendation-brands").innerHTML = "";
 });
 
 /* =========================================
@@ -1479,13 +593,8 @@ function activateMainTab(tabName) {
     "hidden",tabName!=="brand-status"
   );
 
-  $("recommendations-section").classList.toggle(
-    "hidden",tabName!=="recommendations"
-  );
-
   if (tabName==="payments") refreshPayments();
   if (tabName==="brand-status") loadBrands();
-  if (tabName==="recommendations") loadRecommendationSettings();
 }
 
 document.querySelectorAll(".tab").forEach(button=>{
@@ -2066,258 +1175,6 @@ $("brand-status-form").addEventListener("submit",async event=>{
 });
 
 $("refresh-brand-posts").addEventListener("click",loadBrands);
-
-/* =========================================
-   PRODUCT RECOMMENDATIONS
-========================================= */
-
-function recommendationHeaders() {
-  return {
-    "Authorization":`Bearer ${adminSecret}`
-  };
-}
-
-function showRecommendationMessage(message,type="success") {
-  const element = $("recommendation-message");
-
-  element.textContent = message;
-  element.className = `recommend-message ${type}`;
-}
-
-function getRecommendationCreatorName(id) {
-  const creator = RECOMMENDATION_CREATORS.find(item=>item.id===id);
-  return creator ? creator.name : id;
-}
-
-function previewRecommendationImage(inputId,previewId) {
-  const input = $(inputId);
-  const preview = $(previewId);
-
-  input.addEventListener("change",()=>{
-    const file = input.files?.[0];
-
-    if (!file) {
-      preview.textContent = "Product image preview";
-      return;
-    }
-
-    if (!file.type.startsWith("image/")) {
-      input.value = "";
-      preview.textContent = "Please select an image.";
-      return;
-    }
-
-    const url = URL.createObjectURL(file);
-    recommendationPreviewURLs.push(url);
-
-    preview.innerHTML = `<img src="${url}" alt="Product preview">`;
-  });
-}
-
-previewRecommendationImage("recommend-image-1","recommend-preview-1");
-previewRecommendationImage("recommend-image-2","recommend-preview-2");
-
-async function loadRecommendationSettings() {
-  if (!adminSecret || recommendationBusy) return;
-
-  recommendationBusy = true;
-
-  $("recommendation-brands").innerHTML =
-    '<div class="loading-state">Loading recommendations...</div>';
-
-  try {
-    const response = await fetch(RECOMMENDATION_API,{
-      method:"GET",
-      headers:recommendationHeaders(),
-      cache:"no-store"
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to load recommendations.");
-    }
-
-    recommendationData = result.recommendations || {};
-    renderRecommendations();
-
-  } catch(error) {
-    $("recommendation-brands").innerHTML =
-      `<div class="empty-state">${escapeHTML(error.message)}</div>`;
-  } finally {
-    recommendationBusy = false;
-  }
-}
-
-function renderRecommendations() {
-  const recommendations = Array.isArray(recommendationData)
-    ? recommendationData
-    : Object.values(recommendationData || {});
-
-  if (!recommendations.length) {
-    $("recommendation-brands").innerHTML =
-      '<div class="empty-state">No recommendations uploaded yet.</div>';
-    return;
-  }
-
-  $("recommendation-brands").innerHTML = recommendations.map(item=>{
-    const creatorName = getRecommendationCreatorName(item.creator);
-    const products = Array.isArray(item.products) ? item.products : [];
-
-    const productHTML = products.map(product=>`
-      <div class="recommend-saved-product">
-        <img src="${escapeHTML(product.imageUrl || product.image || "")}"
-          alt="${escapeHTML(product.name || "Product")}">
-        <p>${escapeHTML(product.name || "Unnamed product")}</p>
-      </div>
-    `).join("");
-
-    return `
-      <article class="recommend-saved-card">
-        <div class="recommend-saved-top">
-          <strong>${escapeHTML(creatorName)}</strong>
-          <button class="recommend-delete"
-            data-delete-recommendation="${escapeHTML(item.id)}">Delete</button>
-        </div>
-
-        <div class="recommend-saved-products">
-          ${productHTML}
-        </div>
-
-        <div class="recommend-saved-reward">
-          Reward: ${escapeHTML(formatMoney(item.rewardAmount || item.reward || 0))}
-        </div>
-      </article>`;
-  }).join("");
-
-  document.querySelectorAll("[data-delete-recommendation]").forEach(button=>{
-    button.addEventListener("click",()=>{
-      deleteRecommendation(button.dataset.deleteRecommendation,button);
-    });
-  });
-}
-
-async function deleteRecommendation(id,button) {
-  if (!id || !confirm("Delete this recommendation?")) return;
-
-  button.disabled = true;
-  button.textContent = "Deleting...";
-
-  try {
-    const response = await fetch(RECOMMENDATION_API,{
-      method:"DELETE",
-      headers:{
-        ...recommendationHeaders(),
-        "Content-Type":"application/json"
-      },
-      body:JSON.stringify({id})
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to delete recommendation.");
-    }
-
-    showRecommendationMessage("Recommendation deleted successfully.");
-    await loadRecommendationSettings();
-
-  } catch(error) {
-    showRecommendationMessage(error.message,"error");
-    button.disabled = false;
-    button.textContent = "Delete";
-  }
-}
-
-function fileToDataURL(file) {
-  return new Promise((resolve,reject)=>{
-    const reader = new FileReader();
-
-    reader.onload = ()=>resolve(reader.result);
-    reader.onerror = ()=>reject(new Error("Unable to read selected image."));
-
-    reader.readAsDataURL(file);
-  });
-}
-
-$("recommendation-form").addEventListener("submit",async event=>{
-  event.preventDefault();
-
-  if (!adminSecret) return;
-
-  const creator = $("recommend-creator").value;
-  const image1 = $("recommend-image-1").files?.[0];
-  const image2 = $("recommend-image-2").files?.[0];
-  const name1 = $("recommend-name-1").value.trim();
-  const name2 = $("recommend-name-2").value.trim();
-  const rewardAmount = Number($("recommend-reward").value);
-
-  if (!creator || !image1 || !image2 || !name1 || !name2) {
-    showRecommendationMessage("Complete all recommendation fields.","error");
-    return;
-  }
-
-  if (!Number.isFinite(rewardAmount) || rewardAmount < 1) {
-    showRecommendationMessage("Enter a valid reward amount.","error");
-    return;
-  }
-
-  $("save-recommendation").disabled = true;
-  $("save-recommendation").textContent = "Saving...";
-  showRecommendationMessage("");
-
-  try {
-    const [imageData1,imageData2] = await Promise.all([
-      fileToDataURL(image1),
-      fileToDataURL(image2)
-    ]);
-
-    const payload = {
-      creator,
-      rewardAmount,
-      products:[
-        {
-          name:name1,
-          imageData:imageData1
-        },
-        {
-          name:name2,
-          imageData:imageData2
-        }
-      ]
-    };
-
-    const response = await fetch(RECOMMENDATION_API,{
-      method:"POST",
-      headers:{
-        ...recommendationHeaders(),
-        "Content-Type":"application/json"
-      },
-      body:JSON.stringify(payload)
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to save recommendation.");
-    }
-
-    $("recommendation-form").reset();
-    $("recommend-preview-1").textContent = "Product image preview";
-    $("recommend-preview-2").textContent = "Product image preview";
-
-    clearRecommendationPreviews();
-
-    showRecommendationMessage("Recommendation saved successfully.");
-    await loadRecommendationSettings();
-
-  } catch(error) {
-    showRecommendationMessage(error.message,"error");
-  } finally {
-    $("save-recommendation").disabled = false;
-    $("save-recommendation").textContent = "Save Recommendation";
-  }
-});
 
 /* =========================================
    INITIAL STATE
