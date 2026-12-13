@@ -495,12 +495,18 @@
     "passwordHash": "7d64206b205ef9b745d64de9eb3212369625954b1950aacde05761539fe46d3d070ac5fbafb5eeb0989c3571450618cd8b028dfa8c9a31ebf0a45436cc47d1a5",
     "profileImage": "",
     "createdAt": "2026-12-13T19:45:08.620Z",
-    "activated": false,
-    "isActivated": false,
-    "is_activated": false,
-    "activationStatus": "inactive",
-    "activation_status": "inactive",
-    "accountStatus": "inactive",
-    "account_status": "inactive"
+    "activated": true,
+    "isActivated": true,
+    "is_activated": true,
+    "activationStatus": "active",
+    "activation_status": "active",
+    "accountStatus": "active",
+    "account_status": "active",
+    "activatedAt": "2026-12-13T21:35:35.863Z",
+    "activationPaymentId": "PAY-PAGA-b7994443422e2c2151cbdeaa",
+    "activationReference": "lp_1797197569534_4500f51f21",
+    "activationAmount": 100,
+    "activationMethod": "paga",
+    "activationProvider": "movantra"
   }
 }
