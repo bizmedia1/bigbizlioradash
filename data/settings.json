@@ -1,5 +1,4 @@
 {
-  "paymentAmount": 100,
   "paymentMethods": {
     "paga": true,
     "manualBank": false
@@ -9,5 +8,7 @@
     "bankName": "",
     "accountName": ""
   },
-  "adminName": "Bizmedia"
+  "adminName": "Bizmedia",
+  "businessPaymentAmount": 100,
+  "individualPaymentAmount": 100
 }
