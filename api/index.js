@@ -2,7 +2,6 @@
 const handlers = {
   "admin/brand-status": require("../lib/api-handlers/admin/brand-status"),
   "admin/payments": require("../lib/api-handlers/admin/payments"),
-  "admin/recommendations": require("../lib/api-handlers/admin/recommendations"),
   "admin/settings": require("../lib/api-handlers/admin/settings"),
 
   "payments/proof": require("../lib/api-handlers/payments/proof"),
