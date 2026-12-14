@@ -552,5 +552,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "polas@gmail.com": {
+    "fullName": "Pot ossh",
+    "email": "polas@gmail.com",
+    "country": "NG",
+    "phone": "08167676460",
+    "passwordSalt": "70f8c67289415053dd6800d9ffb89e69",
+    "passwordHash": "3578631130584d183c744b90663dc67eda31d5c9646bdf91ccfca9647c0097a960291811e60a3b3854b725a5e9961396ebe49b1d131a016837fb2872d9aba96d",
+    "profileImage": "",
+    "createdAt": "2026-12-14T18:01:51.227Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
