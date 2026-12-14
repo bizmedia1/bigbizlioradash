@@ -46,7 +46,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-14T08:35:39.206Z"
+    },
+    {
+      "id": "asus:brand-asus-2026-12-14",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 5307.23,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-14T08:43:51.409Z"
     }
   ],
-  "updatedAt": "2026-12-14T08:35:39.206Z"
+  "updatedAt": "2026-12-14T08:43:51.409Z"
 }
