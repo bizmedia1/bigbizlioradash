@@ -535,5 +535,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "ifeanyiigboke92@gmail.com": {
+    "fullName": "Isaac chinonso igboke",
+    "email": "ifeanyiigboke92@gmail.com",
+    "country": "NG",
+    "phone": "09041127383",
+    "passwordSalt": "08099cc193eaebf205cfdce5ad7a41bd",
+    "passwordHash": "e3357676c05445b662aa02b641139bd29c4db77689d296102011655b87b620fe85c35a2fc06804c30d1689da09c47f72c93861ab35914fff004c39598f784113",
+    "profileImage": "",
+    "createdAt": "2026-12-14T11:38:30.391Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
