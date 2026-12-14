@@ -1,0 +1,22 @@
+{
+  "email": "okoro@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 2500,
+    "video": 0,
+    "total": 2500
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-realme:1797281185451",
+      "type": "leisure",
+      "amount": 2500,
+      "requestedAmount": 2500,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T20:46:26.150Z"
+    }
+  ],
+  "updatedAt": "2026-12-14T20:46:26.150Z"
+}
