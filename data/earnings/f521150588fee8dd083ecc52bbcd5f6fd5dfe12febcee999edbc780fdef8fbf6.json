@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-14T18:09:22.999Z"
+    },
+    {
+      "id": "product-recommendation-brand-off-white:1797271796710",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:09:57.361Z"
     }
   ],
-  "updatedAt": "2026-12-14T18:09:22.999Z"
+  "updatedAt": "2026-12-14T18:09:57.361Z"
 }
