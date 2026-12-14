@@ -36,7 +36,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-14T18:09:57.361Z"
+    },
+    {
+      "id": "product-recommendation-brand-fashion-shades:1797271807218",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:10:07.995Z"
     }
   ],
-  "updatedAt": "2026-12-14T18:09:57.361Z"
+  "updatedAt": "2026-12-14T18:10:07.995Z"
 }
