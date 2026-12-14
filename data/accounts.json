@@ -508,5 +508,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "umar@gmail.com": {
+    "fullName": "Usman Umar",
+    "email": "umar@gmail.com",
+    "country": "NG",
+    "phone": "09165555445",
+    "passwordSalt": "2a3ef8a08be1c81ad189b53c871d0ac8",
+    "passwordHash": "18b3c69d3bb953bd6ee452f33d1537e23627578ae6aa014a0866e9f2546b35d82879b47ce701019e1cd89c4f0f7217a20ad4b4cf7eb5f1c98c88ff1a873713b8",
+    "profileImage": "",
+    "createdAt": "2026-12-14T08:20:23.936Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
