@@ -1,0 +1,22 @@
+{
+  "email": "umar@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 1250,
+    "video": 0,
+    "total": 1250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-realme:1797236512694",
+      "type": "leisure",
+      "amount": 1250,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T08:21:53.715Z"
+    }
+  ],
+  "updatedAt": "2026-12-14T08:21:53.715Z"
+}
