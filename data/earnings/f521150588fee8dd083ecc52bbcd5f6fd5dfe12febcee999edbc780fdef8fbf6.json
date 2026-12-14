@@ -2,9 +2,9 @@
   "email": "polas@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2500,
+    "leisure": 3500,
     "video": 0,
-    "total": 2500
+    "total": 3500
   },
   "transactions": [
     {
@@ -16,7 +16,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-14T18:03:05.999Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797271762331",
+      "type": "leisure",
+      "amount": 1000,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:09:22.999Z"
     }
   ],
-  "updatedAt": "2026-12-14T18:03:05.999Z"
+  "updatedAt": "2026-12-14T18:09:22.999Z"
 }
