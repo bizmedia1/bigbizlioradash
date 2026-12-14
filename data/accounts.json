@@ -579,5 +579,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "okoro@gmail.com": {
+    "fullName": "Iloma okoro",
+    "email": "okoro@gmail.com",
+    "country": "NG",
+    "phone": "08133366666",
+    "passwordSalt": "7b4c63ead06c3d28c7695c438b05312c",
+    "passwordHash": "6e8c9b4b1646f4ef92d9a98874976e23855c16a2f7ca332e84419d074af28fbfbdad657bc8ca1fbb20b408a5a1af2eb11a83d7a972b6badb7a0907edf3b556e7",
+    "profileImage": "",
+    "createdAt": "2026-12-14T20:44:12.910Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
