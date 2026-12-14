@@ -1,0 +1,22 @@
+{
+  "email": "polas@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 2500,
+    "video": 0,
+    "total": 2500
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-realme:1797271385011",
+      "type": "leisure",
+      "amount": 2500,
+      "requestedAmount": 2500,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:03:05.999Z"
+    }
+  ],
+  "updatedAt": "2026-12-14T18:03:05.999Z"
+}
