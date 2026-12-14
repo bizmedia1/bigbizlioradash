@@ -16,7 +16,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-14T08:21:53.715Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-14",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 8975.26,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-14T08:22:13.199Z"
     }
   ],
-  "updatedAt": "2026-12-14T08:21:53.715Z"
+  "updatedAt": "2026-12-14T08:22:13.199Z"
 }
