@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-14",
+  "recommendations": {
+    "brand-realme": {
+      "creatorId": "brand-realme",
+      "creatorName": "Realme",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Realme C35",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+        },
+        {
+          "name": "Realme X",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-dodge": {
+      "creatorId": "brand-dodge",
+      "creatorName": "Dodge",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Charger SXT RWD",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+        },
+        {
+          "name": "Dodge Hornet GT Plus",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-oppo": {
+      "creatorId": "brand-oppo",
+      "creatorName": "Oppo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Oppo A57",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+        },
+        {
+          "name": "Oppo F19 Pro Plus",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-off-white": {
+      "creatorId": "brand-off-white",
+      "creatorName": "Off White",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Sports Sneakers Off White & Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+        },
+        {
+          "name": "Sports Sneakers Off White Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-fashion-shades": {
+      "creatorId": "brand-fashion-shades",
+      "creatorName": "Fashion Shades",
+      "profileImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Black Sun Glasses",
+          "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+        },
+        {
+          "name": "Classic Sun Glasses",
+          "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-14T04:23:15.680Z"
+}
