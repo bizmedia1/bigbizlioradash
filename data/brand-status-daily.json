@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:06:54.343Z",
+  "source": "Wikimedia Commons",
+  "posts": [
+    {
+      "id": "commons-dangote-2026-12-14",
+      "brandId": "dangote",
+      "mediaType": "image",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Aliko_Dangote.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Aliko Dangote.jpg",
+      "active": true,
+      "createdAt": "2026-12-14T05:06:53.927Z",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/15237218@N00\">World Economic Forum</a>"
+    },
+    {
+      "id": "commons-access-bank-2026-12-14",
+      "brandId": "access-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fine_coat%2C_Kola%2C_Lagos_14_18_11_971000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Fine coat, Kola, Lagos 14 18 11 971000.jpeg",
+      "active": true,
+      "createdAt": "2026-12-14T05:06:54.343Z",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Kaizenify\" title=\"User:Kaizenify\">Kaizenify</a>"
+    }
+  ]
+}
