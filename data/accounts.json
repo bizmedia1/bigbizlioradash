@@ -623,5 +623,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "owoay@gmail.com": {
+    "fullName": "Kakaski kaksj",
+    "email": "owoay@gmail.com",
+    "country": "NG",
+    "phone": "08134313161",
+    "passwordSalt": "4bdfc0df0cfd8528cf57a248e188002b",
+    "passwordHash": "60726487464d141e09d65268449e673487bd9594f125d669aff9d1260a2e3b7c33b7ef7e34bfcdcd465fc0b9c20dbd8ba4b9dd39b3278bdc0f4b46dde4e780d0",
+    "profileImage": "",
+    "createdAt": "2026-12-15T21:09:17.839Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
