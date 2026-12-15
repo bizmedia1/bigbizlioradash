@@ -1,19 +1,35 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "recommendations": {
-    "brand-realme": {
-      "creatorId": "brand-realme",
-      "creatorName": "Realme",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+    "brand-rolex": {
+      "creatorId": "brand-rolex",
+      "creatorName": "Rolex",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
       "reward": 2500,
       "products": [
         {
-          "name": "Realme C35",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+          "name": "Rolex Cellini Date Black Dial",
+          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
         },
         {
-          "name": "Realme X",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+          "name": "Rolex Cellini Moonphase",
+          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-vivo": {
+      "creatorId": "brand-vivo",
+      "creatorName": "Vivo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Vivo S1",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
+        },
+        {
+          "name": "Vivo V9",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
         }
       ]
     },
@@ -33,35 +49,19 @@
         }
       ]
     },
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "brand-realme": {
+      "creatorId": "brand-realme",
+      "creatorName": "Realme",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
       "reward": 2500,
       "products": [
         {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+          "name": "Realme C35",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
         },
         {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-off-white": {
-      "creatorId": "brand-off-white",
-      "creatorName": "Off White",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
-      "reward": 2500,
-      "products": [
-        {
-          "name": "Sports Sneakers Off White & Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
-        },
-        {
-          "name": "Sports Sneakers Off White Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
+          "name": "Realme X",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
         }
       ]
     },
@@ -82,5 +82,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-14T04:23:15.680Z"
+  "updatedAt": "2026-12-15T08:06:58.013Z"
 }
