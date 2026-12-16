@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 840.78,
-    "total": 2590.78
+    "video": 1110.7,
+    "total": 2860.7000000000003
   },
   "transactions": [
     {
@@ -76,7 +76,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T12:17:51.738Z"
+    },
+    {
+      "id": "nike:brand-nike-2026-12-16",
+      "type": "video",
+      "amount": 269.92,
+      "requestedAmount": 269.92,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:18:00.427Z"
     }
   ],
-  "updatedAt": "2026-12-16T12:17:51.738Z"
+  "updatedAt": "2026-12-16T12:18:00.427Z"
 }
