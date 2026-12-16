@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 700,
+    "leisure": 1050,
     "video": 0,
-    "total": 700
+    "total": 1050
   },
   "transactions": [
     {
@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T10:51:56.404Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797418322995",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:52:03.952Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:51:56.404Z"
+  "updatedAt": "2026-12-16T10:52:03.952Z"
 }
