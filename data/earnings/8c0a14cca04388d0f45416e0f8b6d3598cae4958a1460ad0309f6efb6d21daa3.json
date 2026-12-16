@@ -2,9 +2,9 @@
   "email": "okoro@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5000,
+    "leisure": 7500,
     "video": 0,
-    "total": 5000
+    "total": 7500
   },
   "transactions": [
     {
@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-15T21:05:21.752Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1797411050278",
+      "type": "leisure",
+      "amount": 2500,
+      "requestedAmount": 2500,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T08:50:51.346Z"
     }
   ],
-  "updatedAt": "2026-12-15T21:05:21.752Z"
+  "updatedAt": "2026-12-16T08:50:51.346Z"
 }
