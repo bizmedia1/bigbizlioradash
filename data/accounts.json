@@ -650,5 +650,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "emediongokona@gmail.com": {
+    "fullName": "Emediong okon Akpan",
+    "email": "emediongokona@gmail.com",
+    "country": "NG",
+    "phone": "08052181091",
+    "passwordSalt": "a3835f9539edbf811ebfb4df9202326a",
+    "passwordHash": "ac9d185af59ec902ece4178255f832c4e3967e8e05cbdc43484a0f60bbc45ba70587048f985e7e0fe2764112cdb45cb115591a65c9c3bca032946800434d4906",
+    "profileImage": "",
+    "createdAt": "2026-12-16T10:31:32.781Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
