@@ -2,9 +2,9 @@
   "email": "donaldhack83@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1400,
+    "leisure": 1750,
     "video": 0,
-    "total": 1400
+    "total": 1750
   },
   "transactions": [
     {
@@ -46,7 +46,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T12:16:15.654Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1797423378208",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:20.002Z"
     }
   ],
-  "updatedAt": "2026-12-16T12:16:15.654Z"
+  "updatedAt": "2026-12-16T12:16:20.002Z"
 }
