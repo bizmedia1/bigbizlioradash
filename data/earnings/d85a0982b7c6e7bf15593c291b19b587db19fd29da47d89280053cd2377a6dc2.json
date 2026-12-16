@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1050,
+    "leisure": 1400,
     "video": 0,
-    "total": 1050
+    "total": 1400
   },
   "transactions": [
     {
@@ -36,7 +36,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T10:52:03.952Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1797418327993",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:52:08.947Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:52:03.952Z"
+  "updatedAt": "2026-12-16T10:52:08.947Z"
 }
