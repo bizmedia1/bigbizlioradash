@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 818.73,
-    "total": 2568.73
+    "video": 1304.42,
+    "total": 3054.42
   },
   "transactions": [
     {
@@ -86,7 +86,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T10:53:37.606Z"
+    },
+    {
+      "id": "asus:brand-asus-2026-12-16",
+      "type": "video",
+      "amount": 485.69,
+      "requestedAmount": 485.69,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:46.603Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:53:37.606Z"
+  "updatedAt": "2026-12-16T10:53:46.603Z"
 }
