@@ -721,5 +721,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "lakaoa@gmail.com": {
+    "fullName": "Lakwks bsnsns",
+    "email": "lakaoa@gmail.com",
+    "country": "NG",
+    "phone": "09104948448",
+    "passwordSalt": "42ff1e213e62ed0858e34665c3d53a8b",
+    "passwordHash": "08c3d700c2b8c2c795c1451b5d7e1996c88a46c3d2a70d6b8ccc44da5c59cd17396e1499f91e7c6edc4519d41475d78455932ae0202a5438faa76a4dd1e12d88",
+    "profileImage": "",
+    "createdAt": "2026-12-16T14:56:45.388Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
