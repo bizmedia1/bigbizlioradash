@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,16 +11,9 @@
 
 <style>
 :root{
-  --paper:#F6F4F1;
-  --stone:#E4DED2;
-  --coral:#F95C4B;
-  --coral-dark:#D94436;
-  --black:#000000;
-  --muted:#77716A;
-  --white:#FFFFFF;
-  --green:#23865A;
-  --red:#D94436;
-  --shadow:0 12px 35px rgba(0,0,0,.055);
+  --paper:#F6F4F1;--stone:#E4DED2;--coral:#F95C4B;
+  --coral-dark:#D94436;--black:#000;--muted:#77716A;
+  --green:#23865A;--red:#D94436;--shadow:0 12px 35px rgba(0,0,0,.055);
 }
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:var(--paper);color:var(--black);font-family:Inter,sans-serif}
@@ -30,16 +22,8 @@ button{cursor:pointer}
 button:disabled{opacity:.55;cursor:not-allowed}
 .hidden{display:none!important}
 svg{display:block}
-#login-screen{
-  position:fixed;inset:0;z-index:1000;display:flex;align-items:center;
-  justify-content:center;padding:24px;background:var(--paper);
-}
-.login-card{
-  width:100%;max-width:390px;padding:30px 23px;
-  border:1px solid var(--stone);border-radius:27px;
-  background:var(--paper);box-shadow:var(--shadow);
-  animation:rise .45s ease both;
-}
+#login-screen{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--paper)}
+.login-card{width:100%;max-width:390px;padding:30px 23px;border:1px solid var(--stone);border-radius:27px;background:var(--paper);box-shadow:var(--shadow)}
 .brand{display:flex;align-items:center;gap:10px}
 .brand-mark{width:43px;height:48px;flex-shrink:0}
 .brand-name{font-size:27px;font-weight:800;letter-spacing:-1.5px}
@@ -51,137 +35,70 @@ svg{display:block}
 .login-intro p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
 .field{margin-bottom:17px}
 .field label{display:block;margin-bottom:8px;font-size:12px;font-weight:700}
-.field input{
-  width:100%;height:49px;padding:0 15px;border:1.5px solid var(--stone);
-  border-radius:15px;background:transparent;color:var(--black);
-  outline:none;font-size:16px;transition:.2s;
-}
+.field input{width:100%;height:49px;padding:0 15px;border:1.5px solid var(--stone);border-radius:15px;background:transparent;color:var(--black);outline:none;font-size:16px}
 .field input:focus{border-color:var(--coral);box-shadow:0 0 0 3px rgba(249,92,75,.1)}
 .password-wrap{position:relative}
 .password-wrap input{padding-right:65px}
-.password-toggle{
-  position:absolute;right:9px;top:50%;transform:translateY(-50%);
-  border:0;background:transparent;color:var(--coral);font-size:11px;font-weight:800;
-}
-.primary-button{
-  width:100%;min-height:51px;border:0;border-radius:999px;
-  background:var(--coral);color:white;font-size:14px;font-weight:800;
-  transition:transform .2s,background .2s;
-}
-.primary-button:active{transform:scale(.985)}
+.password-toggle{position:absolute;right:9px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--coral);font-size:11px;font-weight:800}
+.primary-button{width:100%;min-height:51px;border:0;border-radius:999px;background:var(--coral);color:white;font-size:14px;font-weight:800;transition:.2s}
 .primary-button:hover{background:var(--coral-dark)}
 #login-message{min-height:19px;margin-top:13px;color:var(--red);font-size:12px;line-height:1.5;text-align:center}
 .login-foot{text-align:center;margin-top:27px;color:var(--muted);font-size:9px;font-weight:700;letter-spacing:1.5px}
 .login-foot span{color:var(--coral)}
-
 #dashboard{display:none;max-width:520px;min-height:100dvh;margin:auto;padding:0 17px 125px}
 #dashboard.unlocked{display:block}
-.app-header{
-  position:relative;display:flex;align-items:center;justify-content:space-between;
-  height:76px;padding-top:env(safe-area-inset-top);
-}
+.app-header{position:relative;display:flex;align-items:center;justify-content:space-between;height:76px;padding-top:env(safe-area-inset-top)}
 .header-brand{display:flex;align-items:center;gap:7px;min-width:90px}
 .header-brand .brand-mark{width:30px;height:34px}
 .header-brand .brand-name{font-size:20px}
-.header-title{
-  position:absolute;left:50%;transform:translateX(-50%);
-  font-size:16px;font-weight:800;letter-spacing:-.4px;
-}
+.header-title{position:absolute;left:50%;transform:translateX(-50%);font-size:16px;font-weight:800}
 .header-actions{display:flex;align-items:center;gap:8px}
-.header-icon{
-  width:42px;height:42px;display:grid;place-items:center;
-  border:1px solid var(--stone);border-radius:14px;background:transparent;color:var(--black);
-}
+.header-icon{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--stone);border-radius:14px;background:transparent;color:var(--black)}
 .header-icon svg{width:20px;height:20px}
-.header-icon:active{background:var(--stone)}
-.menu-popover{
-  position:absolute;right:0;top:66px;z-index:30;width:190px;padding:8px;
-  border:1px solid var(--stone);border-radius:17px;background:var(--paper);
-  box-shadow:0 15px 40px rgba(0,0,0,.12);animation:rise .18s ease;
-}
-.menu-popover button{
-  width:100%;padding:12px;border:0;border-radius:10px;background:transparent;
-  text-align:left;color:var(--black);font-size:13px;font-weight:600;
-}
-.menu-popover button:hover{background:var(--stone)}
+.menu-popover{position:absolute;right:0;top:66px;z-index:30;width:190px;padding:8px;border:1px solid var(--stone);border-radius:17px;background:var(--paper);box-shadow:0 15px 40px rgba(0,0,0,.12)}
+.menu-popover button{width:100%;padding:12px;border:0;border-radius:10px;background:transparent;text-align:left;color:var(--black);font-size:13px;font-weight:600}
 .menu-popover .logout{color:var(--coral-dark)}
-
-.balance-card{
-  position:relative;isolation:isolate;overflow:hidden;
-  min-height:190px;padding:23px 21px;margin:9px 0 19px;
-  border-radius:23px;background:linear-gradient(135deg,#171717 0%,#050505 70%,#242424 100%);
-  color:white;box-shadow:0 14px 30px rgba(0,0,0,.13);
-}
-.balance-card:before{
-  content:"";position:absolute;z-index:-1;width:230px;height:230px;
-  right:-100px;top:-110px;border:1px solid rgba(255,255,255,.12);border-radius:50%;
-}
-.balance-card:after{
-  content:"";position:absolute;z-index:-1;width:170px;height:170px;
-  right:-63px;top:-80px;border:1px solid rgba(255,255,255,.09);border-radius:50%;
-}
+.balance-card{position:relative;isolation:isolate;overflow:hidden;min-height:190px;padding:23px 21px;margin:9px 0 19px;border-radius:23px;background:linear-gradient(135deg,#171717,#050505 70%,#242424);color:white;box-shadow:0 14px 30px rgba(0,0,0,.13)}
+.balance-card:before,.balance-card:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.1);border-radius:50%}
+.balance-card:before{width:230px;height:230px;right:-100px;top:-110px}
+.balance-card:after{width:170px;height:170px;right:-63px;top:-80px}
 .balance-top{display:flex;align-items:center;justify-content:space-between}
 .balance-label{font-size:11px;color:rgba(255,255,255,.65);font-weight:600}
-.balance-chip{display:flex;align-items:center}
+.balance-chip{display:flex}
 .balance-chip span{width:25px;height:25px;border-radius:50%;background:#F95C4B;opacity:.95}
-.balance-chip span+span{margin-left:-10px;background:#F3A08F;opacity:.85}
+.balance-chip span+span{margin-left:-10px;background:#F3A08F}
 .balance-amount{margin-top:22px;font-size:29px;font-weight:800;letter-spacing:-1.1px;overflow-wrap:anywhere}
 .balance-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:22px}
 .balance-caption{font-size:9px;color:rgba(255,255,255,.55);letter-spacing:1.3px;font-weight:700}
 .balance-brand{font-size:15px;font-weight:800;letter-spacing:1.4px;font-style:italic}
 .balance-status{display:flex;align-items:center;gap:6px;margin-top:7px;color:#B9E7CE;font-size:10px}
 .balance-status i{width:6px;height:6px;border-radius:50%;background:#55C88A}
-.refresh-balance{border:0;background:transparent;color:#F6F4F1;font-size:11px;font-weight:700}
-
 .section-heading{display:flex;align-items:center;justify-content:space-between;margin:25px 2px 12px}
-.section-heading h2{margin:0;font-size:14px;font-weight:800;letter-spacing:-.2px}
+.section-heading h2{margin:0;font-size:14px;font-weight:800}
 .section-heading p{margin:4px 0 0;color:var(--muted);font-size:11px}
-.panel{
-  padding:18px;margin-bottom:13px;border:1px solid var(--stone);
-  border-radius:20px;background:rgba(255,255,255,.42);
-  box-shadow:0 5px 20px rgba(0,0,0,.025);
-}
-.panel-title{margin:0 0 4px;font-size:14px;font-weight:800}
-.panel-subtitle{margin:0 0 15px;color:var(--muted);font-size:11px;line-height:1.5}
+.panel{padding:18px;margin-bottom:13px;border:1px solid var(--stone);border-radius:20px;background:rgba(255,255,255,.42);box-shadow:0 5px 20px rgba(0,0,0,.025)}
 .payment-controller{padding:5px 17px}
-.toggle-row{
-  min-height:68px;display:flex;align-items:center;justify-content:space-between;
-  gap:15px;border-bottom:1px solid var(--stone);
-}
+.toggle-row{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--stone)}
 .toggle-row:last-child{border-bottom:0}
 .toggle-copy strong{display:block;font-size:13px;font-weight:800}
 .toggle-copy small{display:block;margin-top:4px;color:var(--muted);font-size:10px}
 .switch{position:relative;width:48px;height:28px;flex:0 0 48px}
 .switch input{position:absolute;opacity:0;width:1px;height:1px}
-.switch-track{
-  position:absolute;inset:0;border-radius:30px;background:#C9C3B9;
-  transition:background .2s;cursor:pointer;
-}
-.switch-track:after{
-  content:"";position:absolute;width:22px;height:22px;left:3px;top:3px;
-  border-radius:50%;background:white;box-shadow:0 1px 4px rgba(0,0,0,.18);
-  transition:transform .2s;
-}
+.switch-track{position:absolute;inset:0;border-radius:30px;background:#C9C3B9;transition:background .2s;cursor:pointer}
+.switch-track:after{content:"";position:absolute;width:22px;height:22px;left:3px;top:3px;border-radius:50%;background:white;box-shadow:0 1px 4px rgba(0,0,0,.18);transition:transform .2s}
 .switch input:checked+.switch-track{background:var(--coral)}
 .switch input:checked+.switch-track:after{transform:translateX(20px)}
-.switch input:focus-visible+.switch-track{outline:3px solid rgba(249,92,75,.25)}
 .save-line{display:flex;align-items:center;gap:10px;margin-top:13px}
 .save-line .primary-button{min-height:45px}
 .status-message{min-height:17px;margin:9px 2px 0;font-size:11px;line-height:1.5}
 .status-message.success{color:var(--green)}
 .status-message.error{color:var(--red)}
-
 .amount-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.amount-card{
-  padding:14px 12px;border:1px solid var(--stone);border-radius:15px;background:var(--paper);
-}
+.amount-card{padding:14px 12px;border:1px solid var(--stone);border-radius:15px;background:var(--paper)}
 .amount-card label{display:block;margin-bottom:9px;font-size:11px;font-weight:700;line-height:1.4}
 .amount-input-wrap{display:flex;align-items:center;gap:5px}
 .amount-input-wrap span{font-size:13px;font-weight:800;color:var(--coral)}
-.amount-input-wrap input{
-  width:100%;min-width:0;height:36px;padding:0 7px;border:0;border-bottom:1.5px solid var(--stone);
-  outline:none;background:transparent;font-size:16px;font-weight:800;color:var(--black);
-}
+.amount-input-wrap input{width:100%;min-width:0;height:36px;padding:0 7px;border:0;border-bottom:1.5px solid var(--stone);outline:none;background:transparent;font-size:16px;font-weight:800;color:var(--black)}
 .amount-input-wrap input:focus{border-color:var(--coral)}
 .amount-note{margin-top:8px;color:var(--muted);font-size:9px;line-height:1.4}
 .withdraw-card{padding:16px}
@@ -189,55 +106,21 @@ svg{display:block}
 .withdraw-card .field input{background:var(--paper)}
 .withdraw-note{display:flex;align-items:flex-start;gap:8px;margin-top:12px;color:var(--muted);font-size:10px;line-height:1.5}
 .withdraw-note svg{width:15px;height:15px;flex-shrink:0;color:var(--coral)}
-
-.bottom-nav{
-  position:fixed;z-index:20;bottom:0;left:50%;transform:translateX(-50%);
-  width:min(520px,100%);padding:10px 20px max(12px,env(safe-area-inset-bottom));
-  background:rgba(246,244,241,.94);backdrop-filter:blur(18px);
-  border-top:1px solid var(--stone);
-}
+.bottom-nav{position:fixed;z-index:20;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);padding:10px 20px max(12px,env(safe-area-inset-bottom));background:rgba(246,244,241,.94);backdrop-filter:blur(18px);border-top:1px solid var(--stone)}
 .nav-inner{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end}
-.nav-item{
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
-  min-height:48px;border:0;background:transparent;color:#827B72;
-  font-size:10px;font-weight:700;
-}
+.nav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:48px;border:0;background:transparent;color:#827B72;font-size:10px;font-weight:700}
 .nav-item svg{width:21px;height:21px;stroke:currentColor}
 .nav-item.active{color:var(--coral)}
 .nav-home{transform:translateY(-13px)}
-.nav-home .home-icon{
-  width:52px;height:52px;display:grid;place-items:center;
-  border-radius:19px;background:var(--coral);color:white;
-  box-shadow:0 8px 18px rgba(249,92,75,.24);
-}
+.nav-home .home-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:19px;background:var(--coral);color:white;box-shadow:0 8px 18px rgba(249,92,75,.24)}
 .nav-home .home-icon svg{width:23px;height:23px}
 .nav-home span:last-child{margin-top:-9px}
-.nav-item:active{transform:scale(.96)}
-.nav-home:active{transform:translateY(-13px) scale(.96)}
-
-#global-message{
-  position:fixed;z-index:200;left:50%;bottom:100px;transform:translateX(-50%);
-  width:max-content;max-width:calc(100% - 35px);padding:12px 16px;
-  border-radius:13px;background:#171717;color:white;font-size:12px;
-  box-shadow:0 8px 25px rgba(0,0,0,.15);opacity:0;pointer-events:none;
-  transition:opacity .2s;
-}
+#global-message{position:fixed;z-index:200;left:50%;bottom:100px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 35px);padding:12px 16px;border-radius:13px;background:#171717;color:white;font-size:12px;box-shadow:0 8px 25px rgba(0,0,0,.15);opacity:0;pointer-events:none;transition:opacity .2s}
 #global-message.show{opacity:1}
-.loading{color:var(--muted);font-size:11px}
-@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
-@media(min-width:600px){
-  #dashboard{padding-left:22px;padding-right:22px}
-  .balance-card{margin-top:15px}
-}
-@media(max-width:360px){
-  #dashboard{padding-left:12px;padding-right:12px}
-  .amount-grid{gap:8px}
-  .amount-card{padding:12px 9px}
-  .balance-amount{font-size:25px}
-}
+@media(min-width:600px){#dashboard{padding-left:22px;padding-right:22px}.balance-card{margin-top:15px}}
+@media(max-width:360px){#dashboard{padding-left:12px;padding-right:12px}.amount-grid{gap:8px}.amount-card{padding:12px 9px}.balance-amount{font-size:25px}}
 </style>
 </head>
-
 <body>
 
 <section id="login-screen">
@@ -250,13 +133,11 @@ svg{display:block}
       </svg>
       <div><div class="brand-name">Liora</div><small class="brand-tagline">Earn More. Grow Faster.</small></div>
     </div>
-
     <div class="login-intro">
       <div class="eyebrow">SECURE ADMIN ACCESS</div>
       <h1>Welcome back</h1>
       <p>Sign in to manage your Liora platform.</p>
     </div>
-
     <form id="login-form">
       <div class="field">
         <label for="admin-password">Admin password</label>
@@ -282,17 +163,12 @@ svg{display:block}
       </svg>
       <span class="brand-name">Liora</span>
     </div>
-
     <div class="header-title">Dashboard</div>
-
     <div class="header-actions">
       <button class="header-icon" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M4 7h16M4 12h16M4 17h16"/>
-        </svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
-
     <div class="menu-popover hidden" id="menu-popover">
       <button type="button" data-menu-action="refresh">Refresh balance</button>
       <button type="button" data-menu-action="logout" class="logout">Log out</button>
@@ -300,64 +176,32 @@ svg{display:block}
   </header>
 
   <section class="balance-card">
-    <div class="balance-top">
-      <span class="balance-label">Available Platform Balance</span>
-      <div class="balance-chip" aria-label="Card mark"><span></span><span></span></div>
-    </div>
+    <div class="balance-top"><span class="balance-label">Available Platform Balance</span><div class="balance-chip"><span></span><span></span></div></div>
     <div class="balance-amount" id="balance">₦0.00</div>
     <div class="balance-status"><i></i><span>Webhook transaction balance</span></div>
-    <div class="balance-bottom">
-      <span class="balance-caption">LIORA ADMIN ACCOUNT</span>
-      <span class="balance-brand">mastercard</span>
-    </div>
+    <div class="balance-bottom"><span class="balance-caption">LIORA ADMIN ACCOUNT</span><span class="balance-brand">mastercard</span></div>
   </section>
 
-  <div class="section-heading">
-    <div>
-      <h2>Payment methods</h2>
-      <p>Manage the payment options available to users.</p>
-    </div>
-  </div>
-
+  <div class="section-heading"><div><h2>Payment methods</h2><p>Manage the payment options available to users.</p></div></div>
   <section class="panel payment-controller">
     <div class="toggle-row">
-      <div class="toggle-copy">
-        <strong>Paga Virtual</strong>
-        <small>Virtual account payments</small>
-      </div>
-      <label class="switch" aria-label="Enable Paga Virtual">
-        <input id="paga" type="checkbox">
-        <span class="switch-track"></span>
-      </label>
+      <div class="toggle-copy"><strong>Paga Virtual</strong><small>Virtual account payments</small></div>
+      <label class="switch"><input id="paga" type="checkbox"><span class="switch-track"></span></label>
     </div>
     <div class="toggle-row">
-      <div class="toggle-copy">
-        <strong>Manual bank</strong>
-        <small>Manual bank transfer payments</small>
-      </div>
-      <label class="switch" aria-label="Enable Manual bank">
-        <input id="manualBankEnabled" type="checkbox">
-        <span class="switch-track"></span>
-      </label>
+      <div class="toggle-copy"><strong>Manual bank</strong><small>Manual bank transfer payments</small></div>
+      <label class="switch"><input id="manualBankEnabled" type="checkbox"><span class="switch-track"></span></label>
     </div>
-    <div class="save-line">
-      <button class="primary-button" id="save-payment-methods" type="button">Save payment methods</button>
-    </div>
+    <div class="save-line"><button class="primary-button" id="save-payment-methods" type="button">Save payment methods</button></div>
     <div class="status-message" id="payment-message" aria-live="polite"></div>
   </section>
 
-  <div class="section-heading">
-    <div>
-      <h2>Earning controller</h2>
-      <p>Set the reward amount for each task.</p>
-    </div>
-  </div>
-
+  <div class="section-heading"><div><h2>Earning controller</h2><p>Set the reward amount for each task.</p></div></div>
   <section class="panel">
     <div class="amount-grid">
       <div class="amount-card">
         <label for="recommendation-reward">Recommendation task</label>
-        <div class="amount-input-wrap"><span>₦</span><input id="recommendation-reward" type="number" min="0" step="1" placeholder="0"></div>
+        <div class="amount-input-wrap"><span>₦</span><input id="recommendation-reward" type="number" min="1" step="1" placeholder="500"></div>
         <div class="amount-note">Reward per completed recommendation.</div>
       </div>
       <div class="amount-card">
@@ -366,59 +210,34 @@ svg{display:block}
         <div class="amount-note">Reward per completed brand status task.</div>
       </div>
     </div>
-    <div class="save-line">
-      <button class="primary-button" id="save-earning-settings" type="button">Save earning amounts</button>
-    </div>
+    <div class="save-line"><button class="primary-button" id="save-earning-settings" type="button">Save earning amounts</button></div>
     <div class="status-message" id="earning-message" aria-live="polite"></div>
   </section>
 
-  <div class="section-heading">
-    <div>
-      <h2>Withdraw controller</h2>
-      <p>Configure the withdrawal payout for the upcoming live page.</p>
-    </div>
-  </div>
-
+  <div class="section-heading"><div><h2>Withdraw controller</h2><p>Configure the withdrawal payout for the upcoming live page.</p></div></div>
   <section class="panel withdraw-card">
     <div class="field">
       <label for="withdrawal-payout">Withdrawal payout amount (₦)</label>
       <input id="withdrawal-payout" type="number" min="0" step="1" placeholder="Enter payout amount">
     </div>
     <div class="withdraw-note">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
       <span>This controller is prepared for the withdrawal live page. Its backend setting must be connected before it can update live withdrawal calculations.</span>
     </div>
-    <div class="save-line">
-      <button class="primary-button" id="save-withdraw-settings" type="button">Save withdrawal setting</button>
-    </div>
+    <div class="save-line"><button class="primary-button" id="save-withdraw-settings" type="button">Save withdrawal setting</button></div>
     <div class="status-message" id="withdraw-message" aria-live="polite"></div>
   </section>
 
   <nav class="bottom-nav" aria-label="Main navigation">
     <div class="nav-inner">
       <button class="nav-item" type="button" data-nav="earning">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
-        </svg>
-        <span>Earning</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Earning</span>
       </button>
-
       <button class="nav-item nav-home active" type="button" data-nav="home">
-        <span class="home-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1Z"/>
-          </svg>
-        </span>
-        <span>Home</span>
+        <span class="home-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1Z"/></svg></span><span>Home</span>
       </button>
-
       <button class="nav-item" type="button" data-nav="withdraw">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 7h16v13H4zM4 7l2-3h12l2 3M16 13h4M7 13h.01"/>
-        </svg>
-        <span>Withdraw</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v13H4zM4 7l2-3h12l2 3M16 13h4M7 13h.01"/></svg><span>Withdraw</span>
       </button>
     </div>
   </nav>
@@ -434,7 +253,6 @@ const $ = id => document.getElementById(id);
 
 let adminSecret = null;
 let currentSettings = null;
-let balanceLoaded = false;
 
 function authHeaders(){
   return {
@@ -447,8 +265,7 @@ function formatMoney(value,currency="NGN"){
   const amount = Number(value);
   if(!Number.isFinite(amount)) return "₦0.00";
   return new Intl.NumberFormat("en-NG",{
-    style:"currency",
-    currency,
+    style:"currency",currency,
     minimumFractionDigits:2
   }).format(amount);
 }
@@ -467,8 +284,26 @@ function showToast(message){
   showToast.timeout = setTimeout(()=>element.classList.remove("show"),2600);
 }
 
-/* LOGIN */
+async function apiRequest(path,options={}){
+  const response = await fetch(`${API}${path}`,{
+    ...options,
+    headers:{
+      ...authHeaders(),
+      ...(options.headers || {})
+    },
+    cache:"no-store"
+  });
 
+  const result = await response.json().catch(()=>({}));
+
+  if(!response.ok){
+    throw new Error(result.message || `Request failed (${response.status})`);
+  }
+
+  return result;
+}
+
+/* LOGIN */
 async function verifyAdminPassword(secret){
   const response = await fetch(`${API}/admin/settings`,{
     method:"GET",
@@ -478,9 +313,7 @@ async function verifyAdminPassword(secret){
 
   const result = await response.json();
 
-  if(!response.ok){
-    throw new Error(result.message || "Unable to verify admin access.");
-  }
+  if(!response.ok) throw new Error(result.message || "Unable to verify admin access.");
 
   return result.settings || {};
 }
@@ -508,8 +341,7 @@ $("login-form").addEventListener("submit",async event=>{
     await loadBalance();
     $("admin-password").value = "";
   }catch(error){
-    $("login-message").textContent =
-      "Access denied. Check your password and try again.";
+    $("login-message").textContent = error.message || "Access denied. Check your password and try again.";
     $("admin-password").value = "";
   }finally{
     button.disabled = false;
@@ -524,57 +356,34 @@ $("toggle-password").addEventListener("click",()=>{
   $("toggle-password").textContent = showing ? "SHOW" : "HIDE";
 });
 
-/* SETTINGS DISPLAY */
-
+/* LOAD SETTINGS */
 function loadSettings(data){
   $("paga").checked = Boolean(data.paymentMethods?.paga);
   $("manualBankEnabled").checked = Boolean(data.paymentMethods?.manualBank);
 
-  /*
-    These values are displayed if the backend already returns them.
-    The existing settings API must be extended to persist them.
-  */
   $("recommendation-reward").value =
-    data.earningSettings?.recommendationReward ?? "";
+    data.earningSettings?.recommendationReward ?? 500;
 
   $("brand-status-reward").value =
-    data.earningSettings?.brandStatusReward ?? "";
+    data.earningSettings?.brandStatusReward ?? 0;
 
   $("withdrawal-payout").value =
     data.withdrawalSettings?.payoutAmount ?? "";
 }
 
-/* BALANCE
-   Uses the existing admin payments GET endpoint.
-   The webhook is responsible for approving payments and updating
-   the stored balance. This page only reads that balance.
-*/
-
+/* BALANCE */
 async function loadBalance(){
   if(!adminSecret) return;
 
-  const response = await fetch(`${API}/admin/payments`,{
-    method:"GET",
-    headers:authHeaders(),
-    cache:"no-store"
-  });
-
-  const result = await response.json();
-
-  if(!response.ok){
-    throw new Error(result.message || "Unable to load platform balance.");
-  }
+  const result = await apiRequest("/admin/payments",{method:"GET"});
 
   $("balance").textContent = formatMoney(
     result.balance,
     result.currency || "NGN"
   );
-
-  balanceLoaded = true;
 }
 
-/* PAYMENT METHOD SETTINGS */
-
+/* SAVE PAYMENT METHODS */
 $("save-payment-methods").addEventListener("click",async()=>{
   if(!adminSecret) return;
 
@@ -589,6 +398,7 @@ $("save-payment-methods").addEventListener("click",async()=>{
   const button = $("save-payment-methods");
   button.disabled = true;
   button.textContent = "Saving...";
+  setMessage("payment-message","");
 
   try{
     const payload = {
@@ -600,26 +410,20 @@ $("save-payment-methods").addEventListener("click",async()=>{
         accountNumber:"",
         bankName:"",
         accountName:""
-      }
+      },
+      earningSettings:currentSettings?.earningSettings || {
+        recommendationReward:500,
+        brandStatusReward:0
+      },
+      withdrawalSettings:currentSettings?.withdrawalSettings || {}
     };
 
-    const response = await fetch(`${API}/admin/settings`,{
+    const result = await apiRequest("/admin/settings",{
       method:"PUT",
-      headers:authHeaders(),
       body:JSON.stringify(payload)
     });
 
-    const result = await response.json();
-
-    if(!response.ok){
-      throw new Error(result.message || "Unable to save payment methods.");
-    }
-
-    currentSettings = result.settings || {
-      ...currentSettings,
-      paymentMethods:{paga,manualBank}
-    };
-
+    currentSettings = result.settings || payload;
     setMessage("payment-message","Payment methods updated successfully.","success");
   }catch(error){
     setMessage("payment-message",error.message,"error");
@@ -629,44 +433,94 @@ $("save-payment-methods").addEventListener("click",async()=>{
   }
 });
 
-/* EARNING SETTINGS
-   Requires the admin settings backend to accept and return:
-   earningSettings.recommendationReward
-   earningSettings.brandStatusReward
-*/
+/* SAVE EARNING AMOUNTS */
+$("save-earning-settings").addEventListener("click",async()=>{
+  if(!adminSecret) return;
 
-$("save-earning-settings").addEventListener("click",()=>{
-  setMessage(
-    "earning-message",
-    "The earning controls are ready. Connect earningSettings to the admin settings API before saving live reward values.",
-    "error"
-  );
+  const recommendationReward = Number($("recommendation-reward").value);
+  const brandStatusReward = Number($("brand-status-reward").value);
+
+  if(!Number.isSafeInteger(recommendationReward) || recommendationReward < 1){
+    setMessage("earning-message","Recommendation reward must be at least ₦1.","error");
+    return;
+  }
+
+  if(!Number.isSafeInteger(brandStatusReward) || brandStatusReward < 0){
+    setMessage("earning-message","Brand status reward must be zero or greater.","error");
+    return;
+  }
+
+  const button = $("save-earning-settings");
+  button.disabled = true;
+  button.textContent = "Saving...";
+  setMessage("earning-message","");
+
+  try{
+    const payload = {
+      adminName:currentSettings?.adminName || "Liora",
+      businessPaymentAmount:Number(currentSettings?.businessPaymentAmount ?? 6300),
+      individualPaymentAmount:Number(currentSettings?.individualPaymentAmount ?? 3100),
+      paymentMethods:currentSettings?.paymentMethods || {
+        paga:$("paga").checked,
+        manualBank:$("manualBankEnabled").checked
+      },
+      manualBank:currentSettings?.manualBank || {
+        accountNumber:"",
+        bankName:"",
+        accountName:""
+      },
+      earningSettings:{
+        ...(currentSettings?.earningSettings || {}),
+        recommendationReward,
+        brandStatusReward
+      },
+      withdrawalSettings:currentSettings?.withdrawalSettings || {}
+    };
+
+    const result = await apiRequest("/admin/settings",{
+      method:"PUT",
+      body:JSON.stringify(payload)
+    });
+
+    currentSettings = result.settings || payload;
+
+    $("recommendation-reward").value =
+      currentSettings.earningSettings.recommendationReward;
+
+    $("brand-status-reward").value =
+      currentSettings.earningSettings.brandStatusReward;
+
+    setMessage(
+      "earning-message",
+      "Earning amounts saved successfully.",
+      "success"
+    );
+  }catch(error){
+    setMessage("earning-message",error.message,"error");
+  }finally{
+    button.disabled = false;
+    button.textContent = "Save earning amounts";
+  }
 });
 
-/* WITHDRAWAL SETTINGS
-   Requires the admin settings backend to accept and return:
-   withdrawalSettings.payoutAmount
-*/
-
+/* WITHDRAWAL SETTING — NOT CONNECTED YET */
 $("save-withdraw-settings").addEventListener("click",()=>{
   setMessage(
     "withdraw-message",
-    "The withdrawal control is ready. Connect withdrawalSettings to the admin settings API before saving a live payout value.",
+    "Withdrawal settings have not been connected to the backend yet.",
     "error"
   );
 });
 
 /* NAVIGATION */
-
 function navigateTo(section){
   document.querySelectorAll(".nav-item").forEach(button=>{
     button.classList.toggle("active",button.dataset.nav===section);
   });
 
-  let target = null;
-  if(section==="home") target = $("balance");
-  if(section==="earning") target = $("recommendation-reward");
-  if(section==="withdraw") target = $("withdrawal-payout");
+  const target = section==="home" ? $("balance") :
+    section==="earning" ? $("recommendation-reward") :
+    $("withdrawal-payout");
 
   if(target){
     target.scrollIntoView({behavior:"smooth",block:"center"});
@@ -679,7 +533,6 @@ document.querySelectorAll("[data-nav]").forEach(button=>{
 });
 
 /* MENU */
-
 $("menu-button").addEventListener("click",()=>{
   const menu = $("menu-popover");
   const opening = menu.classList.contains("hidden");
@@ -715,11 +568,9 @@ document.addEventListener("click",event=>{
 });
 
 /* LOGOUT */
-
 function logout(){
   adminSecret = null;
   currentSettings = null;
-  balanceLoaded = false;
 
   $("dashboard").classList.remove("unlocked");
   $("login-screen").classList.remove("hidden");
@@ -737,7 +588,6 @@ function logout(){
   setMessage("earning-message","");
   setMessage("withdraw-message","");
 }
-
 </script>
 </body>
 </html>
