@@ -1,6 +1,54 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "recommendations": {
+    "brand-urban-chic": {
+      "creatorId": "brand-urban-chic",
+      "creatorName": "Urban Chic",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Men Check Shirt",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
+        },
+        {
+          "name": "White Faux Leather Backpack",
+          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-chrysler": {
+      "creatorId": "brand-chrysler",
+      "creatorName": "Chrysler",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "300 Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp"
+        },
+        {
+          "name": "Pacifica Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-dodge": {
+      "creatorId": "brand-dodge",
+      "creatorName": "Dodge",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+      "reward": 2500,
+      "products": [
+        {
+          "name": "Charger SXT RWD",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+        },
+        {
+          "name": "Dodge Hornet GT Plus",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
+        }
+      ]
+    },
     "brand-rolex": {
       "creatorId": "brand-rolex",
       "creatorName": "Rolex",
@@ -32,55 +80,7 @@
           "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
         }
       ]
-    },
-    "brand-dodge": {
-      "creatorId": "brand-dodge",
-      "creatorName": "Dodge",
-      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
-      "reward": 2500,
-      "products": [
-        {
-          "name": "Charger SXT RWD",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
-        },
-        {
-          "name": "Dodge Hornet GT Plus",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-realme": {
-      "creatorId": "brand-realme",
-      "creatorName": "Realme",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
-      "reward": 2500,
-      "products": [
-        {
-          "name": "Realme C35",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
-        },
-        {
-          "name": "Realme X",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-fashion-shades": {
-      "creatorId": "brand-fashion-shades",
-      "creatorName": "Fashion Shades",
-      "profileImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
-      "reward": 2500,
-      "products": [
-        {
-          "name": "Black Sun Glasses",
-          "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
-        },
-        {
-          "name": "Classic Sun Glasses",
-          "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-15T08:06:58.013Z"
+  "updatedAt": "2026-12-16T02:31:24.515Z"
 }
