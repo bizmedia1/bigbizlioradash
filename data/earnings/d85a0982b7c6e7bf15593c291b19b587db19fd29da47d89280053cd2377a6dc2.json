@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 0,
-    "total": 1750
+    "video": 250.77,
+    "total": 2000.77
   },
   "transactions": [
     {
@@ -56,7 +56,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T10:52:17.840Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-16",
+      "type": "video",
+      "amount": 250.77,
+      "requestedAmount": 250.77,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:18.403Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:52:17.840Z"
+  "updatedAt": "2026-12-16T10:53:18.404Z"
 }
