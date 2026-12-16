@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 350,
+    "leisure": 700,
     "video": 0,
-    "total": 350
+    "total": 700
   },
   "transactions": [
     {
@@ -16,7 +16,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T10:51:52.268Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797418315773",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:51:56.404Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:51:52.268Z"
+  "updatedAt": "2026-12-16T10:51:56.404Z"
 }
