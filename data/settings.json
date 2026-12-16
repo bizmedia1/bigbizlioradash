@@ -12,7 +12,7 @@
   "businessPaymentAmount": 100,
   "individualPaymentAmount": 100,
   "earningSettings": {
-    "recommendationReward": 450,
+    "recommendationReward": 350,
     "brandStatusReward": 0
   }
 }
