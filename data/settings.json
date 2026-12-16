@@ -1,7 +1,7 @@
 {
   "paymentMethods": {
-    "paga": false,
-    "manualBank": true
+    "paga": true,
+    "manualBank": false
   },
   "manualBank": {
     "accountNumber": "",
