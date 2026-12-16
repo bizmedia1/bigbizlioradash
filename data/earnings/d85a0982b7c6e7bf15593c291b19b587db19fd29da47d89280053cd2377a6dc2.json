@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 1662.0900000000001,
-    "total": 3412.09
+    "video": 1750,
+    "total": 3500
   },
   "transactions": [
     {
@@ -106,7 +106,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T10:53:55.990Z"
+    },
+    {
+      "id": "attitude:brand-attitude-2026-12-16",
+      "type": "video",
+      "amount": 87.90999999999985,
+      "requestedAmount": 481.22,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:54:04.835Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:53:55.990Z"
+  "updatedAt": "2026-12-16T10:54:04.835Z"
 }
