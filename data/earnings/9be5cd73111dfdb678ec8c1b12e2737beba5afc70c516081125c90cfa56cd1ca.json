@@ -2,9 +2,9 @@
   "email": "donaldhack83@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 700,
+    "leisure": 1050,
     "video": 0,
-    "total": 700
+    "total": 1050
   },
   "transactions": [
     {
@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T12:16:06.575Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797423368576",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:10.278Z"
     }
   ],
-  "updatedAt": "2026-12-16T12:16:06.575Z"
+  "updatedAt": "2026-12-16T12:16:10.278Z"
 }
