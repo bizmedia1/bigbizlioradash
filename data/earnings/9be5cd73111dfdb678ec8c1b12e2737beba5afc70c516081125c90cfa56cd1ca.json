@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 1598.67,
-    "total": 3348.67
+    "video": 1750,
+    "total": 3500
   },
   "transactions": [
     {
@@ -96,7 +96,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T12:18:27.949Z"
+    },
+    {
+      "id": "snaptech:brand-snaptech-2026-12-16",
+      "type": "video",
+      "amount": 151.32999999999993,
+      "requestedAmount": 446.33,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:18:39.208Z"
     }
   ],
-  "updatedAt": "2026-12-16T12:18:27.949Z"
+  "updatedAt": "2026-12-16T12:18:39.208Z"
 }
