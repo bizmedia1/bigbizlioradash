@@ -677,5 +677,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "muhammadolayiwola07@gmail.com": {
+    "fullName": "Muhaz Media",
+    "email": "muhammadolayiwola07@gmail.com",
+    "country": "NG",
+    "phone": "08117141656",
+    "passwordSalt": "ab3231c1e366a473a36fbef9664efb8d",
+    "passwordHash": "599c25b20cd331eb503812d414edfc3c6ed8c8dc2023d74583ee47e4c53e3f08e855f5e56606be8d8083cdbcaf1bff710494a91c2e3b3031a6ca25dbe3c5484b",
+    "profileImage": "",
+    "createdAt": "2026-12-16T11:15:09.169Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
