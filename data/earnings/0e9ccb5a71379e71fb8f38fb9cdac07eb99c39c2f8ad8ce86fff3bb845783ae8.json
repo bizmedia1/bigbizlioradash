@@ -1,0 +1,112 @@
+{
+  "email": "muhammadolayiwola07@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 1750,
+    "video": 1750.0000000000005,
+    "total": 3500
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-urban-chic:1797420941166",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.961Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797420946359",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.961Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797420951243",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.962Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1797420955717",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.962Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1797420959655",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.962Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-16",
+      "type": "video",
+      "amount": 282.06,
+      "requestedAmount": 282.06,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.963Z"
+    },
+    {
+      "id": "annibale-colombo:brand-annibale-colombo-2026-12-16",
+      "type": "video",
+      "amount": 457.47,
+      "requestedAmount": 457.47,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.964Z"
+    },
+    {
+      "id": "apple:brand-apple-2026-12-16",
+      "type": "video",
+      "amount": 357.5,
+      "requestedAmount": 357.5,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.965Z"
+    },
+    {
+      "id": "asus:brand-asus-2026-12-16",
+      "type": "video",
+      "amount": 407.91,
+      "requestedAmount": 407.91,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.966Z"
+    },
+    {
+      "id": "attitude:brand-attitude-2026-12-16",
+      "type": "video",
+      "amount": 245.0600000000004,
+      "requestedAmount": 479.26,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T11:59:27.968Z"
+    }
+  ],
+  "updatedAt": "2026-12-16T11:59:27.968Z"
+}
