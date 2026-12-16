@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
-  "reward": 2500,
+  "reward": 350,
   "recommendations": {
     "brand-urban-chic": {
       "creatorId": "brand-urban-chic",
       "creatorName": "Urban Chic",
       "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
-      "reward": 2500,
+      "reward": 350,
       "products": [
         {
           "name": "Men Check Shirt",
@@ -22,7 +22,7 @@
       "creatorId": "brand-chrysler",
       "creatorName": "Chrysler",
       "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
-      "reward": 2500,
+      "reward": 350,
       "products": [
         {
           "name": "300 Touring",
@@ -38,7 +38,7 @@
       "creatorId": "brand-dodge",
       "creatorName": "Dodge",
       "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
-      "reward": 2500,
+      "reward": 350,
       "products": [
         {
           "name": "Charger SXT RWD",
@@ -54,7 +54,7 @@
       "creatorId": "brand-rolex",
       "creatorName": "Rolex",
       "profileImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
-      "reward": 2500,
+      "reward": 350,
       "products": [
         {
           "name": "Rolex Cellini Date Black Dial",
@@ -70,7 +70,7 @@
       "creatorId": "brand-vivo",
       "creatorName": "Vivo",
       "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
-      "reward": 2500,
+      "reward": 350,
       "products": [
         {
           "name": "Vivo S1",
@@ -83,5 +83,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T08:37:09.440Z"
+  "updatedAt": "2026-12-16T09:06:50.009Z"
 }
