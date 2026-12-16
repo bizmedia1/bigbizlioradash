@@ -2,9 +2,9 @@
   "email": "owoay@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 350,
+    "leisure": 700,
     "video": 0,
-    "total": 350
+    "total": 700
   },
   "transactions": [
     {
@@ -16,7 +16,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-16T09:07:13.630Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797412050319",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T09:07:31.173Z"
     }
   ],
-  "updatedAt": "2026-12-16T09:07:13.630Z"
+  "updatedAt": "2026-12-16T09:07:31.173Z"
 }
