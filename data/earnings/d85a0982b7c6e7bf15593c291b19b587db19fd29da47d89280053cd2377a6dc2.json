@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 511.65,
-    "total": 2261.65
+    "video": 818.73,
+    "total": 2568.73
   },
   "transactions": [
     {
@@ -76,7 +76,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T10:53:28.669Z"
+    },
+    {
+      "id": "annibale-colombo:brand-annibale-colombo-2026-12-16",
+      "type": "video",
+      "amount": 307.08,
+      "requestedAmount": 307.08,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:37.606Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:53:28.669Z"
+  "updatedAt": "2026-12-16T10:53:37.606Z"
 }
