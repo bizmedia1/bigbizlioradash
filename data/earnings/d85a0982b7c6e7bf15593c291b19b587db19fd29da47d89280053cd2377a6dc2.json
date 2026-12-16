@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 250.77,
-    "total": 2000.77
+    "video": 511.65,
+    "total": 2261.65
   },
   "transactions": [
     {
@@ -66,7 +66,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T10:53:18.403Z"
+    },
+    {
+      "id": "bath-trends:brand-bath-trends-2026-12-16",
+      "type": "video",
+      "amount": 260.88,
+      "requestedAmount": 260.88,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:28.669Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:53:18.404Z"
+  "updatedAt": "2026-12-16T10:53:28.669Z"
 }
