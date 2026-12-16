@@ -10,5 +10,9 @@
   },
   "adminName": "Bizmedia",
   "businessPaymentAmount": 100,
-  "individualPaymentAmount": 100
+  "individualPaymentAmount": 100,
+  "earningSettings": {
+    "recommendationReward": 450,
+    "brandStatusReward": 0
+  }
 }
