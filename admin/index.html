@@ -1,163 +1,239 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080808">
-<title>Lioraa Admin</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4F1">
+<title>Liora Admin</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --dark:#080808;--green:#111111;--sage:#A8A29A;--light:#202020;
-  --cream:#0B0B0B;--yellow:#F8B719;--gold:#D6A62E;--white:#FFFFFF;
-  --text:#F5F0E6;--muted:#A8A29A;--border:#292929;
-  --red:#D94B43;--success:#38B875;--panel:#141414;--input:#0D0D0D;
+:root{
+  --paper:#F6F4F1;
+  --stone:#E4DED2;
+  --coral:#F95C4B;
+  --coral-dark:#D94436;
+  --black:#000000;
+  --muted:#77716A;
+  --white:#FFFFFF;
+  --green:#23865A;
+  --red:#D94436;
+  --shadow:0 12px 35px rgba(0,0,0,.055);
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--text);font-family:'Inter',sans-serif}
-button,input,textarea,select{font:inherit}
+html,body{margin:0;min-height:100%;background:var(--paper);color:var(--black);font-family:Inter,sans-serif}
+button,input{font:inherit}
 button{cursor:pointer}
-button:disabled{cursor:not-allowed;opacity:.55}
+button:disabled{opacity:.55;cursor:not-allowed}
 .hidden{display:none!important}
-
+svg{display:block}
 #login-screen{
-  position:fixed;inset:0;z-index:9999;display:flex;align-items:center;
-  justify-content:center;padding:24px;
-  background:radial-gradient(circle at top right,rgba(248,183,25,.15),transparent 48%),
-  radial-gradient(circle at bottom left,rgba(214,166,46,.10),transparent 45%),
-  linear-gradient(145deg,#000000,#101010 65%,#1A160B)
+  position:fixed;inset:0;z-index:1000;display:flex;align-items:center;
+  justify-content:center;padding:24px;background:var(--paper);
 }
 .login-card{
-  width:100%;max-width:410px;padding:34px 26px;border:1px solid #393124;
-  border-radius:25px;background:#141414;box-shadow:0 25px 80px rgba(0,0,0,.55)
+  width:100%;max-width:390px;padding:30px 23px;
+  border:1px solid var(--stone);border-radius:27px;
+  background:var(--paper);box-shadow:var(--shadow);
+  animation:rise .45s ease both;
 }
-.login-brand{font-family:'Unbounded',sans-serif;font-size:27px;font-weight:700;color:var(--yellow);margin-bottom:9px}
-.login-subtitle{color:var(--muted);font-size:14px;line-height:1.6;margin-bottom:28px}
-.login-label{display:block;font-size:13px;font-weight:700;margin-bottom:9px}
-.password-box{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:13px;background:var(--input);overflow:hidden}
-.password-box:focus-within{border-color:var(--gold);box-shadow:0 0 0 4px rgba(214,166,46,.10)}
-.password-box input{width:100%;min-width:0;padding:16px;border:0;outline:0;background:transparent;color:var(--text)}
-.password-box button{border:0;padding:14px;background:transparent;color:var(--yellow);font-weight:700}
-.login-button{
-  width:100%;padding:16px;margin-top:20px;border:0;border-radius:13px;
-  background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;font-weight:800
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{width:43px;height:48px;flex-shrink:0}
+.brand-name{font-size:27px;font-weight:800;letter-spacing:-1.5px}
+.brand-tagline{display:block;margin-top:2px;color:var(--muted);font-size:10px}
+.login-brand{justify-content:center;margin-bottom:37px}
+.login-intro{text-align:center;margin-bottom:28px}
+.eyebrow{color:var(--coral);font-size:10px;font-weight:800;letter-spacing:2.5px}
+.login-intro h1{margin:10px 0 8px;font-size:29px;letter-spacing:-1.2px}
+.login-intro p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.field{margin-bottom:17px}
+.field label{display:block;margin-bottom:8px;font-size:12px;font-weight:700}
+.field input{
+  width:100%;height:49px;padding:0 15px;border:1.5px solid var(--stone);
+  border-radius:15px;background:transparent;color:var(--black);
+  outline:none;font-size:16px;transition:.2s;
 }
-#login-message{min-height:20px;margin-top:14px;font-size:13px;color:var(--red);line-height:1.5}
+.field input:focus{border-color:var(--coral);box-shadow:0 0 0 3px rgba(249,92,75,.1)}
+.password-wrap{position:relative}
+.password-wrap input{padding-right:65px}
+.password-toggle{
+  position:absolute;right:9px;top:50%;transform:translateY(-50%);
+  border:0;background:transparent;color:var(--coral);font-size:11px;font-weight:800;
+}
+.primary-button{
+  width:100%;min-height:51px;border:0;border-radius:999px;
+  background:var(--coral);color:white;font-size:14px;font-weight:800;
+  transition:transform .2s,background .2s;
+}
+.primary-button:active{transform:scale(.985)}
+.primary-button:hover{background:var(--coral-dark)}
+#login-message{min-height:19px;margin-top:13px;color:var(--red);font-size:12px;line-height:1.5;text-align:center}
+.login-foot{text-align:center;margin-top:27px;color:var(--muted);font-size:9px;font-weight:700;letter-spacing:1.5px}
+.login-foot span{color:var(--coral)}
 
-#dashboard{display:none;max-width:1000px;margin:auto;padding:26px 17px 60px}
+#dashboard{display:none;max-width:520px;min-height:100dvh;margin:auto;padding:0 17px 125px}
 #dashboard.unlocked{display:block}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px}
-.admin-heading{font-family:'Unbounded',sans-serif;font-size:18px;line-height:1.5;font-weight:600;color:var(--text)}
-.icon-button{border:1px solid var(--border);background:var(--panel);color:var(--yellow);border-radius:12px;padding:11px 14px;font-size:13px;font-weight:700}
+.app-header{
+  position:relative;display:flex;align-items:center;justify-content:space-between;
+  height:76px;padding-top:env(safe-area-inset-top);
+}
+.header-brand{display:flex;align-items:center;gap:7px;min-width:90px}
+.header-brand .brand-mark{width:30px;height:34px}
+.header-brand .brand-name{font-size:20px}
+.header-title{
+  position:absolute;left:50%;transform:translateX(-50%);
+  font-size:16px;font-weight:800;letter-spacing:-.4px;
+}
+.header-actions{display:flex;align-items:center;gap:8px}
+.header-icon{
+  width:42px;height:42px;display:grid;place-items:center;
+  border:1px solid var(--stone);border-radius:14px;background:transparent;color:var(--black);
+}
+.header-icon svg{width:20px;height:20px}
+.header-icon:active{background:var(--stone)}
+.menu-popover{
+  position:absolute;right:0;top:66px;z-index:30;width:190px;padding:8px;
+  border:1px solid var(--stone);border-radius:17px;background:var(--paper);
+  box-shadow:0 15px 40px rgba(0,0,0,.12);animation:rise .18s ease;
+}
+.menu-popover button{
+  width:100%;padding:12px;border:0;border-radius:10px;background:transparent;
+  text-align:left;color:var(--black);font-size:13px;font-weight:600;
+}
+.menu-popover button:hover{background:var(--stone)}
+.menu-popover .logout{color:var(--coral-dark)}
+
 .balance-card{
-  position:relative;padding:27px 23px;margin-bottom:25px;border:1px solid #3B3020;
-  border-radius:21px;background:radial-gradient(circle at 90% 10%,rgba(248,183,25,.15),transparent 45%),
-  linear-gradient(135deg,#080808,#17130A);color:white;overflow:hidden
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:190px;padding:23px 21px;margin:9px 0 19px;
+  border-radius:23px;background:linear-gradient(135deg,#171717 0%,#050505 70%,#242424 100%);
+  color:white;box-shadow:0 14px 30px rgba(0,0,0,.13);
 }
-.balance-card::after{content:"";position:absolute;width:180px;height:180px;right:-65px;top:-90px;border-radius:50%;background:rgba(248,183,25,.07);pointer-events:none}
-.balance-label{color:#C6B99A;font-size:13px}
-.balance-value{margin-top:14px;font-family:'Unbounded',sans-serif;font-size:27px;font-weight:600;color:var(--yellow);overflow-wrap:anywhere}
-.tabs{display:flex;gap:9px;margin-bottom:20px;flex-wrap:wrap}
-.tab{flex:1;min-width:100px;padding:15px 9px;border:1px solid var(--border);border-radius:13px;background:#151515;color:#B8B1A5;font-weight:700}
-.tab.active{background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;border-color:var(--gold)}
-.panel{padding:23px 20px;margin-bottom:17px;border:1px solid var(--border);border-radius:20px;background:var(--panel);box-shadow:0 8px 25px rgba(0,0,0,.18)}
-.panel h2{margin:0 0 22px;font-family:'Unbounded',sans-serif;font-size:15px;font-weight:600;line-height:1.6;color:var(--yellow)}
-.field{margin:17px 0}
-.field label{display:block;margin-bottom:9px;font-size:13px;font-weight:700;color:var(--text)}
-.field input,.field textarea,.field select{
-  width:100%;padding:14px;border:1.5px solid var(--border);border-radius:12px;
-  background:var(--input);outline:none;color:var(--text)
+.balance-card:before{
+  content:"";position:absolute;z-index:-1;width:230px;height:230px;
+  right:-100px;top:-110px;border:1px solid rgba(255,255,255,.12);border-radius:50%;
 }
-.field input::placeholder,.field textarea::placeholder{color:#77716A}
-.field textarea{min-height:85px;resize:vertical;line-height:1.5}
-.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,166,46,.08)}
-.field select option{background:#141414;color:#F5F0E6}
-.toggle-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:600}
+.balance-card:after{
+  content:"";position:absolute;z-index:-1;width:170px;height:170px;
+  right:-63px;top:-80px;border:1px solid rgba(255,255,255,.09);border-radius:50%;
+}
+.balance-top{display:flex;align-items:center;justify-content:space-between}
+.balance-label{font-size:11px;color:rgba(255,255,255,.65);font-weight:600}
+.balance-chip{display:flex;align-items:center}
+.balance-chip span{width:25px;height:25px;border-radius:50%;background:#F95C4B;opacity:.95}
+.balance-chip span+span{margin-left:-10px;background:#F3A08F;opacity:.85}
+.balance-amount{margin-top:22px;font-size:29px;font-weight:800;letter-spacing:-1.1px;overflow-wrap:anywhere}
+.balance-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:22px}
+.balance-caption{font-size:9px;color:rgba(255,255,255,.55);letter-spacing:1.3px;font-weight:700}
+.balance-brand{font-size:15px;font-weight:800;letter-spacing:1.4px;font-style:italic}
+.balance-status{display:flex;align-items:center;gap:6px;margin-top:7px;color:#B9E7CE;font-size:10px}
+.balance-status i{width:6px;height:6px;border-radius:50%;background:#55C88A}
+.refresh-balance{border:0;background:transparent;color:#F6F4F1;font-size:11px;font-weight:700}
+
+.section-heading{display:flex;align-items:center;justify-content:space-between;margin:25px 2px 12px}
+.section-heading h2{margin:0;font-size:14px;font-weight:800;letter-spacing:-.2px}
+.section-heading p{margin:4px 0 0;color:var(--muted);font-size:11px}
+.panel{
+  padding:18px;margin-bottom:13px;border:1px solid var(--stone);
+  border-radius:20px;background:rgba(255,255,255,.42);
+  box-shadow:0 5px 20px rgba(0,0,0,.025);
+}
+.panel-title{margin:0 0 4px;font-size:14px;font-weight:800}
+.panel-subtitle{margin:0 0 15px;color:var(--muted);font-size:11px;line-height:1.5}
+.payment-controller{padding:5px 17px}
+.toggle-row{
+  min-height:68px;display:flex;align-items:center;justify-content:space-between;
+  gap:15px;border-bottom:1px solid var(--stone);
+}
 .toggle-row:last-child{border-bottom:0}
-.toggle-row input{width:21px;height:21px;accent-color:var(--yellow)}
-.save-button{width:100%;padding:16px;border:0;border-radius:13px;background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;font-weight:800}
-#message{margin:12px 0;font-size:13px;line-height:1.5}
-.success{color:var(--success)}.error{color:var(--red)}
-.payment-heading-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
-.payment-heading-row h2{margin:0}
-.refresh-button{padding:10px 13px;border:1px solid var(--border);border-radius:11px;background:#202020;color:var(--yellow);font-size:12px;font-weight:700}
-.payment-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
-.payment-tab{padding:12px 5px;border:1px solid var(--border);border-radius:11px;background:#1A1A1A;color:#B8B1A5;font-size:12px;font-weight:700}
-.payment-tab.active{background:#D6A62E;border-color:#D6A62E;color:#080808}
-.count{display:inline-flex;align-items:center;justify-content:center;min-width:21px;height:21px;padding:0 5px;margin-left:3px;border-radius:20px;background:rgba(248,183,25,.15);color:var(--yellow);font-size:10px}
-.payment-tab.active .count{background:rgba(0,0,0,.12);color:#080808}
-.payment-list{display:grid;gap:14px}
-.payment-card{padding:17px;border:1px solid var(--border);border-radius:15px;background:#101010}
-.payment-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:15px}
-.customer-name{font-weight:700;font-size:15px;overflow-wrap:anywhere}
-.customer-email{margin-top:5px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
-.status-badge{flex-shrink:0;padding:7px 9px;border-radius:30px;font-size:10px;font-weight:700;text-transform:uppercase}
-.status-pending{color:#F8B719;background:#392D12}
-.status-approved{color:#5BD18D;background:#123321}
-.status-rejected{color:#FF8B82;background:#3B1715}
-.payment-details{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-bottom:15px}
-.detail-label{display:block;margin-bottom:5px;color:var(--muted);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.detail-value{font-size:13px;font-weight:600;overflow-wrap:anywhere}
-.proof-section{padding-top:13px;border-top:1px solid var(--border)}
-.proof-title{margin-bottom:9px;color:var(--muted);font-size:11px;font-weight:700}
-.proof-viewer{min-height:30px;color:var(--muted);font-size:12px;line-height:1.6}
-.proof-image{display:block;width:100%;max-width:260px;max-height:280px;object-fit:contain;object-position:left center;border:1px solid var(--border);border-radius:10px;background:#080808}
-.proof-link{display:inline-block;margin-top:8px;color:var(--yellow);font-size:12px;font-weight:700}
-.payment-actions{display:flex;gap:9px;margin-top:16px}
-.action-button{flex:1;padding:12px 8px;border:0;border-radius:10px;font-size:12px;font-weight:700}
-.approve-button{background:#123321;color:#5BD18D}
-.reject-button{background:#3B1715;color:#FF8B82}
-.disabled-note{margin-top:9px;color:var(--muted);font-size:11px;line-height:1.5}
-.empty-state,.loading-state{padding:35px 15px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7;border:1px dashed var(--border);border-radius:14px;background:#101010}
-.empty-icon{display:block;margin-bottom:10px;font-size:27px;color:var(--yellow)}
-
-/* BRAND STATUS PUBLISHER */
-.brand-publisher{padding:20px;margin-top:18px;border:1px solid var(--border);border-radius:16px;background:#101010}
-.brand-publisher .field{display:flex;flex-direction:column;gap:8px;margin:0 0 16px}
-.brand-publisher .field label{color:var(--text);font-size:13px;font-weight:700}
-.brand-publisher input,.brand-publisher select,.brand-publisher textarea{
-  width:100%;min-height:46px;padding:12px 14px;border:1px solid var(--border);
-  border-radius:10px;background:var(--input);color:var(--text);font:inherit;font-size:14px;outline:none
+.toggle-copy strong{display:block;font-size:13px;font-weight:800}
+.toggle-copy small{display:block;margin-top:4px;color:var(--muted);font-size:10px}
+.switch{position:relative;width:48px;height:28px;flex:0 0 48px}
+.switch input{position:absolute;opacity:0;width:1px;height:1px}
+.switch-track{
+  position:absolute;inset:0;border-radius:30px;background:#C9C3B9;
+  transition:background .2s;cursor:pointer;
 }
-.brand-publisher textarea{min-height:90px;resize:vertical}
-.brand-publisher input:focus,.brand-publisher select:focus,.brand-publisher textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,166,46,.08)}
-.brand-publisher-row{display:grid;grid-template-columns:1fr 2fr;gap:14px}
-.brand-status-message{display:none;padding:11px 13px;margin-bottom:14px;border-radius:9px;font-size:13px;font-weight:600;line-height:1.5}
-.brand-status-message.success{display:block;background:#123321;color:#5BD18D}
-.brand-status-message.error{display:block;background:#3B1715;color:#FF8B82}
-.brand-publish-button{width:100%;padding:15px;border:0;border-radius:12px;background:linear-gradient(135deg,#F8B719,#D6A62E);color:#080808;font-size:14px;font-weight:800}
-.brand-posts-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px}
-.brand-posts-heading h3{margin:0;color:var(--yellow);font-size:16px}
-#brand-post-count{color:var(--gold);font-size:12px;font-weight:700}
-.brand-posts-list{display:grid;gap:12px}
-.brand-post-item{display:flex;align-items:center;gap:14px;min-width:0;padding:13px;border:1px solid var(--border);border-radius:13px;background:#101010}
-.brand-post-thumb{width:66px;height:66px;flex:0 0 66px;object-fit:cover;border-radius:10px;background:#202020}
-.brand-post-video{display:flex;align-items:center;justify-content:center;color:var(--yellow);font-size:11px;font-weight:800}
-.brand-post-info{flex:1;min-width:0}
-.brand-post-info strong{display:block;margin-bottom:5px;color:var(--text);font-size:13px}
-.brand-post-info p{margin:0 0 5px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
-.brand-post-info small{color:#817A6E;font-size:10px}
-.brand-post-delete{flex-shrink:0;padding:9px 12px;border:0;border-radius:8px;background:#3B1715;color:#FF8B82;font-size:12px;font-weight:700}
-.brand-post-empty{padding:25px 15px;text-align:center;color:var(--muted);background:#101010;border:1px dashed var(--border);border-radius:12px;font-size:13px}
+.switch-track:after{
+  content:"";position:absolute;width:22px;height:22px;left:3px;top:3px;
+  border-radius:50%;background:white;box-shadow:0 1px 4px rgba(0,0,0,.18);
+  transition:transform .2s;
+}
+.switch input:checked+.switch-track{background:var(--coral)}
+.switch input:checked+.switch-track:after{transform:translateX(20px)}
+.switch input:focus-visible+.switch-track{outline:3px solid rgba(249,92,75,.25)}
+.save-line{display:flex;align-items:center;gap:10px;margin-top:13px}
+.save-line .primary-button{min-height:45px}
+.status-message{min-height:17px;margin:9px 2px 0;font-size:11px;line-height:1.5}
+.status-message.success{color:var(--green)}
+.status-message.error{color:var(--red)}
 
-@media(max-width:480px){
-  #dashboard{padding:20px 13px 45px}
-  .admin-heading{font-size:15px}
-  .balance-value{font-size:22px}
-  .panel{padding:19px 15px}
-  .payment-details{grid-template-columns:1fr 1fr}
-  .payment-tab{font-size:10px}
-  .tabs{gap:7px}
-  .tab{padding:13px 5px;font-size:11px}
-  .brand-publisher{padding:15px}
-  .brand-publisher-row{grid-template-columns:1fr;gap:0}
-  .brand-post-item{gap:10px;padding:10px}
-  .brand-post-thumb{width:54px;height:54px;flex-basis:54px}
-  .brand-post-delete{padding:8px}
+.amount-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.amount-card{
+  padding:14px 12px;border:1px solid var(--stone);border-radius:15px;background:var(--paper);
+}
+.amount-card label{display:block;margin-bottom:9px;font-size:11px;font-weight:700;line-height:1.4}
+.amount-input-wrap{display:flex;align-items:center;gap:5px}
+.amount-input-wrap span{font-size:13px;font-weight:800;color:var(--coral)}
+.amount-input-wrap input{
+  width:100%;min-width:0;height:36px;padding:0 7px;border:0;border-bottom:1.5px solid var(--stone);
+  outline:none;background:transparent;font-size:16px;font-weight:800;color:var(--black);
+}
+.amount-input-wrap input:focus{border-color:var(--coral)}
+.amount-note{margin-top:8px;color:var(--muted);font-size:9px;line-height:1.4}
+.withdraw-card{padding:16px}
+.withdraw-card .field{margin:0}
+.withdraw-card .field input{background:var(--paper)}
+.withdraw-note{display:flex;align-items:flex-start;gap:8px;margin-top:12px;color:var(--muted);font-size:10px;line-height:1.5}
+.withdraw-note svg{width:15px;height:15px;flex-shrink:0;color:var(--coral)}
+
+.bottom-nav{
+  position:fixed;z-index:20;bottom:0;left:50%;transform:translateX(-50%);
+  width:min(520px,100%);padding:10px 20px max(12px,env(safe-area-inset-bottom));
+  background:rgba(246,244,241,.94);backdrop-filter:blur(18px);
+  border-top:1px solid var(--stone);
+}
+.nav-inner{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end}
+.nav-item{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  min-height:48px;border:0;background:transparent;color:#827B72;
+  font-size:10px;font-weight:700;
+}
+.nav-item svg{width:21px;height:21px;stroke:currentColor}
+.nav-item.active{color:var(--coral)}
+.nav-home{transform:translateY(-13px)}
+.nav-home .home-icon{
+  width:52px;height:52px;display:grid;place-items:center;
+  border-radius:19px;background:var(--coral);color:white;
+  box-shadow:0 8px 18px rgba(249,92,75,.24);
+}
+.nav-home .home-icon svg{width:23px;height:23px}
+.nav-home span:last-child{margin-top:-9px}
+.nav-item:active{transform:scale(.96)}
+.nav-home:active{transform:translateY(-13px) scale(.96)}
+
+#global-message{
+  position:fixed;z-index:200;left:50%;bottom:100px;transform:translateX(-50%);
+  width:max-content;max-width:calc(100% - 35px);padding:12px 16px;
+  border-radius:13px;background:#171717;color:white;font-size:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,.15);opacity:0;pointer-events:none;
+  transition:opacity .2s;
+}
+#global-message.show{opacity:1}
+.loading{color:var(--muted);font-size:11px}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:600px){
+  #dashboard{padding-left:22px;padding-right:22px}
+  .balance-card{margin-top:15px}
+}
+@media(max-width:360px){
+  #dashboard{padding-left:12px;padding-right:12px}
+  .amount-grid{gap:8px}
+  .amount-card{padding:12px 9px}
+  .balance-amount{font-size:25px}
 }
 </style>
 </head>
@@ -166,294 +242,234 @@ button:disabled{cursor:not-allowed;opacity:.55}
 
 <section id="login-screen">
   <div class="login-card">
-    <div class="login-brand">LIORA</div>
-    <div class="login-subtitle">
-      Welcome to your administration portal.
-      Enter your admin password to continue.
+    <div class="brand login-brand">
+      <svg class="brand-mark" viewBox="0 0 52 58" aria-hidden="true">
+        <path d="M25 3 4 37l17 18h27L29 35 42 16 25 3Z" fill="#F95C4B"/>
+        <path d="m25 3 9 17-13 17 13 13h14L29 35 42 16 25 3Z" fill="#000"/>
+        <path d="m21 37 9-12 8 8-9 12-8-8Z" fill="#F6F4F1"/>
+      </svg>
+      <div><div class="brand-name">Liora</div><small class="brand-tagline">Earn More. Grow Faster.</small></div>
+    </div>
+
+    <div class="login-intro">
+      <div class="eyebrow">SECURE ADMIN ACCESS</div>
+      <h1>Welcome back</h1>
+      <p>Sign in to manage your Liora platform.</p>
     </div>
 
     <form id="login-form">
-      <label class="login-label" for="admin-password">Admin Password</label>
-      <div class="password-box">
-        <input id="admin-password" type="password"
-          placeholder="Enter your admin password"
-          autocomplete="current-password" required>
-        <button type="button" id="toggle-password">SHOW</button>
+      <div class="field">
+        <label for="admin-password">Admin password</label>
+        <div class="password-wrap">
+          <input id="admin-password" type="password" placeholder="Enter your admin password" autocomplete="current-password" required>
+          <button class="password-toggle" id="toggle-password" type="button">SHOW</button>
+        </div>
       </div>
-      <button class="login-button" id="login-button" type="submit">
-        Unlock Dashboard
-      </button>
+      <button class="primary-button" id="login-button" type="submit">Sign in to Dashboard</button>
       <div id="login-message" role="alert"></div>
     </form>
+    <div class="login-foot">LIORA <span>•</span> EARN MORE. GROW FASTER.</div>
   </div>
 </section>
 
 <main id="dashboard">
-  <header class="topbar">
-    <div class="admin-heading" id="admin-title">Liora Admin Dashboard</div>
-    <button class="icon-button" id="logout-button">Log out</button>
+  <header class="app-header">
+    <div class="header-brand">
+      <svg class="brand-mark" viewBox="0 0 52 58" aria-hidden="true">
+        <path d="M25 3 4 37l17 18h27L29 35 42 16 25 3Z" fill="#F95C4B"/>
+        <path d="m25 3 9 17-13 17 13 13h14L29 35 42 16 25 3Z" fill="#000"/>
+        <path d="m21 37 9-12 8 8-9 12-8-8Z" fill="#F6F4F1"/>
+      </svg>
+      <span class="brand-name">Liora</span>
+    </div>
+
+    <div class="header-title">Dashboard</div>
+
+    <div class="header-actions">
+      <button class="header-icon" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="menu-popover hidden" id="menu-popover">
+      <button type="button" data-menu-action="refresh">Refresh balance</button>
+      <button type="button" data-menu-action="logout" class="logout">Log out</button>
+    </div>
   </header>
 
   <section class="balance-card">
-    <div class="balance-label">Available Balance</div>
-    <div class="balance-value" id="balance">₦0.00</div>
-  </section>
-
-  <nav class="tabs">
-    <button class="tab active" data-tab="payments">Payments</button>
-    <button class="tab" data-tab="management">Management</button>
-    <button class="tab" data-tab="brand-status">Brand Status</button>
-  </nav>
-
-  <div id="message"></div>
-
-  <!-- PAYMENTS -->
-  <section id="payments-section">
-    <div class="panel">
-      <div class="payment-heading-row">
-        <h2>Payment Requests</h2>
-        <button class="refresh-button" id="refresh-payments">↻ Refresh</button>
-      </div>
-
-      <div class="payment-tabs">
-        <button class="payment-tab active" data-status="pending">
-          Pending <span class="count" id="pending-count">0</span>
-        </button>
-        <button class="payment-tab" data-status="approved">
-          Approved <span class="count" id="approved-count">0</span>
-        </button>
-        <button class="payment-tab" data-status="rejected">
-          Rejected <span class="count" id="rejected-count">0</span>
-        </button>
-      </div>
-
-      <div id="payment-list" class="payment-list">
-        <div class="loading-state">Loading payment requests...</div>
-      </div>
+    <div class="balance-top">
+      <span class="balance-label">Available Platform Balance</span>
+      <div class="balance-chip" aria-label="Card mark"><span></span><span></span></div>
+    </div>
+    <div class="balance-amount" id="balance">₦0.00</div>
+    <div class="balance-status"><i></i><span>Webhook transaction balance</span></div>
+    <div class="balance-bottom">
+      <span class="balance-caption">LIORA ADMIN ACCOUNT</span>
+      <span class="balance-brand">mastercard</span>
     </div>
   </section>
 
-  <!-- MANAGEMENT -->
-  <section id="management-section" class="hidden">
-    <div class="panel">
-      <h2>Admin Profile</h2>
-      <div class="field">
-        <label for="adminName">Admin name</label>
-        <input id="adminName" type="text">
-      </div>
+  <div class="section-heading">
+    <div>
+      <h2>Payment methods</h2>
+      <p>Manage the payment options available to users.</p>
     </div>
+  </div>
 
-    <div class="panel">
-      <h2>Activation Fees</h2>
-      <div class="field">
-        <label for="businessPaymentAmount">Business Activation Fee (₦)</label>
-        <input id="businessPaymentAmount" type="number" min="100" step="1">
+  <section class="panel payment-controller">
+    <div class="toggle-row">
+      <div class="toggle-copy">
+        <strong>Paga Virtual</strong>
+        <small>Virtual account payments</small>
       </div>
-      <div class="field">
-        <label for="individualPaymentAmount">Individual Activation Fee (₦)</label>
-        <input id="individualPaymentAmount" type="number" min="100" step="1">
-      </div>
-    </div>
-
-    <div class="panel">
-      <h2>Available Payment Methods</h2>
-      <div class="toggle-row">
-        <span>Paga Virtual Accounts</span>
+      <label class="switch" aria-label="Enable Paga Virtual">
         <input id="paga" type="checkbox">
+        <span class="switch-track"></span>
+      </label>
+    </div>
+    <div class="toggle-row">
+      <div class="toggle-copy">
+        <strong>Manual bank</strong>
+        <small>Manual bank transfer payments</small>
       </div>
-      <div class="toggle-row">
-        <span>Manual Bank Transfer</span>
+      <label class="switch" aria-label="Enable Manual bank">
         <input id="manualBankEnabled" type="checkbox">
-      </div>
+        <span class="switch-track"></span>
+      </label>
     </div>
-
-    <div class="panel" id="bank-panel">
-      <h2>Manual Bank Details</h2>
-      <div class="field">
-        <label for="accountNumber">Account Number</label>
-        <input id="accountNumber" type="text" inputmode="numeric">
-      </div>
-      <div class="field">
-        <label for="bankName">Bank Name</label>
-        <input id="bankName" type="text">
-      </div>
-      <div class="field">
-        <label for="accountName">Account Name</label>
-        <input id="accountName" type="text">
-      </div>
+    <div class="save-line">
+      <button class="primary-button" id="save-payment-methods" type="button">Save payment methods</button>
     </div>
-
-    <button class="save-button" id="save-settings">Update & Save</button>
+    <div class="status-message" id="payment-message" aria-live="polite"></div>
   </section>
 
-  <!-- BRAND STATUS PUBLISHER -->
-  <section id="brand-status-section" class="hidden">
-    <div class="panel">
-      <div class="payment-heading-row">
-        <h2>Publish Brand Status</h2>
-        <button class="refresh-button" id="refresh-brand-posts" type="button">
-          ↻ Refresh
-        </button>
+  <div class="section-heading">
+    <div>
+      <h2>Earning controller</h2>
+      <p>Set the reward amount for each task.</p>
+    </div>
+  </div>
+
+  <section class="panel">
+    <div class="amount-grid">
+      <div class="amount-card">
+        <label for="recommendation-reward">Recommendation task</label>
+        <div class="amount-input-wrap"><span>₦</span><input id="recommendation-reward" type="number" min="0" step="1" placeholder="0"></div>
+        <div class="amount-note">Reward per completed recommendation.</div>
       </div>
-
-      <form id="brand-status-form" class="brand-publisher">
-        <div class="field">
-          <label for="status-brand">Select Existing Brand</label>
-          <select id="status-brand" required>
-            <option value="">Choose a brand</option>
-            <option value="chowdeck">Chowdeck</option>
-            <option value="opay">OPay</option>
-            <option value="moniepoint">Moniepoint</option>
-            <option value="okash">OKash</option>
-            <option value="sun-king">Sun King</option>
-            <option value="bokku">Bokku</option>
-            <option value="indomie">Indomie</option>
-            <option value="dangote">Dangote</option>
-            <option value="gtbank">GTBank</option>
-            <option value="access-bank">Access Bank</option>
-            <option value="firstbank">FirstBank</option>
-            <option value="zenith-bank">Zenith Bank</option>
-            <option value="uba">UBA</option>
-            <option value="fidelity-bank">Fidelity Bank</option>
-            <option value="fcmb">FCMB</option>
-            <option value="sterling-bank">Sterling Bank</option>
-            <option value="union-bank">Union Bank</option>
-            <option value="kuda">Kuda</option>
-            <option value="carbon">Carbon</option>
-            <option value="palmpay">PalmPay</option>
-            <option value="fairmoney">FairMoney</option>
-            <option value="paga">Paga</option>
-            <option value="interswitch">Interswitch</option>
-            <option value="flutterwave">Flutterwave</option>
-            <option value="paystack">Paystack</option>
-            <option value="remita">Remita</option>
-            <option value="jiji">Jiji</option>
-            <option value="jumia">Jumia</option>
-            <option value="konga">Konga</option>
-            <option value="slot">Slot</option>
-            <option value="tecno">Tecno</option>
-            <option value="itel">itel</option>
-            <option value="infinix">Infinix</option>
-            <option value="mtn">MTN</option>
-            <option value="airtel">Airtel</option>
-            <option value="glo">Glo</option>
-            <option value="9mobile">9mobile</option>
-            <option value="showmax">Showmax</option>
-            <option value="dstv">DStv</option>
-            <option value="gotv">GOtv</option>
-            <option value="bet9ja">Bet9ja</option>
-            <option value="sportybet">SportyBet</option>
-            <option value="shoprite">Shoprite</option>
-            <option value="spar">SPAR</option>
-            <option value="foodco">FoodCo</option>
-            <option value="mcdonalds">Chicken Republic</option>
-            <option value="dominos">Domino's</option>
-            <option value="coldstone">Cold Stone</option>
-            <option value="rite-foods">Rite Foods</option>
-            <option value="peak">Peak</option>
-          </select>
-        </div>
-
-        <div class="brand-publisher-row">
-          <div class="field">
-            <label for="status-media-type">Media Type</label>
-            <select id="status-media-type" required>
-              <option value="image">Image</option>
-              <option value="video">Video</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="status-media-url">Media URL</label>
-            <input type="url" id="status-media-url"
-              placeholder="https://..." required>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="status-caption">Caption (Optional)</label>
-          <textarea id="status-caption" maxlength="500" rows="3"
-            placeholder="Write a short caption..."></textarea>
-        </div>
-
-        <div id="brand-status-message"
-          class="brand-status-message" role="status"></div>
-
-        <button type="submit" class="brand-publish-button"
-          id="publish-brand-status">Publish Status</button>
-      </form>
-
-      <div class="brand-posts-heading">
-        <h3>Published Posts</h3>
-        <span id="brand-post-count">0 posts</span>
-      </div>
-
-      <div id="brand-posts-list" class="brand-posts-list">
-        <div class="brand-post-empty">Published posts will appear here.</div>
+      <div class="amount-card">
+        <label for="brand-status-reward">Brand status task</label>
+        <div class="amount-input-wrap"><span>₦</span><input id="brand-status-reward" type="number" min="0" step="1" placeholder="0"></div>
+        <div class="amount-note">Reward per completed brand status task.</div>
       </div>
     </div>
+    <div class="save-line">
+      <button class="primary-button" id="save-earning-settings" type="button">Save earning amounts</button>
+    </div>
+    <div class="status-message" id="earning-message" aria-live="polite"></div>
   </section>
+
+  <div class="section-heading">
+    <div>
+      <h2>Withdraw controller</h2>
+      <p>Configure the withdrawal payout for the upcoming live page.</p>
+    </div>
+  </div>
+
+  <section class="panel withdraw-card">
+    <div class="field">
+      <label for="withdrawal-payout">Withdrawal payout amount (₦)</label>
+      <input id="withdrawal-payout" type="number" min="0" step="1" placeholder="Enter payout amount">
+    </div>
+    <div class="withdraw-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>
+      </svg>
+      <span>This controller is prepared for the withdrawal live page. Its backend setting must be connected before it can update live withdrawal calculations.</span>
+    </div>
+    <div class="save-line">
+      <button class="primary-button" id="save-withdraw-settings" type="button">Save withdrawal setting</button>
+    </div>
+    <div class="status-message" id="withdraw-message" aria-live="polite"></div>
+  </section>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <button class="nav-item" type="button" data-nav="earning">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <span>Earning</span>
+      </button>
+
+      <button class="nav-item nav-home active" type="button" data-nav="home">
+        <span class="home-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1Z"/>
+          </svg>
+        </span>
+        <span>Home</span>
+      </button>
+
+      <button class="nav-item" type="button" data-nav="withdraw">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 7h16v13H4zM4 7l2-3h12l2 3M16 13h4M7 13h.01"/>
+        </svg>
+        <span>Withdraw</span>
+      </button>
+    </div>
+  </nav>
 </main>
+
+<div id="global-message" role="status" aria-live="polite"></div>
 
 <script>
 "use strict";
 
 const API = "/api";
-const BRAND_API = `${API}/admin/brand-status`;
-
 const $ = id => document.getElementById(id);
 
 let adminSecret = null;
-let settings = null;
-let allPayments = [];
-let activePaymentStatus = "pending";
-let proofObjectURLs = [];
+let currentSettings = null;
+let balanceLoaded = false;
 
-let brandStatusPosts = [];
-let brandStatusBusy = false;
-
-/* =========================================
-   SHARED HELPERS
-========================================= */
-
-function escapeHTML(value) {
-  return String(value ?? "").replace(/[&<>"']/g,character=>({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#039;"
-  })[character]);
-}
-
-function showMessage(text,type="success") {
-  $("message").textContent = text;
-  $("message").className = type;
-}
-
-function authHeaders() {
+function authHeaders(){
   return {
     "Content-Type":"application/json",
     "Authorization":`Bearer ${adminSecret}`
   };
 }
 
-function formatMoney(amount,currency="NGN") {
-  const value = Number(amount);
-  if (!Number.isFinite(value)) return "₦0.00";
-
+function formatMoney(value,currency="NGN"){
+  const amount = Number(value);
+  if(!Number.isFinite(amount)) return "₦0.00";
   return new Intl.NumberFormat("en-NG",{
     style:"currency",
     currency,
     minimumFractionDigits:2
-  }).format(value);
+  }).format(amount);
 }
 
-/* =========================================
-   AUTHENTICATION
-========================================= */
+function setMessage(id,message,type=""){
+  const element = $(id);
+  element.textContent = message;
+  element.className = `status-message ${type}`.trim();
+}
 
-async function verifySecret(secret) {
+function showToast(message){
+  const element = $("global-message");
+  element.textContent = message;
+  element.classList.add("show");
+  clearTimeout(showToast.timeout);
+  showToast.timeout = setTimeout(()=>element.classList.remove("show"),2600);
+}
+
+/* LOGIN */
+
+async function verifyAdminPassword(secret){
   const response = await fetch(`${API}/admin/settings`,{
     method:"GET",
     headers:{"Authorization":`Bearer ${secret}`},
@@ -462,495 +478,130 @@ async function verifySecret(secret) {
 
   const result = await response.json();
 
-  if (!response.ok) {
-    throw new Error(result.message || "Incorrect admin password.");
+  if(!response.ok){
+    throw new Error(result.message || "Unable to verify admin access.");
   }
 
-  return result.settings;
-}
-
-function unlockDashboard(data,secret) {
-  settings = data;
-  adminSecret = secret;
-
-  $("login-screen").classList.add("hidden");
-  $("dashboard").classList.add("unlocked");
-
-  loadForm(data);
-  refreshPayments();
-  loadBrands();
-}
-
-function loadForm(data) {
-  $("admin-title").textContent =
-    `${data.adminName || "Liora"}'s Admin Dashboard`;
-
-  $("adminName").value = data.adminName || "";
-
-  $("businessPaymentAmount").value =
-    data.businessPaymentAmount ?? 6300;
-
-  $("individualPaymentAmount").value =
-    data.individualPaymentAmount ?? 3100;
-
-  $("paga").checked = Boolean(data.paymentMethods?.paga);
-  $("manualBankEnabled").checked =
-    Boolean(data.paymentMethods?.manualBank);
-
-  $("accountNumber").value =
-    data.manualBank?.accountNumber || "";
-
-  $("bankName").value =
-    data.manualBank?.bankName || "";
-
-  $("accountName").value =
-    data.manualBank?.accountName || "";
-
-  updateBankPanel();
-}
-
-function updateBankPanel() {
-  $("bank-panel").classList.toggle(
-    "hidden",
-    !$("manualBankEnabled").checked
-  );
+  return result.settings || {};
 }
 
 $("login-form").addEventListener("submit",async event=>{
   event.preventDefault();
 
   const secret = $("admin-password").value.trim();
-  if (!secret) return;
+  if(!secret) return;
 
-  $("login-button").disabled = true;
-  $("login-button").textContent = "Verifying...";
+  const button = $("login-button");
+  button.disabled = true;
+  button.textContent = "Verifying...";
   $("login-message").textContent = "";
 
-  try {
-    const data = await verifySecret(secret);
-    unlockDashboard(data,secret);
+  try{
+    const data = await verifyAdminPassword(secret);
+    adminSecret = secret;
+    currentSettings = data;
+
+    $("login-screen").classList.add("hidden");
+    $("dashboard").classList.add("unlocked");
+
+    loadSettings(data);
+    await loadBalance();
     $("admin-password").value = "";
-  } catch(error) {
+  }catch(error){
     $("login-message").textContent =
       "Access denied. Check your password and try again.";
-
     $("admin-password").value = "";
-  } finally {
-    $("login-button").disabled = false;
-    $("login-button").textContent = "Unlock Dashboard";
+  }finally{
+    button.disabled = false;
+    button.textContent = "Sign in to Dashboard";
   }
 });
 
 $("toggle-password").addEventListener("click",()=>{
   const input = $("admin-password");
-  const visible = input.type === "text";
-
-  input.type = visible ? "password" : "text";
-  $("toggle-password").textContent = visible ? "SHOW" : "HIDE";
+  const showing = input.type === "text";
+  input.type = showing ? "password" : "text";
+  $("toggle-password").textContent = showing ? "SHOW" : "HIDE";
 });
 
-function clearProofObjectURLs() {
-  proofObjectURLs.forEach(url=>URL.revokeObjectURL(url));
-  proofObjectURLs = [];
+/* SETTINGS DISPLAY */
+
+function loadSettings(data){
+  $("paga").checked = Boolean(data.paymentMethods?.paga);
+  $("manualBankEnabled").checked = Boolean(data.paymentMethods?.manualBank);
+
+  /*
+    These values are displayed if the backend already returns them.
+    The existing settings API must be extended to persist them.
+  */
+  $("recommendation-reward").value =
+    data.earningSettings?.recommendationReward ?? "";
+
+  $("brand-status-reward").value =
+    data.earningSettings?.brandStatusReward ?? "";
+
+  $("withdrawal-payout").value =
+    data.withdrawalSettings?.payoutAmount ?? "";
 }
 
-$("logout-button").addEventListener("click",()=>{
-  clearProofObjectURLs();
+/* BALANCE
+   Uses the existing admin payments GET endpoint.
+   The webhook is responsible for approving payments and updating
+   the stored balance. This page only reads that balance.
+*/
 
-  adminSecret = null;
-  settings = null;
-  allPayments = [];
-  brandStatusPosts = [];
-  brandStatusBusy = false;
+async function loadBalance(){
+  if(!adminSecret) return;
 
-  $("dashboard").classList.remove("unlocked");
-  $("login-screen").classList.remove("hidden");
-  $("admin-password").value = "";
-  $("login-message").textContent = "";
-  $("balance").textContent = "₦0.00";
-  $("payment-list").innerHTML = "";
-  $("brand-posts-list").innerHTML = "";
-});
-
-/* =========================================
-   MAIN NAVIGATION
-========================================= */
-
-function activateMainTab(tabName) {
-  document.querySelectorAll(".tab").forEach(tab=>{
-    tab.classList.toggle("active",tab.dataset.tab===tabName);
+  const response = await fetch(`${API}/admin/payments`,{
+    method:"GET",
+    headers:authHeaders(),
+    cache:"no-store"
   });
 
-  $("payments-section").classList.toggle(
-    "hidden",tabName!=="payments"
-  );
+  const result = await response.json();
 
-  $("management-section").classList.toggle(
-    "hidden",tabName!=="management"
-  );
-
-  $("brand-status-section").classList.toggle(
-    "hidden",tabName!=="brand-status"
-  );
-
-  if (tabName==="payments") refreshPayments();
-  if (tabName==="brand-status") loadBrands();
-}
-
-document.querySelectorAll(".tab").forEach(button=>{
-  button.addEventListener("click",()=>{
-    activateMainTab(button.dataset.tab);
-  });
-});
-
-document.querySelectorAll(".payment-tab").forEach(button=>{
-  button.addEventListener("click",()=>{
-    document.querySelectorAll(".payment-tab").forEach(tab=>
-      tab.classList.remove("active")
-    );
-
-    button.classList.add("active");
-    activePaymentStatus = button.dataset.status;
-    renderPayments();
-  });
-});
-
-$("manualBankEnabled").addEventListener("change",updateBankPanel);
-
-/* =========================================
-   PAYMENTS
-========================================= */
-
-async function refreshPayments() {
-  if (!adminSecret) return;
-
-  $("refresh-payments").disabled = true;
-  $("refresh-payments").textContent = "Loading...";
-
-  $("payment-list").innerHTML =
-    '<div class="loading-state">Loading payment requests...</div>';
-
-  try {
-    const response = await fetch(`${API}/admin/payments`,{
-      method:"GET",
-      headers:authHeaders(),
-      cache:"no-store"
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Could not load payments.");
-    }
-
-    allPayments = Array.isArray(result.payments)
-      ? result.payments
-      : [];
-
-    const counts = result.counts || {};
-
-    $("pending-count").textContent = counts.pending || 0;
-    $("approved-count").textContent = counts.approved || 0;
-    $("rejected-count").textContent = counts.rejected || 0;
-
-    $("balance").textContent = formatMoney(
-      result.balance,
-      result.currency || "NGN"
-    );
-
-    renderPayments();
-
-  } catch(error) {
-    $("payment-list").innerHTML =
-      `<div class="empty-state">${escapeHTML(error.message)}</div>`;
-
-    showMessage(error.message,"error");
-  } finally {
-    $("refresh-payments").disabled = false;
-    $("refresh-payments").textContent = "↻ Refresh";
+  if(!response.ok){
+    throw new Error(result.message || "Unable to load platform balance.");
   }
-}
 
-function getPaymentStatus(payment) {
-  return String(payment.status || "pending").toLowerCase();
-}
-
-function getCustomerName(payment) {
-  return payment.customerName || payment.name ||
-    payment.customer?.name || "Customer name unavailable";
-}
-
-function getCustomerEmail(payment) {
-  return payment.customerEmail || payment.email ||
-    payment.customer?.email || "Email unavailable";
-}
-
-function getPaymentAmount(payment) {
-  return payment.amount ?? payment.paymentAmount ?? 0;
-}
-
-function getPaymentReference(payment) {
-  return payment.reference || payment.id || "Reference unavailable";
-}
-
-function getProofURL(payment) {
-  return payment.proofPath || "";
-}
-
-function renderPayments() {
-  clearProofObjectURLs();
-
-  const filtered = allPayments.filter(payment=>
-    getPaymentStatus(payment)===activePaymentStatus
+  $("balance").textContent = formatMoney(
+    result.balance,
+    result.currency || "NGN"
   );
 
-  if (!filtered.length) {
-    const labels = {
-      pending:"No pending payment requests yet.",
-      approved:"No approved payments yet.",
-      rejected:"No rejected payment requests yet."
+  balanceLoaded = true;
+}
+
+/* PAYMENT METHOD SETTINGS */
+
+$("save-payment-methods").addEventListener("click",async()=>{
+  if(!adminSecret) return;
+
+  const paga = $("paga").checked;
+  const manualBank = $("manualBankEnabled").checked;
+
+  if(!paga && !manualBank){
+    setMessage("payment-message","Enable at least one payment method.","error");
+    return;
+  }
+
+  const button = $("save-payment-methods");
+  button.disabled = true;
+  button.textContent = "Saving...";
+
+  try{
+    const payload = {
+      adminName:currentSettings?.adminName || "Liora",
+      businessPaymentAmount:Number(currentSettings?.businessPaymentAmount ?? 6300),
+      individualPaymentAmount:Number(currentSettings?.individualPaymentAmount ?? 3100),
+      paymentMethods:{paga,manualBank},
+      manualBank:currentSettings?.manualBank || {
+        accountNumber:"",
+        bankName:"",
+        accountName:""
+      }
     };
-
-    $("payment-list").innerHTML = `
-      <div class="empty-state">
-        <span class="empty-icon">◌</span>
-        ${labels[activePaymentStatus]}
-        <br>Payment requests will appear here when your frontend is connected.
-      </div>`;
-
-    return;
-  }
-
-  $("payment-list").innerHTML = filtered.map(payment=>{
-    const id = payment.id || payment.reference || "";
-    const name = getCustomerName(payment);
-    const email = getCustomerEmail(payment);
-    const amount = getPaymentAmount(payment);
-    const reference = getPaymentReference(payment);
-    const proof = getProofURL(payment);
-    const status = getPaymentStatus(payment);
-
-    const proofHTML = proof ? `
-      <div class="proof-section">
-        <div class="proof-title">Payment Proof</div>
-        <div class="proof-viewer"
-          data-proof-path="${escapeHTML(proof)}">
-          Loading receipt...
-        </div>
-      </div>` : `
-      <div class="proof-section">
-        <div class="proof-title">Payment Proof</div>
-        <div class="disabled-note">No proof uploaded.</div>
-      </div>`;
-
-    const actionsHTML = status==="pending" ? `
-      <div class="payment-actions">
-        <button class="action-button approve-button"
-          data-approve-id="${escapeHTML(id)}">Approve</button>
-        <button class="action-button reject-button"
-          data-reject-id="${escapeHTML(id)}">Reject</button>
-      </div>` : "";
-
-    return `
-      <article class="payment-card">
-        <div class="payment-card-top">
-          <div>
-            <div class="customer-name">${escapeHTML(name)}</div>
-            <div class="customer-email">${escapeHTML(email)}</div>
-          </div>
-
-          <span class="status-badge status-${escapeHTML(status)}">
-            ${escapeHTML(status)}
-          </span>
-        </div>
-
-        <div class="payment-details">
-          <div>
-            <span class="detail-label">Amount</span>
-            <span class="detail-value">${escapeHTML(formatMoney(amount))}</span>
-          </div>
-
-          <div>
-            <span class="detail-label">Reference</span>
-            <span class="detail-value">${escapeHTML(reference)}</span>
-          </div>
-        </div>
-
-        ${proofHTML}
-        ${actionsHTML}
-      </article>`;
-  }).join("");
-
-  document.querySelectorAll("[data-reject-id]").forEach(button=>{
-    button.addEventListener("click",()=>{
-      rejectPayment(button.dataset.rejectId,button);
-    });
-  });
-
-  document.querySelectorAll("[data-approve-id]").forEach(button=>{
-    button.addEventListener("click",()=>{
-      approvePayment(button.dataset.approveId,button);
-    });
-  });
-
-  loadPaymentProofs();
-}
-
-async function loadPaymentProofs() {
-  document.querySelectorAll("[data-proof-path]").forEach(async viewer=>{
-    const path = viewer.dataset.proofPath;
-    const extension = path.split(".").pop().toLowerCase();
-
-    try {
-      const response = await fetch(
-        `${API}/payments/proof?path=${encodeURIComponent(path)}`,
-        {
-          headers:{"Authorization":`Bearer ${adminSecret}`},
-          cache:"no-store"
-        }
-      );
-
-      if (!response.ok) throw new Error("Receipt unavailable");
-
-      const blob = await response.blob();
-      const url = URL.createObjectURL(blob);
-
-      proofObjectURLs.push(url);
-
-      const isImage = ["jpg","jpeg","png","webp"].includes(extension);
-
-      viewer.innerHTML = isImage ? `
-        <a href="${url}" target="_blank" rel="noopener noreferrer">
-          <img class="proof-image" src="${url}" alt="Payment receipt">
-        </a>
-        <a class="proof-link" href="${url}" target="_blank"
-          rel="noopener noreferrer">Open receipt</a>` : `
-        <a class="proof-link" href="${url}" target="_blank"
-          rel="noopener noreferrer">Open or download receipt</a>`;
-
-    } catch(error) {
-      viewer.textContent = "Unable to load receipt.";
-    }
-  });
-}
-
-async function rejectPayment(id,button) {
-  if (!id || !confirm("Are you sure you want to reject this payment?")) return;
-
-  button.disabled = true;
-  button.textContent = "Rejecting...";
-
-  try {
-    const response = await fetch(`${API}/admin/payments`,{
-      method:"POST",
-      headers:authHeaders(),
-      body:JSON.stringify({id,action:"reject"})
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to reject payment.");
-    }
-
-    showMessage("Payment rejected successfully.");
-    await refreshPayments();
-
-  } catch(error) {
-    showMessage(error.message,"error");
-    button.disabled = false;
-    button.textContent = "Reject";
-  }
-}
-
-async function approvePayment(id,button) {
-  if (!id || !confirm("Have you confirmed this payment in your bank?")) return;
-
-  button.disabled = true;
-  button.textContent = "Approving...";
-
-  try {
-    const response = await fetch(`${API}/admin/payments`,{
-      method:"POST",
-      headers:authHeaders(),
-      body:JSON.stringify({id,action:"approve"})
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to approve payment.");
-    }
-
-    showMessage("Payment approved and balance updated.");
-    await refreshPayments();
-
-  } catch(error) {
-    showMessage(error.message,"error");
-    button.disabled = false;
-    button.textContent = "Approve";
-  }
-}
-
-$("refresh-payments").addEventListener("click",refreshPayments);
-
-/* =========================================
-   PAYMENT SETTINGS
-========================================= */
-
-$("save-settings").addEventListener("click",async()=>{
-  if (!adminSecret) return;
-
-  if (!$("paga").checked && !$("manualBankEnabled").checked) {
-    showMessage("Enable at least one payment method.","error");
-    return;
-  }
-
-  const businessAmount = Number(
-    $("businessPaymentAmount").value
-  );
-
-  const individualAmount = Number(
-    $("individualPaymentAmount").value
-  );
-
-  if (!Number.isFinite(businessAmount) || businessAmount < 100) {
-    showMessage(
-      "Enter a valid Business activation fee (minimum ₦100).",
-      "error"
-    );
-    return;
-  }
-
-  if (!Number.isFinite(individualAmount) || individualAmount < 100) {
-    showMessage(
-      "Enter a valid Individual activation fee (minimum ₦100).",
-      "error"
-    );
-    return;
-  }
-
-  const payload = {
-    adminName:$("adminName").value.trim(),
-
-    businessPaymentAmount:businessAmount,
-    individualPaymentAmount:individualAmount,
-
-    paymentMethods:{
-      paga:$("paga").checked,
-      manualBank:$("manualBankEnabled").checked
-    },
-
-    manualBank:{
-      accountNumber:$("accountNumber").value.trim(),
-      bankName:$("bankName").value.trim(),
-      accountName:$("accountName").value.trim()
-    }
-  };
-
-  try {
-    $("save-settings").disabled = true;
-    showMessage("Saving settings...");
 
     const response = await fetch(`${API}/admin/settings`,{
       method:"PUT",
@@ -960,229 +611,133 @@ $("save-settings").addEventListener("click",async()=>{
 
     const result = await response.json();
 
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to save.");
+    if(!response.ok){
+      throw new Error(result.message || "Unable to save payment methods.");
     }
 
-    settings = result.settings;
-    loadForm(settings);
+    currentSettings = result.settings || {
+      ...currentSettings,
+      paymentMethods:{paga,manualBank}
+    };
 
-    showMessage("Settings saved successfully.");
-
-  } catch(error) {
-    showMessage(error.message,"error");
-  } finally {
-    $("save-settings").disabled = false;
-  }
-});
-
-/* =========================================
-   BRAND STATUS PUBLISHER
-========================================= */
-
-function brandStatusHeaders() {
-  return {
-    "Content-Type":"application/json",
-    "Authorization":`Bearer ${adminSecret}`
-  };
-}
-
-function showBrandStatusMessage(message,type="success") {
-  const element = $("brand-status-message");
-
-  element.textContent = message;
-  element.className = `brand-status-message ${type}`;
-}
-
-function clearBrandStatusMessage() {
-  const element = $("brand-status-message");
-
-  element.textContent = "";
-  element.className = "brand-status-message";
-}
-
-function getBrandStatusName(id) {
-  const select = $("status-brand");
-
-  const option = Array.from(select.options).find(
-    item => item.value === id
-  );
-
-  return option ? option.textContent : id;
-}
-
-function formatBrandStatusDate(value) {
-  if (!value) return "Recently published";
-
-  const date = new Date(value);
-
-  if (Number.isNaN(date.getTime())) return "Recently published";
-
-  return date.toLocaleString("en-NG",{
-    dateStyle:"medium",
-    timeStyle:"short"
-  });
-}
-
-async function loadBrands() {
-  if (!adminSecret || brandStatusBusy) return;
-
-  brandStatusBusy = true;
-
-  $("brand-posts-list").innerHTML =
-    '<div class="loading-state">Loading published posts...</div>';
-
-  try {
-    const response = await fetch(BRAND_API,{
-      method:"GET",
-      headers:brandStatusHeaders(),
-      cache:"no-store"
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to load brand posts.");
-    }
-
-    brandStatusPosts = Array.isArray(result.posts)
-      ? result.posts
-      : [];
-
-    renderBrandPosts();
-
-  } catch(error) {
-    $("brand-posts-list").innerHTML =
-      `<div class="brand-post-empty">${escapeHTML(error.message)}</div>`;
-  } finally {
-    brandStatusBusy = false;
-  }
-}
-
-function renderBrandPosts() {
-  $("brand-post-count").textContent =
-    `${brandStatusPosts.length} ${brandStatusPosts.length===1?"post":"posts"}`;
-
-  if (!brandStatusPosts.length) {
-    $("brand-posts-list").innerHTML =
-      '<div class="brand-post-empty">No published posts yet.</div>';
-    return;
-  }
-
-  $("brand-posts-list").innerHTML = brandStatusPosts.map(post=>{
-    const brand = getBrandStatusName(post.brand);
-    const mediaType = post.mediaType || "image";
-    const mediaURL = post.mediaUrl || post.mediaURL || "";
-    const caption = post.caption || "";
-
-    const thumb = mediaType==="video"
-      ? `<div class="brand-post-thumb brand-post-video">VIDEO</div>`
-      : `<img class="brand-post-thumb" src="${escapeHTML(mediaURL)}" alt="">`;
-
-    return `
-      <article class="brand-post-item">
-        ${thumb}
-        <div class="brand-post-info">
-          <strong>${escapeHTML(brand)}</strong>
-          <p>${escapeHTML(caption || "No caption")}</p>
-          <small>${escapeHTML(formatBrandStatusDate(post.createdAt))}</small>
-        </div>
-        <button class="brand-post-delete"
-          data-delete-brand-post="${escapeHTML(post.id)}">Delete</button>
-      </article>`;
-  }).join("");
-
-  document.querySelectorAll("[data-delete-brand-post]").forEach(button=>{
-    button.addEventListener("click",()=>{
-      deleteBrandPost(button.dataset.deleteBrandPost,button);
-    });
-  });
-}
-
-async function deleteBrandPost(id,button) {
-  if (!id || !confirm("Delete this published brand post?")) return;
-
-  button.disabled = true;
-  button.textContent = "Deleting...";
-
-  try {
-    const response = await fetch(BRAND_API,{
-      method:"DELETE",
-      headers:brandStatusHeaders(),
-      body:JSON.stringify({id})
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to delete post.");
-    }
-
-    showBrandStatusMessage("Post deleted successfully.");
-    await loadBrands();
-
-  } catch(error) {
-    showBrandStatusMessage(error.message,"error");
+    setMessage("payment-message","Payment methods updated successfully.","success");
+  }catch(error){
+    setMessage("payment-message",error.message,"error");
+  }finally{
     button.disabled = false;
-    button.textContent = "Delete";
-  }
-}
-
-$("brand-status-form").addEventListener("submit",async event=>{
-  event.preventDefault();
-
-  if (!adminSecret) return;
-
-  const payload = {
-    brand:$("status-brand").value,
-    mediaType:$("status-media-type").value,
-    mediaUrl:$("status-media-url").value.trim(),
-    caption:$("status-caption").value.trim()
-  };
-
-  if (!payload.brand || !payload.mediaUrl) {
-    showBrandStatusMessage("Complete the required fields.","error");
-    return;
-  }
-
-  $("publish-brand-status").disabled = true;
-  $("publish-brand-status").textContent = "Publishing...";
-  clearBrandStatusMessage();
-
-  try {
-    const response = await fetch(BRAND_API,{
-      method:"POST",
-      headers:brandStatusHeaders(),
-      body:JSON.stringify(payload)
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.message || "Unable to publish status.");
-    }
-
-    $("brand-status-form").reset();
-    showBrandStatusMessage("Brand status published successfully.");
-    await loadBrands();
-
-  } catch(error) {
-    showBrandStatusMessage(error.message,"error");
-  } finally {
-    $("publish-brand-status").disabled = false;
-    $("publish-brand-status").textContent = "Publish Status";
+    button.textContent = "Save payment methods";
   }
 });
 
-$("refresh-brand-posts").addEventListener("click",loadBrands);
+/* EARNING SETTINGS
+   Requires the admin settings backend to accept and return:
+   earningSettings.recommendationReward
+   earningSettings.brandStatusReward
+*/
 
-/* =========================================
-   INITIAL STATE
-========================================= */
+$("save-earning-settings").addEventListener("click",()=>{
+  setMessage(
+    "earning-message",
+    "The earning controls are ready. Connect earningSettings to the admin settings API before saving live reward values.",
+    "error"
+  );
+});
 
-$("login-screen").classList.remove("hidden");
-$("dashboard").classList.remove("unlocked");
+/* WITHDRAWAL SETTINGS
+   Requires the admin settings backend to accept and return:
+   withdrawalSettings.payoutAmount
+*/
+
+$("save-withdraw-settings").addEventListener("click",()=>{
+  setMessage(
+    "withdraw-message",
+    "The withdrawal control is ready. Connect withdrawalSettings to the admin settings API before saving a live payout value.",
+    "error"
+  );
+});
+
+/* NAVIGATION */
+
+function navigateTo(section){
+  document.querySelectorAll(".nav-item").forEach(button=>{
+    button.classList.toggle("active",button.dataset.nav===section);
+  });
+
+  let target = null;
+  if(section==="home") target = $("balance");
+  if(section==="earning") target = $("recommendation-reward");
+  if(section==="withdraw") target = $("withdrawal-payout");
+
+  if(target){
+    target.scrollIntoView({behavior:"smooth",block:"center"});
+    if(section!=="home") target.focus({preventScroll:true});
+  }
+}
+
+document.querySelectorAll("[data-nav]").forEach(button=>{
+  button.addEventListener("click",()=>navigateTo(button.dataset.nav));
+});
+
+/* MENU */
+
+$("menu-button").addEventListener("click",()=>{
+  const menu = $("menu-popover");
+  const opening = menu.classList.contains("hidden");
+  menu.classList.toggle("hidden");
+  $("menu-button").setAttribute("aria-expanded",String(opening));
+});
+
+document.querySelectorAll("[data-menu-action]").forEach(button=>{
+  button.addEventListener("click",async()=>{
+    const action = button.dataset.menuAction;
+    $("menu-popover").classList.add("hidden");
+    $("menu-button").setAttribute("aria-expanded","false");
+
+    if(action==="refresh"){
+      try{
+        await loadBalance();
+        showToast("Balance refreshed.");
+      }catch(error){
+        showToast(error.message);
+      }
+    }
+
+    if(action==="logout") logout();
+  });
+});
+
+document.addEventListener("click",event=>{
+  if(!event.target.closest(".header-actions") &&
+     !event.target.closest("#menu-popover")){
+    $("menu-popover").classList.add("hidden");
+    $("menu-button").setAttribute("aria-expanded","false");
+  }
+});
+
+/* LOGOUT */
+
+function logout(){
+  adminSecret = null;
+  currentSettings = null;
+  balanceLoaded = false;
+
+  $("dashboard").classList.remove("unlocked");
+  $("login-screen").classList.remove("hidden");
+  $("admin-password").value = "";
+  $("login-message").textContent = "";
+  $("balance").textContent = "₦0.00";
+
+  $("paga").checked = false;
+  $("manualBankEnabled").checked = false;
+  $("recommendation-reward").value = "";
+  $("brand-status-reward").value = "";
+  $("withdrawal-payout").value = "";
+
+  setMessage("payment-message","");
+  setMessage("earning-message","");
+  setMessage("withdraw-message","");
+}
+
 </script>
-
 </body>
 </html>
