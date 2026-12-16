@@ -1,5 +1,6 @@
 {
   "date": "2026-12-16",
+  "reward": 2500,
   "recommendations": {
     "brand-urban-chic": {
       "creatorId": "brand-urban-chic",
@@ -82,5 +83,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T02:31:24.515Z"
+  "updatedAt": "2026-12-16T08:37:09.440Z"
 }
