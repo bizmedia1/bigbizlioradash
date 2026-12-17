@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1750,
+    "leisure": 2100,
     "video": 1750,
-    "total": 3500
+    "total": 3850
   },
   "transactions": [
     {
@@ -116,7 +116,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T10:54:04.835Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1797507758186",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:42:39.242Z"
     }
   ],
-  "updatedAt": "2026-12-16T10:54:04.835Z"
+  "updatedAt": "2026-12-17T11:42:39.242Z"
 }
