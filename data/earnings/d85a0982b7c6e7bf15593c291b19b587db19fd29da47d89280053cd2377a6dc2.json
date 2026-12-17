@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2100,
+    "leisure": 2450,
     "video": 1750,
-    "total": 3850
+    "total": 4200
   },
   "transactions": [
     {
@@ -126,7 +126,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-17T11:42:39.242Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1797507765465",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:42:46.251Z"
     }
   ],
-  "updatedAt": "2026-12-17T11:42:39.242Z"
+  "updatedAt": "2026-12-17T11:42:46.251Z"
 }
