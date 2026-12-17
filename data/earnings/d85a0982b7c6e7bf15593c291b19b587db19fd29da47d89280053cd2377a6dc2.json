@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2450,
+    "leisure": 2800,
     "video": 1750,
-    "total": 4200
+    "total": 4550
   },
   "transactions": [
     {
@@ -136,7 +136,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-17T11:42:46.251Z"
+    },
+    {
+      "id": "product-recommendation-brand-apple:1797507774181",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:42:55.305Z"
     }
   ],
-  "updatedAt": "2026-12-17T11:42:46.251Z"
+  "updatedAt": "2026-12-17T11:42:55.305Z"
 }
