@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "reward": 350,
   "recommendations": {
     "brand-urban-chic": {
@@ -18,6 +18,54 @@
         }
       ]
     },
+    "brand-apple": {
+      "creatorId": "brand-apple",
+      "creatorName": "Apple",
+      "profileImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Apple MacBook Pro 14 Inch Space Grey",
+          "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+        },
+        {
+          "name": "Apple Airpods",
+          "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-samsung": {
+      "creatorId": "brand-samsung",
+      "creatorName": "Samsung",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Samsung Galaxy S7",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
+        },
+        {
+          "name": "Samsung Galaxy S8",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-oppo": {
+      "creatorId": "brand-oppo",
+      "creatorName": "Oppo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Oppo A57",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+        },
+        {
+          "name": "Oppo F19 Pro Plus",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+        }
+      ]
+    },
     "brand-chrysler": {
       "creatorId": "brand-chrysler",
       "creatorName": "Chrysler",
@@ -33,55 +81,7 @@
           "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
         }
       ]
-    },
-    "brand-dodge": {
-      "creatorId": "brand-dodge",
-      "creatorName": "Dodge",
-      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Charger SXT RWD",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
-        },
-        {
-          "name": "Dodge Hornet GT Plus",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-rolex": {
-      "creatorId": "brand-rolex",
-      "creatorName": "Rolex",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Rolex Cellini Date Black Dial",
-          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
-        },
-        {
-          "name": "Rolex Cellini Moonphase",
-          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-vivo": {
-      "creatorId": "brand-vivo",
-      "creatorName": "Vivo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Vivo S1",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
-        },
-        {
-          "name": "Vivo V9",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-16T09:06:50.009Z"
+  "updatedAt": "2026-12-17T10:46:00.528Z"
 }
