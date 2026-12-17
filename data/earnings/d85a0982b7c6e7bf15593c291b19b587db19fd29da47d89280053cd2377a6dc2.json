@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 3500,
-    "video": 1750,
-    "total": 5250
+    "video": 2093.69,
+    "total": 5593.69
   },
   "transactions": [
     {
@@ -166,7 +166,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-17T11:43:07.090Z"
+    },
+    {
+      "id": "chrysler:brand-chrysler-2026-12-17",
+      "type": "video",
+      "amount": 343.69,
+      "requestedAmount": 343.69,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:44:08.029Z"
     }
   ],
-  "updatedAt": "2026-12-17T11:43:07.090Z"
+  "updatedAt": "2026-12-17T11:44:08.029Z"
 }
