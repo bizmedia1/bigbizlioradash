@@ -2,9 +2,9 @@
   "email": "emediongokona@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2800,
+    "leisure": 3150,
     "video": 1750,
-    "total": 4550
+    "total": 4900
   },
   "transactions": [
     {
@@ -146,7 +146,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-17T11:42:55.305Z"
+    },
+    {
+      "id": "product-recommendation-brand-oppo:1797507781245",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:43:03.286Z"
     }
   ],
-  "updatedAt": "2026-12-17T11:42:55.305Z"
+  "updatedAt": "2026-12-17T11:43:03.286Z"
 }
