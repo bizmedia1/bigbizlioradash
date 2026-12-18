@@ -755,5 +755,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ehiyitan@gmail.com": {
+    "fullName": "Oluwadolarz Ehiyi",
+    "email": "ehiyitan@gmail.com",
+    "country": "NG",
+    "phone": "08137646448",
+    "passwordSalt": "d084a0e747e7357c2eace93bde9efb4e",
+    "passwordHash": "1c4d3c29457f9657f632d324df8e161ac522eef04c285a7e53fafee1b6d7abd1cad1be23b6946a16948949a442e91e45bc7981d0a1a4e7dd4c69ccdba3ecd2b6",
+    "profileImage": "",
+    "createdAt": "2026-12-18T09:33:32.963Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
