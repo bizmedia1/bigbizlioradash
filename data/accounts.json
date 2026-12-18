@@ -738,5 +738,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "okaoao@gmail.com": {
+    "fullName": "Oakswn. Owkssn",
+    "email": "okaoao@gmail.com",
+    "country": "NG",
+    "phone": "09134549494",
+    "passwordSalt": "854ffde314235d2a5514e4a9aca2fb95",
+    "passwordHash": "3161a7e811893f4dcf17947cbdf857dc0b70b82dff4b888dfa4d0d49d3ebb3f768f27d2f8a82cfcb83eb36f31aca71d80327a86fc51dfb1b4db23bc8a8aa0c42",
+    "profileImage": "",
+    "createdAt": "2026-12-18T04:50:23.473Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
