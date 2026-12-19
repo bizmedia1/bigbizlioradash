@@ -2,9 +2,9 @@
   "email": "donaldhack83@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3150,
+    "leisure": 3500,
     "video": 1750,
-    "total": 4900
+    "total": 5250
   },
   "transactions": [
     {
@@ -156,7 +156,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T21:40:20.005Z"
+    },
+    {
+      "id": "product-recommendation-brand-fashion-shades:1797716422098",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:40:24.491Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:40:20.005Z"
+  "updatedAt": "2026-12-19T21:40:24.492Z"
 }
