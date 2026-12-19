@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 3500,
-    "video": 3240.02,
-    "total": 6740.0199999999995
+    "video": 3500,
+    "total": 7000
   },
   "transactions": [
     {
@@ -206,7 +206,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T21:42:14.673Z"
+    },
+    {
+      "id": "rolex:brand-rolex-2026-12-19",
+      "type": "video",
+      "amount": 259.98,
+      "requestedAmount": 263.71,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:44:15.361Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:42:14.673Z"
+  "updatedAt": "2026-12-19T21:44:15.361Z"
 }
