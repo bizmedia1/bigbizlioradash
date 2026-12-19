@@ -2,9 +2,9 @@
   "email": "donaldhack83@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2450,
+    "leisure": 2800,
     "video": 1750,
-    "total": 4200
+    "total": 4550
   },
   "transactions": [
     {
@@ -136,7 +136,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T21:40:07.645Z"
+    },
+    {
+      "id": "product-recommendation-brand-off-white:1797716412791",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:40:16.008Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:40:07.645Z"
+  "updatedAt": "2026-12-19T21:40:16.008Z"
 }
