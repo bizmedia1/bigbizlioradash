@@ -2,9 +2,9 @@
   "email": "donaldhack83@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1750,
+    "leisure": 2100,
     "video": 1750,
-    "total": 3500
+    "total": 3850
   },
   "transactions": [
     {
@@ -116,7 +116,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-16T12:18:48.785Z"
+    },
+    {
+      "id": "product-recommendation-brand-nike:1797716399726",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:40:02.015Z"
     }
   ],
-  "updatedAt": "2026-12-16T12:18:48.785Z"
+  "updatedAt": "2026-12-19T21:40:02.015Z"
 }
