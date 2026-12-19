@@ -216,7 +216,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T21:44:15.361Z"
+    },
+    {
+      "id": "apple:brand-apple-2026-12-19",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 292.12,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:44:27.904Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:44:15.361Z"
+  "updatedAt": "2026-12-19T21:44:27.904Z"
 }
