@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 3500,
-    "video": 1750,
-    "total": 5250
+    "video": 2192.12,
+    "total": 5692.12
   },
   "transactions": [
     {
@@ -166,7 +166,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T21:40:24.491Z"
+    },
+    {
+      "id": "kawasaki:brand-kawasaki-2026-12-19",
+      "type": "video",
+      "amount": 442.12,
+      "requestedAmount": 442.12,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:40:39.441Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:40:24.492Z"
+  "updatedAt": "2026-12-19T21:40:39.441Z"
 }
