@@ -246,7 +246,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T21:45:03.318Z"
+    },
+    {
+      "id": "snaptech:brand-snaptech-2026-12-19",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 373.75,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T21:45:30.160Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:45:03.318Z"
+  "updatedAt": "2026-12-19T21:45:30.160Z"
 }
