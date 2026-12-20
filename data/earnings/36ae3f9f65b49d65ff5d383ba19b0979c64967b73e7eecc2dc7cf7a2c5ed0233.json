@@ -56,7 +56,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T21:09:10.364Z"
+    },
+    {
+      "id": "puma:brand-puma-2026-12-20",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 416.83,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T21:48:25.389Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:09:10.364Z"
+  "updatedAt": "2026-12-20T21:48:25.389Z"
 }
