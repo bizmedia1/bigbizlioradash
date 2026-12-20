@@ -104,7 +104,7 @@
 "pofGeneratedAt": "2026-12-20T21:45:00.000Z",
 "pofUsed": false,
 "pofUsedAt": null,
-"approvalSource": "manual_admin",
+"approvalSource": "movantra_webhook",
 "movantraWebhookProcessed": true
     },
     {
