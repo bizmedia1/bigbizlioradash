@@ -1,7 +1,23 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "reward": 350,
   "recommendations": {
+    "brand-chrysler": {
+      "creatorId": "brand-chrysler",
+      "creatorName": "Chrysler",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "300 Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp"
+        },
+        {
+          "name": "Pacifica Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
+        }
+      ]
+    },
     "brand-vivo": {
       "creatorId": "brand-vivo",
       "creatorName": "Vivo",
@@ -15,54 +31,6 @@
         {
           "name": "Vivo V9",
           "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-nike": {
-      "creatorId": "brand-nike",
-      "creatorName": "Nike",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Nike Air Jordan 1 Red And Black",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
-        },
-        {
-          "name": "Nike Baseball Cleats",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-samsung": {
-      "creatorId": "brand-samsung",
-      "creatorName": "Samsung",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Samsung Galaxy S7",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
-        },
-        {
-          "name": "Samsung Galaxy S8",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-off-white": {
-      "creatorId": "brand-off-white",
-      "creatorName": "Off White",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Sports Sneakers Off White & Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
-        },
-        {
-          "name": "Sports Sneakers Off White Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
         }
       ]
     },
@@ -81,7 +49,39 @@
           "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
         }
       ]
+    },
+    "brand-apple": {
+      "creatorId": "brand-apple",
+      "creatorName": "Apple",
+      "profileImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Apple MacBook Pro 14 Inch Space Grey",
+          "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+        },
+        {
+          "name": "Apple Airpods",
+          "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-realme": {
+      "creatorId": "brand-realme",
+      "creatorName": "Realme",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Realme C35",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+        },
+        {
+          "name": "Realme X",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-20T19:12:57.706Z"
+  "updatedAt": "2026-12-20T23:11:31.503Z"
 }
