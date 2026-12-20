@@ -1,39 +1,7 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-20",
   "reward": 350,
   "recommendations": {
-    "brand-off-white": {
-      "creatorId": "brand-off-white",
-      "creatorName": "Off White",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Sports Sneakers Off White & Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
-        },
-        {
-          "name": "Sports Sneakers Off White Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
-        },
-        {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
-        }
-      ]
-    },
     "brand-vivo": {
       "creatorId": "brand-vivo",
       "creatorName": "Vivo",
@@ -50,19 +18,19 @@
         }
       ]
     },
-    "brand-urban-chic": {
-      "creatorId": "brand-urban-chic",
-      "creatorName": "Urban Chic",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+    "brand-nike": {
+      "creatorId": "brand-nike",
+      "creatorName": "Nike",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Men Check Shirt",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
+          "name": "Nike Air Jordan 1 Red And Black",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
         },
         {
-          "name": "White Faux Leather Backpack",
-          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+          "name": "Nike Baseball Cleats",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
         }
       ]
     },
@@ -81,7 +49,39 @@
           "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
         }
       ]
+    },
+    "brand-off-white": {
+      "creatorId": "brand-off-white",
+      "creatorName": "Off White",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Sports Sneakers Off White & Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+        },
+        {
+          "name": "Sports Sneakers Off White Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-dodge": {
+      "creatorId": "brand-dodge",
+      "creatorName": "Dodge",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Charger SXT RWD",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+        },
+        {
+          "name": "Dodge Hornet GT Plus",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-18T00:53:21.394Z"
+  "updatedAt": "2026-12-20T19:12:57.706Z"
 }
