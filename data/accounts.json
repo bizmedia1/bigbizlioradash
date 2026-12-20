@@ -891,5 +891,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "anitagodspower74@gmail.com": {
+    "fullName": "Anita Godspower",
+    "email": "anitagodspower74@gmail.com",
+    "country": "NG",
+    "phone": "09020707226",
+    "passwordSalt": "3690845fb0099e04d4a214d6f7c36edb",
+    "passwordHash": "a45c9f556cd4ca6b51e779e39b1e047051b624f63b3bdafec7098a9930810fabd387c83337a6586815fd49a5bd74333c587244f13ebb06e2530a75e21374dfe0",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:45:59.945Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
