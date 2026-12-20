@@ -1044,5 +1044,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "israelcecivbab@gmail.com": {
+    "fullName": "Cecilia Israel",
+    "email": "israelcecivbab@gmail.com",
+    "country": "NG",
+    "phone": "09031644646",
+    "passwordSalt": "bddc8e036f5a6a8ed9a03a8a1308ef8c",
+    "passwordHash": "e2fa5d0ce268d63ec28fb231dfdfed3e8b376579136b7748fb2b93c28a9399c0ed7cd17254425fcc843db991fd463d48790f6c44493ec6aa9454b68dc4ba9f16",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:59:39.385Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
