@@ -1261,5 +1261,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "christabelamulum161@gmail.com": {
+    "fullName": "Amulum christabel",
+    "email": "christabelamulum161@gmail.com",
+    "country": "NG",
+    "phone": "08125074928",
+    "passwordSalt": "f37f3c865e51f72ce255d06c0beb772c",
+    "passwordHash": "b8d40aab0cb074684821697a41a98a201a04ce2337b62ed7a11a45e363372d1611ea604e0eb9e4f551d84383f56f02c862d56f983a386dd4a8d5bac9c65847b9",
+    "profileImage": "",
+    "createdAt": "2026-12-20T21:17:32.656Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
