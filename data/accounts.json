@@ -1027,5 +1027,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "noahjhuwayyirah@gmail.com": {
+    "fullName": "Noah Adebola",
+    "email": "noahjhuwayyirah@gmail.com",
+    "country": "NG",
+    "phone": "09018782081",
+    "passwordSalt": "42bd390830440dc602eed70e57d60375",
+    "passwordHash": "fb1c83dab40c5ad2f0126781d431c55b9839723b06a3b91f5843b5bf35593c0d13458f5bc1e3f95acf9441128d52952a0c4fe3dd32927ee8bca7a1c0984c8953",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:52:10.852Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
