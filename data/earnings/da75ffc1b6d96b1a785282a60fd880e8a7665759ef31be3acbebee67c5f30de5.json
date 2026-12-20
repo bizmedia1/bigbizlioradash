@@ -2,9 +2,9 @@
   "email": "israelcecivbab@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 350,
+    "leisure": 700,
     "video": 0,
-    "total": 350
+    "total": 700
   },
   "transactions": [
     {
@@ -16,7 +16,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T21:34:49.227Z"
+    },
+    {
+      "id": "product-recommendation-brand-nike:1797802496189",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T21:34:56.683Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:34:49.227Z"
+  "updatedAt": "2026-12-20T21:34:56.683Z"
 }
