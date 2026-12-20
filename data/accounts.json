@@ -1122,5 +1122,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "austinsilva712@gmail.com": {
+    "fullName": "Austin Silva",
+    "email": "austinsilva712@gmail.com",
+    "country": "NG",
+    "phone": "09014877758",
+    "passwordSalt": "bba6ec5a4757a8f1c7760cecba8455e0",
+    "passwordHash": "14878c1a0548733f8e1726347c0cd22d352f6fb43e9899e57659133f4ef51ba3c3e17aeb251a0096b4b626caef414e12dafc870404f69a5005cd71a4daa3e40c",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:08:04.284Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
