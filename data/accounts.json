@@ -908,5 +908,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "precious202564709@gmail.com": {
+    "fullName": "Azubuike Precious",
+    "email": "precious202564709@gmail.com",
+    "country": "NG",
+    "phone": "09137294448",
+    "passwordSalt": "a713b6f810ac06b6d6783e7c8343bfe5",
+    "passwordHash": "adf9ff1679752b12a89afa87a2ac39f545a8c91b6c02bc8033bb62702f7290d3fad6a343240fd619eb670c864aa994e0d2db7221e8a724f93b2901d3c0689244",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:47:11.488Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
