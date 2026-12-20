@@ -1,0 +1,22 @@
+{
+  "email": "ejimugwoukie08@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 350,
+    "video": 0,
+    "total": 350
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-vivo:1797803122736",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T21:45:41.926Z"
+    }
+  ],
+  "updatedAt": "2026-12-20T21:45:41.926Z"
+}
