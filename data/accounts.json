@@ -1227,5 +1227,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "amberk1287@gmail.com": {
+    "fullName": "Afolabi aiina",
+    "email": "amberk1287@gmail.com",
+    "country": "NG",
+    "phone": "08034857581",
+    "passwordSalt": "9a6f8f1ac01536ee731c9b3dfbcbfc3b",
+    "passwordHash": "f4d188ce50a174e180f534d3844d3cfb62c38a5370f99c7d6dae0277fd16aede3fc3a01b2749e45f5559fe126b99f2f6b036fb75e3782515eea66b4a0e04dd73",
+    "profileImage": "",
+    "createdAt": "2026-12-20T21:07:20.961Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
