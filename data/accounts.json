@@ -1278,5 +1278,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "sundayclementment@gmail.com": {
+    "fullName": "Sunday Jude clement",
+    "email": "sundayclementment@gmail.com",
+    "country": "NG",
+    "phone": "07045807586",
+    "passwordSalt": "132654a8ceab320639f1968ec17e14bd",
+    "passwordHash": "bb5517ca860746d1e2ab2e9fefea617cdd681f52e54a423d06cc3f1241b9fc42bb3ed09f3cc3201a121cd0d65e19c3ec9dfb9226c2131133fdfbbac5f3a5ba09",
+    "profileImage": "",
+    "createdAt": "2026-12-20T21:25:45.644Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
