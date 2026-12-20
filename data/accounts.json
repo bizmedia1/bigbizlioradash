@@ -1071,5 +1071,22 @@
     "activationAmount": 6400,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "saheedibrahim223@gmail.com": {
+    "fullName": "Saheed Ibrahim",
+    "email": "saheedibrahim223@gmail.com",
+    "country": "NG",
+    "phone": "09137310222",
+    "passwordSalt": "492334384c648078fe34cc24e1bc6b5a",
+    "passwordHash": "9a5c296bbf106bd856e236dc6eaa59c1389809548e9fac261404d97f9dc17fb3a5524b4e31f0d44fa7382d354e56e58a2cc2f88b92ca97fb3fe5039b774388d1",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:02:19.083Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
