@@ -976,5 +976,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "giftsuccess479@gmail.com": {
+    "fullName": "Gift success",
+    "email": "giftsuccess479@gmail.com",
+    "country": "NG",
+    "phone": "07079061636",
+    "passwordSalt": "9c74bd4905c4c29375ab426ef980d479",
+    "passwordHash": "e63f3e60dc3a1370c788837dc29371045d18e0127f7310b49eb9fab6400204764ac2268c9fb1ce0658fe31dcbcc8c54316d9fb22ea590b9e9c792b09ef86db03",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:49:52.436Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
