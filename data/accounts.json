@@ -772,5 +772,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "hazelpretty174@gmail.com": {
+    "fullName": "Ogbonna Chiamaka precious",
+    "email": "hazelpretty174@gmail.com",
+    "country": "NG",
+    "phone": "07080235864",
+    "passwordSalt": "986595893822270d551651dd57d11612",
+    "passwordHash": "46003f74811a831d7ac96afd3076ea78b4faf807e7de090e70f3928507b875cb3f322f83d45229fc9fedb477df4528143e25282f65ca30a8cf187d03440d10a6",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:41:26.940Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
