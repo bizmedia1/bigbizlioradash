@@ -874,5 +874,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "happinessifeoluwa97@gmail.com": {
+    "fullName": "Happiness Ifeoluwa",
+    "email": "happinessifeoluwa97@gmail.com",
+    "country": "NG",
+    "phone": "07019338611",
+    "passwordSalt": "0ec0e559f4b119184a9ce3e4bfa677e1",
+    "passwordHash": "2c888f652ee2bbf982120a478619733e5fcd0d7ce596646f3f7b13915cf25cf3d03de6fb1a8904679076f68422221921a27cb5ebcefcbfcbef793558f86a5ca2",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:45:39.536Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
