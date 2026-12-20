@@ -840,5 +840,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "zainabolaboye3@gmail.com": {
+    "fullName": "Zainab olaboye oyinkansola",
+    "email": "zainabolaboye3@gmail.com",
+    "country": "NG",
+    "phone": "09164632817",
+    "passwordSalt": "76a20a50385246c02f14b05025b7d358",
+    "passwordHash": "94956d2563ae9777c50e5455a14e337084106b1ea23b60ccc606209ed481b0653ce39c549de8f1274f47093b8919e2879fd1e2bb3dddad5c1324868343536a5a",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:43:03.633Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
