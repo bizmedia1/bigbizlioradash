@@ -857,5 +857,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "puritynaomi02@gmail.com": {
+    "fullName": "Naomi purity",
+    "email": "puritynaomi02@gmail.com",
+    "country": "NG",
+    "phone": "08148588028",
+    "passwordSalt": "862ad5222bb669a006fbddd6bce41c25",
+    "passwordHash": "1ee4e8c1040c1621b242caec67057804e5c03f684db8dbbcf4da04a121a490049edf3854dd83aee557ef2bfd621aff30ed94b56548526ce37b75dff982a0f6d8",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:43:13.324Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
