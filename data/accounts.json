@@ -993,5 +993,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olayiwolafolalee@gmail.com": {
+    "fullName": "Olayiwola Folajuwon",
+    "email": "olayiwolafolalee@gmail.com",
+    "country": "NG",
+    "phone": "07069986197",
+    "passwordSalt": "6710e025704ba8177e8dc10503d0e274",
+    "passwordHash": "6979055a079af17ad56c9120c101a1e4470ec2b28bb09331f95aef6f21b187beabd648e6dd0ffed7f1d97878c419a56401b6fbda7d4ff39f93a4441686641b7d",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:50:59.980Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
