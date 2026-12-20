@@ -1156,5 +1156,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "omonusigodwin@gmail.com": {
+    "fullName": "Omonusi Godwin",
+    "email": "omonusigodwin@gmail.com",
+    "country": "NG",
+    "phone": "09070984464",
+    "passwordSalt": "a09556b9a00b83dd70af24ffdf0dc6a3",
+    "passwordHash": "c02a61dd56716e7cc5bdc6b5717916d08bb9bbfc55f235c83345e379ea0aaac97441660967b2b79955125db56e579e0fe871f7d205c244fe5a8a79e1584ac8cc",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:34:50.508Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
