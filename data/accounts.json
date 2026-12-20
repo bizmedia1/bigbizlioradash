@@ -1322,5 +1322,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "anthonystephen7971@gmail.com": {
+    "fullName": "Anthony Stone",
+    "email": "anthonystephen7971@gmail.com",
+    "country": "NG",
+    "phone": "07079713645",
+    "passwordSalt": "d295d123a6364ade084e2e5e75c716bf",
+    "passwordHash": "f2e6bcc6d67ea4513f35d0596f40f1a4ef58e0c29a09e023d3315fc539b9ae33f5d773d727874793cbe7b3e94bb616d9d4f9b8be2f25d0941f6cdd4a97632598",
+    "profileImage": "",
+    "createdAt": "2026-12-20T21:48:08.952Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
