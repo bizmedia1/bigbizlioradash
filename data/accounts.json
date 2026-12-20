@@ -942,5 +942,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ejimugwoukie08@gmail.com": {
+    "fullName": "Ukie Ejimugwo",
+    "email": "ejimugwoukie08@gmail.com",
+    "country": "NG",
+    "phone": "08104947755",
+    "passwordSalt": "b010baabff8a349b2fdfb3b2c2afb618",
+    "passwordHash": "b7bd99be6c06195aaa3e7442e1fc64859281971ab8b163c8bde39a344b303dabe3e82199788b6d4b8f0d155ae8040a77a0a73c1daf6d872d8603537b172c96f9",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:48:23.621Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
