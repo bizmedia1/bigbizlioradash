@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1600,
+    "leisure": 1950,
     "video": 0,
-    "total": 1600
+    "total": 1950
   },
   "transactions": [
     {
@@ -126,7 +126,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T23:11:48.661Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1797808298118",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T23:11:57.238Z"
     }
   ],
-  "updatedAt": "2026-12-20T23:11:48.661Z"
+  "updatedAt": "2026-12-20T23:11:57.238Z"
 }
