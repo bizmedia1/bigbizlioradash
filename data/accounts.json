@@ -925,5 +925,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "akindolaomotola934@gmail.com": {
+    "fullName": "Akindola Omotola",
+    "email": "akindolaomotola934@gmail.com",
+    "country": "NG",
+    "phone": "07041885829",
+    "passwordSalt": "f134774e6615e268add7fd7596eb6a50",
+    "passwordHash": "732c1802d2039aabdcb87994725fb5d238cee5db1e9e6e724aabf3404b64df8a5051fd5e2894e2ed3adf9574ae4b8df6548b1a03577890913a4a3cf21229a0b9",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:47:55.633Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
