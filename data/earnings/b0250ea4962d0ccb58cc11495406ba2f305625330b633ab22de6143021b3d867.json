@@ -66,7 +66,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T21:51:58.582Z"
+    },
+    {
+      "id": "realme:brand-realme-2026-12-20",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 488.12,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T21:52:06.659Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:51:58.582Z"
+  "updatedAt": "2026-12-20T21:52:06.659Z"
 }
