@@ -1139,5 +1139,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "abdulrahmanabdulhakeem1979@gmail.com": {
+    "fullName": "Abdulrahman Abdulhakeem",
+    "email": "abdulrahmanabdulhakeem1979@gmail.com",
+    "country": "NG",
+    "phone": "07010507069",
+    "passwordSalt": "1a97fb17cc94adc3d6a18ec50e1f78d2",
+    "passwordHash": "d8d8cbb135370eaf56dbe3c9ebbe538471ada06c7917f57345ea47349baee06414ccc889a1e7b2ced52d590c69c2921ff2fbb428162376ccaaa2d8982ad4a729",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:29:49.202Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
