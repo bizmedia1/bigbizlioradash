@@ -806,5 +806,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "prevailaro@gmail.com": {
+    "fullName": "Prevailar Oluomachi",
+    "email": "prevailaro@gmail.com",
+    "country": "NG",
+    "phone": "08038444313",
+    "passwordSalt": "abf183a05d749e67442ff2b8d79075d7",
+    "passwordHash": "5ba729fd07c495afcb1ed9aebb66310dfbd9c55029fd57e256ad34a981f6b35dc5144aaf09689c365918c19f6b2e2d9647a54ecddd9abf142b1c60e04e32e6e7",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:42:18.494Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
