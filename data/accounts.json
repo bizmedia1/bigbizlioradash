@@ -1244,5 +1244,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "faidatenitan8@gmail.com": {
+    "fullName": "Ojedele faidat enitan",
+    "email": "faidatenitan8@gmail.com",
+    "country": "NG",
+    "phone": "08025994371",
+    "passwordSalt": "70fea53de3b9fefaf78fa95038e49488",
+    "passwordHash": "714f56cd549350f9444029be020494d32cdd28c4ac6ef26f4c3123aaa2029218ff0f6094e2b0c981d4ec2c612fd3f70c900e4cfe8601371e5557df36ede2399b",
+    "profileImage": "",
+    "createdAt": "2026-12-20T21:07:34.604Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
