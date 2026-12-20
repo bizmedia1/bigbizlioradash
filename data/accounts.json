@@ -1173,5 +1173,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "omoshubuolahammed@gmail.com": {
+    "fullName": "Omotoyosi Atinuke Hammed",
+    "email": "omoshubuolahammed@gmail.com",
+    "country": "NG",
+    "phone": "09037521429",
+    "passwordSalt": "a10c3576d77f2cb53d881bb846be0e7d",
+    "passwordHash": "9c5781f3b04c3af064e6ab1732b0fa8f3e6278f1a541fed5cefba0c44fd3ab1eb76f97f6f2342cc6e22de47b464084878d7dc0bed275af5aef7e43098a7a9c1b",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:35:32.781Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
