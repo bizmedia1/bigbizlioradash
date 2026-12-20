@@ -823,5 +823,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "obirodeaghoghograce@gmail.com": {
+    "fullName": "Obirode Grace",
+    "email": "obirodeaghoghograce@gmail.com",
+    "country": "NG",
+    "phone": "08137351002",
+    "passwordSalt": "1d73fa717fb6e7aeeaa9857d6cb530aa",
+    "passwordHash": "e510b243fd81659fa43249bbe755fa2564428d95a3e78d3c6415b8856fa0426411db774ffdaf9d60dff51be109fcfabbbe8fa45bd8e4eb0829b7fa83eb5b4203",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:42:37.069Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
