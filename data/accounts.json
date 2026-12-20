@@ -1105,5 +1105,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "muhammadsulekeffi@gmail.com": {
+    "fullName": "Mary Ramsey",
+    "email": "muhammadsulekeffi@gmail.com",
+    "country": "NG",
+    "phone": "07029056624",
+    "passwordSalt": "192f436f3328fe42053461ccd5608dd9",
+    "passwordHash": "522f55f68032827f306a8c8f13b47e706bd4c4eeea60f4603f41edd2293af243fdcb917865cb270efde8d857eb50c28c5f3fac4cca17d45ffddb4f970c701368",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:07:41.347Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
