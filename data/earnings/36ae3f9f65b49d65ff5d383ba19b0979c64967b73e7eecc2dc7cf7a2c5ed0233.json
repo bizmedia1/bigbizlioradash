@@ -2,9 +2,9 @@
   "email": "anitagodspower74@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 700,
+    "leisure": 1050,
     "video": 0,
-    "total": 700
+    "total": 1050
   },
   "transactions": [
     {
@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T21:08:25.739Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1797800916228",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T21:08:37.408Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:08:25.739Z"
+  "updatedAt": "2026-12-20T21:08:37.408Z"
 }
