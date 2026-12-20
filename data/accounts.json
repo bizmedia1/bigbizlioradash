@@ -959,5 +959,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "blessingold5593@gmail.com": {
+    "fullName": "Agom Blessing",
+    "email": "blessingold5593@gmail.com",
+    "country": "NG",
+    "phone": "07037093612",
+    "passwordSalt": "7bd2c3d99f85a8927cda7e1f74cec0c6",
+    "passwordHash": "9952e52ba53bef3d540596dc4d9cfd5fff05a41ea16bb4b260d4cac6167b979d6f67466d96c9391da3408bc04bd751199802dd8dc30a7a8fa40ee0b78a6ac16c",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:49:32.720Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
