@@ -106,7 +106,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T21:49:10.023Z"
+    },
+    {
+      "id": "samsung:brand-samsung-2026-12-20",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 447.25,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T21:49:19.987Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:49:10.023Z"
+  "updatedAt": "2026-12-20T21:49:19.987Z"
 }
