@@ -789,5 +789,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "maryoladipo16@gmail.com": {
+    "fullName": "Mary Oladipo",
+    "email": "maryoladipo16@gmail.com",
+    "country": "NG",
+    "phone": "08138721889",
+    "passwordSalt": "e574198e316f2cfa99ea1026315b2794",
+    "passwordHash": "098e35cd6aad4149bf66a0df65fe991764e07f3ef854af49eeab40bde7719aebaa23683c178f996920dfd291ca692653f3b7649a0775d977d4e36b84602a4e8e",
+    "profileImage": "",
+    "createdAt": "2026-12-20T19:41:43.023Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
