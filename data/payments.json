@@ -12,7 +12,7 @@
       "method": "paga",
       "reference": "lp_1797798438882_c4b6c4b485",
       "provider": "movantra",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "f74d5939b79bc7a19c4f8913dd6a790dfc1bd393628c25131145e65fc2c6e90d",
       "createdAt": "2026-12-20T20:27:20.905Z",
       "processedAt": null,
