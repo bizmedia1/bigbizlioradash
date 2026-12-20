@@ -1088,5 +1088,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "okogiekingsley188@gmail.com": {
+    "fullName": "Okogie Kingsley",
+    "email": "okogiekingsley188@gmail.com",
+    "country": "NG",
+    "phone": "08132638118",
+    "passwordSalt": "75011272715462e7b9d0faeb52a099f2",
+    "passwordHash": "bd5d735b24b8520ec61295e5864bcb80b4cb6611e876809e90c1ff3582abdddd9591a5f165ea61515bf03e8ff9ca40676c440c358d03c57678c4c33ade6116d4",
+    "profileImage": "",
+    "createdAt": "2026-12-20T20:05:35.778Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
