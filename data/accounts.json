@@ -1706,5 +1706,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "okedeletawa@gmail.com": {
+    "fullName": "Tawakalitu okedele",
+    "email": "okedeletawa@gmail.com",
+    "country": "NG",
+    "phone": "09155902425",
+    "passwordSalt": "f45377b8f89be01ba3069f503504784b",
+    "passwordHash": "573ab92fa886acb14ac5092be9184c2f28baf78ca819ea9b19cd22e97eb4a3e6e18a9cc458d6c10ae28d09ec4479a742fbe6529f0199fe4693e3898f366ba2a6",
+    "profileImage": "",
+    "createdAt": "2026-12-21T22:42:28.597Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
