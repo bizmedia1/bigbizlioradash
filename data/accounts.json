@@ -1383,5 +1383,22 @@
     "activationAmount": 3200,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "sd6076986@gmail.com": {
+    "fullName": "Samuel David",
+    "email": "sd6076986@gmail.com",
+    "country": "NG",
+    "phone": "07063009894",
+    "passwordSalt": "c8eb85cd2a1df4de7b0b2f8b3cadd2c3",
+    "passwordHash": "20eb2cd9df5aa2beb80edceb54d2533ef3b56a50fb4fae09aa37fb2527cffd94ff4e8159ddcd94d0f95636f07cf140431f4e6d2d78bcbfb5dd7ed1f309b935f0",
+    "profileImage": "",
+    "createdAt": "2026-12-21T09:11:18.218Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
