@@ -1485,5 +1485,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "chisomstephanine0706@gmail.com": {
+    "fullName": "Orajekwe Chisom",
+    "email": "chisomstephanine0706@gmail.com",
+    "country": "NG",
+    "phone": "07048720931",
+    "passwordSalt": "979202149b6af86f95d9189f759730f2",
+    "passwordHash": "0e1528aeee4f4045e74897b31b8ee1115bb8692a3aa72b309aac1e1398228932b840233c43a1343c0505f5023c790c254d2250a23de1b993d4a38ce79e057005",
+    "profileImage": "",
+    "createdAt": "2026-12-21T17:21:58.907Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
