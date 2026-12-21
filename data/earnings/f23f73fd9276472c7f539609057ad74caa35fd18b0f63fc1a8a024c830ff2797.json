@@ -2,9 +2,9 @@
   "email": "lumilittle951@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 350,
+    "leisure": 700,
     "video": 0,
-    "total": 350
+    "total": 700
   },
   "transactions": [
     {
@@ -16,7 +16,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T10:46:04.670Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797850046327",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:47:27.708Z"
     }
   ],
-  "updatedAt": "2026-12-21T10:46:04.670Z"
+  "updatedAt": "2026-12-21T10:47:27.708Z"
 }
