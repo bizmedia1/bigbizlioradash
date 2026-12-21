@@ -1621,5 +1621,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "larioexcober@gmail.com": {
+    "fullName": "Fabiyi Stephen AYOBAMI",
+    "email": "larioexcober@gmail.com",
+    "country": "NG",
+    "phone": "09139035677",
+    "passwordSalt": "d78b522b15dc938fd3d0e05e01103add",
+    "passwordHash": "597c55837a5f33788c37a3785b52a795b45b39fed84d81660a2822171094deecfbcb2c3d3f4511a11a581ca9cd570f9b7ec14d029f6b037498aefd3258a0fc66",
+    "profileImage": "",
+    "createdAt": "2026-12-21T19:02:38.481Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
