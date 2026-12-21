@@ -1655,5 +1655,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "tiamiyukarimot500@gmail.com": {
+    "fullName": "Tiamiyu Karimot",
+    "email": "tiamiyukarimot500@gmail.com",
+    "country": "NG",
+    "phone": "09075184710",
+    "passwordSalt": "b9be9162e5cb8a529c300034e91d8bc1",
+    "passwordHash": "079e634019a2b2389793902696c703086777c92bdb957a8b773f885d86191076516862330801df52f7b94870278924e72e99b3c8456ac5aa72e582a137795e59",
+    "profileImage": "",
+    "createdAt": "2026-12-21T19:23:13.755Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
