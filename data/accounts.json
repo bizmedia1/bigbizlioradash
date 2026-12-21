@@ -1536,5 +1536,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olawooreoluwabukola359@gmail.com": {
+    "fullName": "Faith olawoore",
+    "email": "olawooreoluwabukola359@gmail.com",
+    "country": "NG",
+    "phone": "07026353680",
+    "passwordSalt": "88427c5d6b7082392ac41a65335f8aae",
+    "passwordHash": "5248216185e107d98b21d760e30c2e3a066edbe3af0ddabaf7a059ac442df219c9a7a303a86b0ab121b6e13190e4e02426e2608c2de0fda3c76c210b6e562f08",
+    "profileImage": "",
+    "createdAt": "2026-12-21T17:44:52.159Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
