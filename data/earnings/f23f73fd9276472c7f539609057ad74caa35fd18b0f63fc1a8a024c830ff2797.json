@@ -46,7 +46,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T10:55:18.442Z"
+    },
+    {
+      "id": "oppo:brand-oppo-2026-12-21",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 443.44,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:55:32.213Z"
     }
   ],
-  "updatedAt": "2026-12-21T10:55:18.442Z"
+  "updatedAt": "2026-12-21T10:55:32.213Z"
 }
