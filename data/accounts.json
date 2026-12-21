@@ -1434,5 +1434,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "pfunds577@gmail.com": {
+    "fullName": "PABLO FUNDS",
+    "email": "pfunds577@gmail.com",
+    "country": "NG",
+    "phone": "08023738973",
+    "passwordSalt": "33cd5a5cb5f50849d00cc26ed140bec6",
+    "passwordHash": "0625c9a6229cf4acfe3698930a9f33b60071132f20b1fdbb8ac83598fc2ca4cd5e81b558d80db70ead20a2f0adc85ab123e5c85c7070168337ffc2fbc2ebc064",
+    "profileImage": "",
+    "createdAt": "2026-12-21T11:13:54.811Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
