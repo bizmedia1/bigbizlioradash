@@ -1570,5 +1570,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "nsiniumoh49@gmail.com": {
+    "fullName": "Andimekabasi Uduak",
+    "email": "nsiniumoh49@gmail.com",
+    "country": "NG",
+    "phone": "09064421883",
+    "passwordSalt": "649804b2c68266379470b29b419f3c83",
+    "passwordHash": "c74ef3a11f6bb1dec01b33ff8fb1f8b3a1fae63966f275d5da8f64ba776638b02bb4b3d72cbb6facb74f8f7bafb9e6294a1efe245228f6d0b4f5d1e1278738e5",
+    "profileImage": "",
+    "createdAt": "2026-12-21T18:41:54.697Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
