@@ -1468,5 +1468,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "oginnidammy2006@gmail.com": {
+    "fullName": "Oginni Oluwadamisi Hephziba",
+    "email": "oginnidammy2006@gmail.com",
+    "country": "NG",
+    "phone": "08102889603",
+    "passwordSalt": "8222b5392bd19cd73d7e3f9a4050edd4",
+    "passwordHash": "5595a4f24180ac8ee82467aaba771d885a4193e844877d4174c872eb0dacde2658fc7813b403dc7d94020a9b886b27c45f00543cd4f2c2df6c17911996dfe7b5",
+    "profileImage": "",
+    "createdAt": "2026-12-21T17:05:26.381Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
