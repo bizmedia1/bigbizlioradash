@@ -1587,5 +1587,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "james9901962@outlook.com": {
+    "fullName": "John David",
+    "email": "james9901962@outlook.com",
+    "country": "NG",
+    "phone": "09136457812",
+    "passwordSalt": "a63b2ff8bef13683cd5fa8a68fd7fc1b",
+    "passwordHash": "70351e35b446273f60128c8f975ae7526ad272935e8ea59dff25e0cba16b02fd90a2a66e80b0d192cb654c903597e1c0871d28534738cb17d5096a457f06f7ba",
+    "profileImage": "",
+    "createdAt": "2026-12-21T18:44:11.769Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
