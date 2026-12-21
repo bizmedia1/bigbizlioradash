@@ -1689,5 +1689,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "codec9182@gmail.com": {
+    "fullName": "Christopher Columbus",
+    "email": "codec9182@gmail.com",
+    "country": "NG",
+    "phone": "08026606996",
+    "passwordSalt": "53ee6015a1896747badd32a3fd7f98b8",
+    "passwordHash": "2769626431a825ce927470703d7a6fa47c435f9d43c1f99b999c58f63748b9fdb39dc87258f52f917e23064bf4474cc1c87d68946fdf00e917d984c9dd1c2c64",
+    "profileImage": "",
+    "createdAt": "2026-12-21T22:37:50.826Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
