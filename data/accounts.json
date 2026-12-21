@@ -1604,5 +1604,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "e3092117@gmail.com": {
+    "fullName": "Ayoola Adedotun",
+    "email": "e3092117@gmail.com",
+    "country": "NG",
+    "phone": "07040698868",
+    "passwordSalt": "cbe813c10947a02d926140e86e50320b",
+    "passwordHash": "b9083f6f12c4e71325cd53062872316ad693a5a4d6002d511998f9792201ba149b7ae1eac21c94c21baa7577b1415b048c1230ff6598bb0379ec1a2e44d4050a",
+    "profileImage": "",
+    "createdAt": "2026-12-21T18:44:26.707Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
