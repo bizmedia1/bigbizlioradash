@@ -176,7 +176,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T18:45:17.703Z"
+    },
+    {
+      "id": "off-white:brand-off-white-2026-12-21",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 329.65,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T18:45:53.974Z"
     }
   ],
-  "updatedAt": "2026-12-21T18:45:17.703Z"
+  "updatedAt": "2026-12-21T18:45:53.974Z"
 }
