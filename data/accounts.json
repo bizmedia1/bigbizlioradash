@@ -1451,5 +1451,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "penielewona@gmail.com": {
+    "fullName": "Peniel Ewona",
+    "email": "penielewona@gmail.com",
+    "country": "NG",
+    "phone": "09133640110",
+    "passwordSalt": "50c12d46495e702026dd9632a2d39f0f",
+    "passwordHash": "5e23d5e29a6e5ffd4cc969504fb12e8fd1d7d8ab0d6f30695c4899de7760006598b1a0271cee0643a219d78aabc4fba70eaaf6bde0a0f37316590e1b34e0f1ac",
+    "profileImage": "",
+    "createdAt": "2026-12-21T13:27:30.630Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
