@@ -1519,5 +1519,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "jelilatfashola629@gmail.com": {
+    "fullName": "Daramola princess",
+    "email": "jelilatfashola629@gmail.com",
+    "country": "NG",
+    "phone": "07016352890",
+    "passwordSalt": "e1736cc75534acbfabb5545bb9cc539d",
+    "passwordHash": "5f0e3979ef0a766666de54ce19c4fa6e03d9085ab2cad52ff59219485d7f2635587b0eed1d605bd065dbfc5353dd53619209c19eaebd99a0ec0080aec810ba37",
+    "profileImage": "",
+    "createdAt": "2026-12-21T17:39:00.695Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
