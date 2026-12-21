@@ -1672,5 +1672,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "onuohaesther155@gmail.com": {
+    "fullName": "Esther Nwaulari",
+    "email": "onuohaesther155@gmail.com",
+    "country": "NG",
+    "phone": "08148040005",
+    "passwordSalt": "5f480f533bb38c8b9496d76a493250d6",
+    "passwordHash": "3468650efd21c54b2f618110d360030efe58ad385a40625e226a964e85314dd4a8c038f4adb31979f1cc1be5db9e64ad0b8132a62130f42b009e0b9aedbdfaba",
+    "profileImage": "",
+    "createdAt": "2026-12-21T19:35:23.020Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
