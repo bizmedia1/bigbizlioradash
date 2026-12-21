@@ -1502,5 +1502,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olayiwolajomiloju431@gmail.com": {
+    "fullName": "Olayiwola Jomiloju",
+    "email": "olayiwolajomiloju431@gmail.com",
+    "country": "NG",
+    "phone": "09079127921",
+    "passwordSalt": "d4ce8449a91d69505ac0156dfa1d46f0",
+    "passwordHash": "da02f8df7eb9cbb7e87046748599e5b4a3117181fb32327a284aacc73818a6fc6579e7628747325bc21248a6a97e8f91da6d613583e516f4f68d50a165bbbd7a",
+    "profileImage": "",
+    "createdAt": "2026-12-21T17:25:53.848Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
