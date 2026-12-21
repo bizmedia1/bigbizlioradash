@@ -1400,5 +1400,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "peacesamson338@gmail.com": {
+    "fullName": "Samnefe peace oghenegare",
+    "email": "peacesamson338@gmail.com",
+    "country": "NG",
+    "phone": "07070325695",
+    "passwordSalt": "4b044f6c5f1e8e11d4d5d020c980c1c1",
+    "passwordHash": "282bad658117e97f3d3d8bae517000c84415300a0f8505ed8eef8a7b0a7ef9e2ba461c8f426c09f2a375c86ba776f175d0f6ae412eece3d3c4fe383280e4ef77",
+    "profileImage": "",
+    "createdAt": "2026-12-21T09:57:39.983Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
