@@ -1417,5 +1417,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "godwilltriumph@gmail.com": {
+    "fullName": "Godwill Triumph",
+    "email": "godwilltriumph@gmail.com",
+    "country": "NG",
+    "phone": "07045256141",
+    "passwordSalt": "54cb0d210807b618138e222bc05ab3ed",
+    "passwordHash": "d75f061eded532340036bed25692096d9d1720a6deb999a7e8ae6dcefcbe02a6772bc09a5777e1a37d3450adf394c88fee74e5965a8d5981c0586c1daf5f6fa1",
+    "profileImage": "",
+    "createdAt": "2026-12-21T10:21:51.860Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
