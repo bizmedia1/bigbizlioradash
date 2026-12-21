@@ -1339,5 +1339,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "adunniomotoyosi168@gmail.com": {
+    "fullName": "Love Vivian",
+    "email": "adunniomotoyosi168@gmail.com",
+    "country": "NG",
+    "phone": "09061926313",
+    "passwordSalt": "fe0acf75830bccfb76b2af2fbd62227f",
+    "passwordHash": "a29763ba5970b4cce3ae6e14c2cd17bf75dd2281b4ae3b9820bdbbe35bed43db471fa80e28924bfc00ea8e50004077cf4cf6e3dc7aa3d2aab6403f5715cc6875",
+    "profileImage": "",
+    "createdAt": "2026-12-21T03:57:36.186Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
