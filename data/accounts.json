@@ -1638,5 +1638,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "okoyestephanie079@gmail.com": {
+    "fullName": "Okoye blessing",
+    "email": "okoyestephanie079@gmail.com",
+    "country": "NG",
+    "phone": "08159124805",
+    "passwordSalt": "ddb79c687e63ceccc1226d9260b18a61",
+    "passwordHash": "6e4894c07f4af3640369dd72db14a173e776fa11b3713850b7eea7118bf71a98d8fb77e8bb0735993fced1b184e41b90eabdefdd961576f31d17eb9d2919f8b3",
+    "profileImage": "",
+    "createdAt": "2026-12-21T19:18:50.167Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
