@@ -1356,5 +1356,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "lumilittle951@gmail.com": {
+    "fullName": "Chukwu Gift",
+    "email": "lumilittle951@gmail.com",
+    "country": "NG",
+    "phone": "09116589150",
+    "passwordSalt": "68594ddfbe99cc2c87a2c6df27a0b179",
+    "passwordHash": "6f43046493ff604ddae9e7064121b7868ac67b4839aeafbbff36574b76b02c49596e2ca7f574bca17c20630647035bbf93d2f988b26f4d447d2d90bae5df748c",
+    "profileImage": "",
+    "createdAt": "2026-12-21T06:11:03.662Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
