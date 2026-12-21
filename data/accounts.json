@@ -1553,5 +1553,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "perosolaosoba@gmail.com": {
+    "fullName": "OSOBA ANJOLAOLUWA",
+    "email": "perosolaosoba@gmail.com",
+    "country": "NG",
+    "phone": "08143076362",
+    "passwordSalt": "ceabf90947ed5f6266d44a2699a40d18",
+    "passwordHash": "b093335739eded9161ee8bad4c350458e5fdcd5feff3003258c607b4e3b2ab1a17b9a974ac82e00924c7402ec7d5f0c698a772cbce85d3f413935c722d41f03d",
+    "profileImage": "",
+    "createdAt": "2026-12-21T18:14:10.457Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
