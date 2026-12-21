@@ -2,9 +2,9 @@
   "email": "anitagodspower74@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1600,
+    "leisure": 1950,
     "video": 0,
-    "total": 1600
+    "total": 1950
   },
   "transactions": [
     {
@@ -126,7 +126,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T18:44:10.686Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1797878652461",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T18:44:19.716Z"
     }
   ],
-  "updatedAt": "2026-12-21T18:44:10.686Z"
+  "updatedAt": "2026-12-21T18:44:19.716Z"
 }
