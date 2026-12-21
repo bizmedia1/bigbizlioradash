@@ -1,0 +1,22 @@
+{
+  "email": "lumilittle951@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 350,
+    "video": 0,
+    "total": 350
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-vivo:1797849963342",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:46:04.670Z"
+    }
+  ],
+  "updatedAt": "2026-12-21T10:46:04.670Z"
+}
