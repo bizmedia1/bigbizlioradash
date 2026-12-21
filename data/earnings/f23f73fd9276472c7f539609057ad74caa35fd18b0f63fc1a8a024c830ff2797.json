@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 700,
-    "video": 0,
-    "total": 700
+    "video": 406.64,
+    "total": 1106.6399999999999
   },
   "transactions": [
     {
@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T10:47:27.708Z"
+    },
+    {
+      "id": "realme:brand-realme-2026-12-21",
+      "type": "video",
+      "amount": 406.64,
+      "requestedAmount": 406.64,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:55:09.995Z"
     }
   ],
-  "updatedAt": "2026-12-21T10:47:27.708Z"
+  "updatedAt": "2026-12-21T10:55:09.995Z"
 }
