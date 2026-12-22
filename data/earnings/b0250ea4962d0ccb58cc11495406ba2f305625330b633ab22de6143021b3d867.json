@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3550,
+    "leisure": 3750,
     "video": 0,
-    "total": 3550
+    "total": 3750
   },
   "transactions": [
     {
@@ -316,7 +316,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-22T06:04:42.431Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797919468522",
+      "type": "leisure",
+      "amount": 200,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T06:04:47.738Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:04:42.431Z"
+  "updatedAt": "2026-12-22T06:04:47.738Z"
 }
