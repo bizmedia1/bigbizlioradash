@@ -236,7 +236,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T23:12:54.763Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1797982905110",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T23:41:51.135Z"
     }
   ],
-  "updatedAt": "2026-12-22T23:12:54.763Z"
+  "updatedAt": "2026-12-22T23:41:51.135Z"
 }
