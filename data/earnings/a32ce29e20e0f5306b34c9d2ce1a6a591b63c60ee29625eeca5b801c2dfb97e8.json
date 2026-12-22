@@ -246,7 +246,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-22T23:41:51.135Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797982926426",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T23:42:10.210Z"
     }
   ],
-  "updatedAt": "2026-12-22T23:41:51.135Z"
+  "updatedAt": "2026-12-22T23:42:10.210Z"
 }
