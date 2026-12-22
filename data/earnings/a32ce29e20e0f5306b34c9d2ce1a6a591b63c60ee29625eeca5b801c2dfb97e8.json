@@ -206,7 +206,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T23:12:24.203Z"
+    },
+    {
+      "id": "huawei:brand-huawei-2026-12-23",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 279.49,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T23:12:34.623Z"
     }
   ],
-  "updatedAt": "2026-12-22T23:12:24.203Z"
+  "updatedAt": "2026-12-22T23:12:34.623Z"
 }
