@@ -1723,5 +1723,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "muhdlavishjr081@gmail.com": {
+    "fullName": "Muhammed Jamiu Sadiq",
+    "email": "muhdlavishjr081@gmail.com",
+    "country": "NG",
+    "phone": "08105118916",
+    "passwordSalt": "0113cc5df2d9b368a8cab44fbba48d47",
+    "passwordHash": "4441106b62be3fab6edfd6102226429b2a3e972e414c40d488d36556bc2d8bb82e7b52b4683bfde57eab5296aa9af04ba98443e1e9b45439868edfc1be94a2f5",
+    "profileImage": "",
+    "createdAt": "2026-12-22T09:54:59.549Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
