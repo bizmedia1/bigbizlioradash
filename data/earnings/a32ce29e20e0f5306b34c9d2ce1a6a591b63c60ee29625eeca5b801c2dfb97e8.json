@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 0,
-    "video": 1250,
-    "total": 1250
+    "video": 1584.69,
+    "total": 1584.69
   },
   "transactions": [
     {
@@ -116,7 +116,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-22T13:56:09.023Z"
+    },
+    {
+      "id": "calvin-klein:brand-calvin-klein-2026-12-23",
+      "type": "video",
+      "amount": 334.69,
+      "requestedAmount": 334.69,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T23:09:40.016Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:56:09.023Z"
+  "updatedAt": "2026-12-22T23:09:40.016Z"
 }
