@@ -1767,5 +1767,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ogbuokwujuliet568@gmail.com": {
+    "fullName": "juliet ogbuokwu",
+    "email": "ogbuokwujuliet568@gmail.com",
+    "country": "NG",
+    "phone": "09032654686",
+    "passwordSalt": "64ce32f719de147fa331b52489c51f50",
+    "passwordHash": "7d9c33eb467a497ba4baff94773f2c1981c46cf1f7ed4a19993af9389e7f2420d9e33a92bd4620fe8d420507dcc3326b7c4b8c4b18a796deb76748b3ac5e925f",
+    "profileImage": "",
+    "createdAt": "2026-12-22T15:22:22.111Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
