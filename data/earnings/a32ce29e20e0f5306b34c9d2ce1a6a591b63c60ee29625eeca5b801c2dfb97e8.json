@@ -186,7 +186,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T23:12:05.424Z"
+    },
+    {
+      "id": "classic-wear:brand-classic-wear-2026-12-23",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 478.61,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T23:12:14.160Z"
     }
   ],
-  "updatedAt": "2026-12-22T23:12:05.424Z"
+  "updatedAt": "2026-12-22T23:12:14.160Z"
 }
