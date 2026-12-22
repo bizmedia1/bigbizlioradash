@@ -376,7 +376,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T06:06:12.215Z"
+    },
+    {
+      "id": "nike:brand-nike-2026-12-22",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 416.35,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T06:06:21.580Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:06:12.215Z"
+  "updatedAt": "2026-12-22T06:06:21.580Z"
 }
