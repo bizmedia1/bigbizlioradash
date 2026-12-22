@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
+    "leisure": 3200,
     "video": 0,
-    "total": 2850
+    "total": 3200
   },
   "transactions": [
     {
@@ -296,7 +296,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-22T06:04:25.638Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797919454857",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T06:04:33.628Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:04:25.638Z"
+  "updatedAt": "2026-12-22T06:04:33.628Z"
 }
