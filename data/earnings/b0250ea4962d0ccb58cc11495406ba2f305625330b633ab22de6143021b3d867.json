@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3200,
+    "leisure": 3550,
     "video": 0,
-    "total": 3200
+    "total": 3550
   },
   "transactions": [
     {
@@ -306,7 +306,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-22T06:04:33.628Z"
+    },
+    {
+      "id": "product-recommendation-brand-realme:1797919463528",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T06:04:42.431Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:04:33.628Z"
+  "updatedAt": "2026-12-22T06:04:42.431Z"
 }
