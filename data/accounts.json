@@ -1784,5 +1784,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "folashadeemmanuel16@gmail.com": {
+    "fullName": "Emmanuel Folashade",
+    "email": "folashadeemmanuel16@gmail.com",
+    "country": "NG",
+    "phone": "09051308516",
+    "passwordSalt": "7bfaed5e3f90b29fc7e4e9bfcfc10221",
+    "passwordHash": "4d6adf53fa5f076347ff6e33d6acf8181419c47654d8f9b988d3f9a1692b62a1e522477b3a41375183fe34c6b508cab2235bc0d6e10d5293b9fb984bd7bc7c27",
+    "profileImage": "",
+    "createdAt": "2026-12-22T16:05:22.539Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
