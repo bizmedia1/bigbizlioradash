@@ -1801,5 +1801,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olabukolabamidele123@gmail.com": {
+    "fullName": "Olabukola Bamidele",
+    "email": "olabukolabamidele123@gmail.com",
+    "country": "NG",
+    "phone": "07045597280",
+    "passwordSalt": "9e0c4c9cd7a0aee42a5d80f278acd216",
+    "passwordHash": "5eb54d824d991f532d4a37d72e92cbe277baf896d73ebfc002f6d71e65328c6bebeb2464934d9e3f88f53cb050f5009f15c106fec40af91086e9ae16ea379fe2",
+    "profileImage": "",
+    "createdAt": "2026-12-22T19:14:35.802Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
