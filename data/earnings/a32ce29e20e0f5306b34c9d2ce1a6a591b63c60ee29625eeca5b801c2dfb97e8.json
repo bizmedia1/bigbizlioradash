@@ -496,7 +496,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-23T23:45:55.112Z"
+    },
+    {
+      "id": "gucci:brand-gucci-2026-12-24",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 286.2,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:46:06.349Z"
     }
   ],
-  "updatedAt": "2026-12-23T23:45:55.112Z"
+  "updatedAt": "2026-12-23T23:46:06.349Z"
 }
