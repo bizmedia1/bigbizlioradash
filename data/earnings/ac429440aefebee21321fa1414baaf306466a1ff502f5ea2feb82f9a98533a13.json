@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 6300,
+    "leisure": 6650,
     "video": 0,
-    "total": 6300
+    "total": 6650
   },
   "transactions": [
     {
@@ -186,7 +186,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-23T17:00:44.277Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1798045250645",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T17:00:51.609Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:00:44.277Z"
+  "updatedAt": "2026-12-23T17:00:51.609Z"
 }
