@@ -1,20 +1,52 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "reward": 350,
   "recommendations": {
-    "brand-urban-chic": {
-      "creatorId": "brand-urban-chic",
-      "creatorName": "Urban Chic",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+    "brand-oppo": {
+      "creatorId": "brand-oppo",
+      "creatorName": "Oppo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Men Check Shirt",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
+          "name": "Oppo A57",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
         },
         {
-          "name": "White Faux Leather Backpack",
-          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+          "name": "Oppo F19 Pro Plus",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-samsung": {
+      "creatorId": "brand-samsung",
+      "creatorName": "Samsung",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Samsung Galaxy S7",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
+        },
+        {
+          "name": "Samsung Galaxy S8",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-apple": {
+      "creatorId": "brand-apple",
+      "creatorName": "Apple",
+      "profileImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Apple MacBook Pro 14 Inch Space Grey",
+          "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+        },
+        {
+          "name": "Apple Airpods",
+          "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
         }
       ]
     },
@@ -34,54 +66,22 @@
         }
       ]
     },
-    "brand-off-white": {
-      "creatorId": "brand-off-white",
-      "creatorName": "Off White",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+    "brand-urban-chic": {
+      "creatorId": "brand-urban-chic",
+      "creatorName": "Urban Chic",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Sports Sneakers Off White & Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+          "name": "Men Check Shirt",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
         },
         {
-          "name": "Sports Sneakers Off White Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-rolex": {
-      "creatorId": "brand-rolex",
-      "creatorName": "Rolex",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Rolex Cellini Date Black Dial",
-          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
-        },
-        {
-          "name": "Rolex Cellini Moonphase",
-          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-realme": {
-      "creatorId": "brand-realme",
-      "creatorName": "Realme",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Realme C35",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
-        },
-        {
-          "name": "Realme X",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+          "name": "White Faux Leather Backpack",
+          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-22T23:09:17.077Z"
+  "updatedAt": "2026-12-23T23:48:31.058Z"
 }
