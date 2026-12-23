@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 4450,
+    "leisure": 4800,
     "video": 0,
-    "total": 4450
+    "total": 4800
   },
   "transactions": [
     {
@@ -476,7 +476,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-23T00:45:42.764Z"
+    },
+    {
+      "id": "product-recommendation-brand-off-white:1797986728173",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T00:45:46.950Z"
     }
   ],
-  "updatedAt": "2026-12-23T00:45:42.764Z"
+  "updatedAt": "2026-12-23T00:45:46.950Z"
 }
