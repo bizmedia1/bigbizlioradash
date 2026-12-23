@@ -386,7 +386,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-23T23:44:06.620Z"
+    },
+    {
+      "id": "glamour-beauty:brand-glamour-beauty-2026-12-24",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 421.27,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:44:16.133Z"
     }
   ],
-  "updatedAt": "2026-12-23T23:44:06.620Z"
+  "updatedAt": "2026-12-23T23:44:16.133Z"
 }
