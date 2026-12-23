@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 350,
+    "leisure": 700,
     "video": 2500,
-    "total": 2850
+    "total": 3200
   },
   "transactions": [
     {
@@ -296,7 +296,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-23T23:41:27.300Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1798069297339",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:41:38.540Z"
     }
   ],
-  "updatedAt": "2026-12-23T23:41:27.300Z"
+  "updatedAt": "2026-12-23T23:41:38.540Z"
 }
