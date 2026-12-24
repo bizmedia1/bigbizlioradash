@@ -1,0 +1,22 @@
+{
+  "email": "marshalj@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 350,
+    "video": 0,
+    "total": 350
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-oppo:1798139067431",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:04:28.520Z"
+    }
+  ],
+  "updatedAt": "2026-12-24T19:04:28.520Z"
+}
