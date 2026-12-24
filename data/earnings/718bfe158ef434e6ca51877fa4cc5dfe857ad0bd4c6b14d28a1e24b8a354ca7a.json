@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 765.78,
-    "total": 2515.7799999999997
+    "video": 1186.6,
+    "total": 2936.6
   },
   "transactions": [
     {
@@ -76,7 +76,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-24T19:10:36.607Z"
+    },
+    {
+      "id": "dodge:brand-dodge-2026-12-24",
+      "type": "video",
+      "amount": 420.82,
+      "requestedAmount": 420.82,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:10:38.369Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:10:36.607Z"
+  "updatedAt": "2026-12-24T19:10:38.369Z"
 }
