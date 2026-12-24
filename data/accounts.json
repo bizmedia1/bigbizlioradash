@@ -1835,5 +1835,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "canyonwu775@gmail.com": {
+    "fullName": "Chidimma Anyanwu",
+    "email": "canyonwu775@gmail.com",
+    "country": "NG",
+    "phone": "08067891706",
+    "passwordSalt": "43f7127c2f11c13cee0d7216982982b6",
+    "passwordHash": "24e915bb379d9b67fdedc90333f58e1457e66d724422acb88c28d0dc6363b08f4fab785ace369e5fb0cb661e2169f923d20486ad6a167f191eaba54368aa3568",
+    "profileImage": "",
+    "createdAt": "2026-12-24T11:11:16.492Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
