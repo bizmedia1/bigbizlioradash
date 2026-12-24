@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 8400,
+    "leisure": 8750,
     "video": 0,
-    "total": 8400
+    "total": 8750
   },
   "transactions": [
     {
@@ -246,7 +246,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T13:17:08.597Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1798118233808",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T13:17:14.792Z"
     }
   ],
-  "updatedAt": "2026-12-24T13:17:08.597Z"
+  "updatedAt": "2026-12-24T13:17:14.792Z"
 }
