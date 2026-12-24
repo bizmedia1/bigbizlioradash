@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 1186.6,
-    "total": 2936.6
+    "video": 1548.1599999999999,
+    "total": 3298.16
   },
   "transactions": [
     {
@@ -86,7 +86,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-24T19:10:38.369Z"
+    },
+    {
+      "id": "gucci:brand-gucci-2026-12-24",
+      "type": "video",
+      "amount": 361.56,
+      "requestedAmount": 361.56,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:10:48.662Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:10:38.369Z"
+  "updatedAt": "2026-12-24T19:10:48.662Z"
 }
