@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 7350,
+    "leisure": 7700,
     "video": 0,
-    "total": 7350
+    "total": 7700
   },
   "transactions": [
     {
@@ -216,7 +216,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T13:16:52.298Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1798118218813",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T13:16:59.590Z"
     }
   ],
-  "updatedAt": "2026-12-24T13:16:52.298Z"
+  "updatedAt": "2026-12-24T13:16:59.590Z"
 }
