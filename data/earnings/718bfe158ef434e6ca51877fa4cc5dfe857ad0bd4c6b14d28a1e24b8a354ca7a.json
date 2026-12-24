@@ -2,9 +2,9 @@
   "email": "marshalj@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1050,
+    "leisure": 1400,
     "video": 0,
-    "total": 1050
+    "total": 1400
   },
   "transactions": [
     {
@@ -36,7 +36,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T19:04:48.708Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1798139094421",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:04:55.539Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:04:48.708Z"
+  "updatedAt": "2026-12-24T19:04:55.539Z"
 }
