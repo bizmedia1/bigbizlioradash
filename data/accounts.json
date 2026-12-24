@@ -1879,5 +1879,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "okolievictoria39@gmail.com": {
+    "fullName": "Okolie Victoria chisom",
+    "email": "okolievictoria39@gmail.com",
+    "country": "NG",
+    "phone": "07046702210",
+    "passwordSalt": "f8054bc28b4554cc8999446049916891",
+    "passwordHash": "042eb4f6d1218a6a996329a1185fab04c9f67cc15a59f1a7411d6bc82757caefe038651ae9a2698ab14dc5ca87c109f3b0ae8a0fef3705f0ef82814da9362537",
+    "profileImage": "",
+    "createdAt": "2026-12-24T19:51:02.484Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
