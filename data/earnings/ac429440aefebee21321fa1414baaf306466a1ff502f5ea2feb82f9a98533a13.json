@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 8050,
+    "leisure": 8400,
     "video": 0,
-    "total": 8050
+    "total": 8400
   },
   "transactions": [
     {
@@ -236,7 +236,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T13:17:03.388Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1798118227553",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T13:17:08.597Z"
     }
   ],
-  "updatedAt": "2026-12-24T13:17:03.388Z"
+  "updatedAt": "2026-12-24T13:17:08.597Z"
 }
