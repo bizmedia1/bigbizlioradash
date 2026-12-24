@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 392.12,
-    "total": 2142.12
+    "video": 765.78,
+    "total": 2515.7799999999997
   },
   "transactions": [
     {
@@ -66,7 +66,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-24T19:08:27.733Z"
+    },
+    {
+      "id": "apple:brand-apple-2026-12-24",
+      "type": "video",
+      "amount": 373.66,
+      "requestedAmount": 373.66,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:10:36.607Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:08:27.733Z"
+  "updatedAt": "2026-12-24T19:10:36.607Z"
 }
