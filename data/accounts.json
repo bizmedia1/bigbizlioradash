@@ -1852,5 +1852,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "cokerfiyinfoluwa328@gmail.com": {
+    "fullName": "Fiyinfoluwa Coker",
+    "email": "cokerfiyinfoluwa328@gmail.com",
+    "country": "NG",
+    "phone": "09118363330",
+    "passwordSalt": "473f8fd5225523208f468a2ed34ec5c2",
+    "passwordHash": "a95d3198148a7334bdd04ab7e4678cf8b474116a285d6bb825f2d920a94d25d9cf98eb77c6ab0e123159a4ef649bf11a34c77b96157834cdb57771b55b28bde7",
+    "profileImage": "",
+    "createdAt": "2026-12-24T16:24:26.448Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
