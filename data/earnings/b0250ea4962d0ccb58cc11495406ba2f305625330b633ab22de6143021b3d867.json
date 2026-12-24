@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5000,
+    "leisure": 5350,
     "video": 0,
-    "total": 5000
+    "total": 5350
   },
   "transactions": [
     {
@@ -626,7 +626,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-23T00:47:54.027Z"
+    },
+    {
+      "id": "product-recommendation-brand-oppo:1798071806327",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T00:23:45.299Z"
     }
   ],
-  "updatedAt": "2026-12-23T00:47:54.027Z"
+  "updatedAt": "2026-12-24T00:23:45.299Z"
 }
