@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 1750,
-    "video": 1548.1599999999999,
-    "total": 3298.16
+    "video": 1750,
+    "total": 3500
   },
   "transactions": [
     {
@@ -96,7 +96,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-24T19:10:48.662Z"
+    },
+    {
+      "id": "samsung:brand-samsung-2026-12-24",
+      "type": "video",
+      "amount": 201.84000000000015,
+      "requestedAmount": 427.73,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:11:53.847Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:10:48.662Z"
+  "updatedAt": "2026-12-24T19:11:53.847Z"
 }
