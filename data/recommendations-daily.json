@@ -1,20 +1,36 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "reward": 350,
   "recommendations": {
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "brand-dodge": {
+      "creatorId": "brand-dodge",
+      "creatorName": "Dodge",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+          "name": "Charger SXT RWD",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
         },
         {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+          "name": "Dodge Hornet GT Plus",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-urban-chic": {
+      "creatorId": "brand-urban-chic",
+      "creatorName": "Urban Chic",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Men Check Shirt",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
+        },
+        {
+          "name": "White Faux Leather Backpack",
+          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
         }
       ]
     },
@@ -50,38 +66,22 @@
         }
       ]
     },
-    "brand-dodge": {
-      "creatorId": "brand-dodge",
-      "creatorName": "Dodge",
-      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+    "brand-oppo": {
+      "creatorId": "brand-oppo",
+      "creatorName": "Oppo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Charger SXT RWD",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+          "name": "Oppo A57",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
         },
         {
-          "name": "Dodge Hornet GT Plus",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-urban-chic": {
-      "creatorId": "brand-urban-chic",
-      "creatorName": "Urban Chic",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Men Check Shirt",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
-        },
-        {
-          "name": "White Faux Leather Backpack",
-          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+          "name": "Oppo F19 Pro Plus",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-23T23:48:31.058Z"
+  "updatedAt": "2026-12-24T23:02:13.666Z"
 }
