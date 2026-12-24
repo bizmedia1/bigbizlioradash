@@ -106,7 +106,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-24T19:11:53.847Z"
+    },
+    {
+      "id": "rolex:brand-rolex-2026-12-24",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 286.55,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:12:03.853Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:11:53.847Z"
+  "updatedAt": "2026-12-24T19:12:03.853Z"
 }
