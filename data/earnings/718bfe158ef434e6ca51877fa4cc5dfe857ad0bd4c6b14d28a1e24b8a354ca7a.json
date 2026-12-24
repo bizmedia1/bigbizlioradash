@@ -2,9 +2,9 @@
   "email": "marshalj@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 700,
+    "leisure": 1050,
     "video": 0,
-    "total": 700
+    "total": 1050
   },
   "transactions": [
     {
@@ -26,7 +26,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T19:04:38.083Z"
+    },
+    {
+      "id": "product-recommendation-brand-apple:1798139084719",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T19:04:48.708Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:04:38.083Z"
+  "updatedAt": "2026-12-24T19:04:48.708Z"
 }
