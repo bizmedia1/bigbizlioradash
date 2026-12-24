@@ -796,7 +796,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T23:08:57.880Z"
+    },
+    {
+      "id": "product-recommendation-brand-oppo:1798153745332",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T23:09:06.571Z"
     }
   ],
-  "updatedAt": "2026-12-24T23:08:57.880Z"
+  "updatedAt": "2026-12-24T23:09:06.571Z"
 }
