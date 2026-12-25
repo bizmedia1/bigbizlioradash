@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 6950,
+    "leisure": 7300,
     "video": 0,
-    "total": 6950
+    "total": 7300
   },
   "transactions": [
     {
@@ -816,7 +816,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-25T05:51:07.300Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1798177852994",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-25T05:51:11.791Z"
     }
   ],
-  "updatedAt": "2026-12-25T05:51:07.300Z"
+  "updatedAt": "2026-12-25T05:51:11.791Z"
 }
