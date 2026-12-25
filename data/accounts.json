@@ -1896,5 +1896,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "abdullahiolashile812@gmail.com": {
+    "fullName": "Ola shile",
+    "email": "abdullahiolashile812@gmail.com",
+    "country": "NG",
+    "phone": "08061569820",
+    "passwordSalt": "7439c25b4d3f5944a7327d51cbed0882",
+    "passwordHash": "e91dedef1627989c47fff47e67e0d7f935a82cbb3345e71fccb433f284028603a4a95a710c20f91945bd85fd829eecb458c86a63db0da39c7efec3e9655a61f8",
+    "profileImage": "",
+    "createdAt": "2026-12-25T09:35:32.350Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
