@@ -846,7 +846,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-25T05:51:25.955Z"
+    },
+    {
+      "id": "samsung:brand-samsung-2026-12-25",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 317.99,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-25T05:51:44.136Z"
     }
   ],
-  "updatedAt": "2026-12-25T05:51:25.955Z"
+  "updatedAt": "2026-12-25T05:51:44.136Z"
 }
