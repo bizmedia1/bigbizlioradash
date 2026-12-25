@@ -956,7 +956,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-25T05:53:46.557Z"
+    },
+    {
+      "id": "gadgetmaster:brand-gadgetmaster-2026-12-25",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 289.85,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-25T05:53:59.756Z"
     }
   ],
-  "updatedAt": "2026-12-25T05:53:46.557Z"
+  "updatedAt": "2026-12-25T05:53:59.756Z"
 }
