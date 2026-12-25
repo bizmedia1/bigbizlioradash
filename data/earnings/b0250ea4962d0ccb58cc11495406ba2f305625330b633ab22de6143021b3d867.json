@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 6600,
+    "leisure": 6950,
     "video": 0,
-    "total": 6600
+    "total": 6950
   },
   "transactions": [
     {
@@ -806,7 +806,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-25T05:51:03.422Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1798177848447",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-25T05:51:07.300Z"
     }
   ],
-  "updatedAt": "2026-12-25T05:51:03.422Z"
+  "updatedAt": "2026-12-25T05:51:07.300Z"
 }
