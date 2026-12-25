@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 10150,
+    "leisure": 10500,
     "video": 0,
-    "total": 10150
+    "total": 10500
   },
   "transactions": [
     {
@@ -296,7 +296,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-25T08:37:38.441Z"
+    },
+    {
+      "id": "product-recommendation-brand-oppo:1798187865595",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-25T08:37:48.037Z"
     }
   ],
-  "updatedAt": "2026-12-25T08:37:38.441Z"
+  "updatedAt": "2026-12-25T08:37:48.037Z"
 }
