@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1950,
+    "leisure": 2300,
     "video": 3750,
-    "total": 5700
+    "total": 6050
   },
   "transactions": [
     {
@@ -826,7 +826,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-26T03:23:12.811Z"
+    },
+    {
+      "id": "product-recommendation-brand-apple:1798255404546",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-26T03:23:25.966Z"
     }
   ],
-  "updatedAt": "2026-12-26T03:23:12.811Z"
+  "updatedAt": "2026-12-26T03:23:25.966Z"
 }
