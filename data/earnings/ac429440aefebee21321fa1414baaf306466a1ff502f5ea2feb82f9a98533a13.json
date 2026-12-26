@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 13650,
+    "leisure": 14000,
     "video": 0,
-    "total": 13650
+    "total": 14000
   },
   "transactions": [
     {
@@ -396,7 +396,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-26T23:37:12.682Z"
+    },
+    {
+      "id": "product-recommendation-brand-realme:1798328235936",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-26T23:37:16.488Z"
     }
   ],
-  "updatedAt": "2026-12-26T23:37:12.682Z"
+  "updatedAt": "2026-12-26T23:37:16.488Z"
 }
