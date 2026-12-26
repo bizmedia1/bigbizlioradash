@@ -1066,7 +1066,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-26T09:16:48.479Z"
+    },
+    {
+      "id": "lenovo:brand-lenovo-2026-12-26",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 419.13,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-26T09:16:57.436Z"
     }
   ],
-  "updatedAt": "2026-12-26T09:16:48.479Z"
+  "updatedAt": "2026-12-26T09:16:57.436Z"
 }
