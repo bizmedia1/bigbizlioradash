@@ -1026,7 +1026,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-26T03:27:25.246Z"
+    },
+    {
+      "id": "nail-couture:brand-nail-couture-2026-12-26",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 280.84,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-26T03:27:34.291Z"
     }
   ],
-  "updatedAt": "2026-12-26T03:27:25.246Z"
+  "updatedAt": "2026-12-26T03:27:34.291Z"
 }
