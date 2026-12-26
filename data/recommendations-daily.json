@@ -1,7 +1,23 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "reward": 350,
   "recommendations": {
+    "brand-chrysler": {
+      "creatorId": "brand-chrysler",
+      "creatorName": "Chrysler",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "300 Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp"
+        },
+        {
+          "name": "Pacifica Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
+        }
+      ]
+    },
     "brand-dodge": {
       "creatorId": "brand-dodge",
       "creatorName": "Dodge",
@@ -15,38 +31,6 @@
         {
           "name": "Dodge Hornet GT Plus",
           "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-urban-chic": {
-      "creatorId": "brand-urban-chic",
-      "creatorName": "Urban Chic",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Men Check Shirt",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
-        },
-        {
-          "name": "White Faux Leather Backpack",
-          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-samsung": {
-      "creatorId": "brand-samsung",
-      "creatorName": "Samsung",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Samsung Galaxy S7",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
-        },
-        {
-          "name": "Samsung Galaxy S8",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
         }
       ]
     },
@@ -66,22 +50,38 @@
         }
       ]
     },
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "brand-urban-chic": {
+      "creatorId": "brand-urban-chic",
+      "creatorName": "Urban Chic",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+          "name": "Men Check Shirt",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
         },
         {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+          "name": "White Faux Leather Backpack",
+          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-off-white": {
+      "creatorId": "brand-off-white",
+      "creatorName": "Off White",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Sports Sneakers Off White & Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+        },
+        {
+          "name": "Sports Sneakers Off White Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-24T23:02:13.666Z"
+  "updatedAt": "2026-12-26T03:32:44.031Z"
 }
