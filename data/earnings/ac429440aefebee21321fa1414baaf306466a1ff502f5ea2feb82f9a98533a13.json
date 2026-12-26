@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 12600,
+    "leisure": 12950,
     "video": 0,
-    "total": 12600
+    "total": 12950
   },
   "transactions": [
     {
@@ -366,7 +366,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-26T23:36:49.816Z"
+    },
+    {
+      "id": "product-recommendation-brand-fashion-shades:1798328212687",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-26T23:36:53.260Z"
     }
   ],
-  "updatedAt": "2026-12-26T23:36:49.816Z"
+  "updatedAt": "2026-12-26T23:36:53.260Z"
 }
