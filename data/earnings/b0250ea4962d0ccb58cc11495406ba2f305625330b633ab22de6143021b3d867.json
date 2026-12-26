@@ -1106,7 +1106,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-26T09:17:25.740Z"
+    },
+    {
+      "id": "dolce-gabbana:brand-dolce-gabbana-2026-12-26",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 264.51,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-26T09:17:35.557Z"
     }
   ],
-  "updatedAt": "2026-12-26T09:17:25.740Z"
+  "updatedAt": "2026-12-26T09:17:35.557Z"
 }
