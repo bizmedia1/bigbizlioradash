@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1600,
+    "leisure": 1950,
     "video": 3750,
-    "total": 5350
+    "total": 5700
   },
   "transactions": [
     {
@@ -816,7 +816,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-26T03:23:07.704Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1798255391739",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-26T03:23:12.811Z"
     }
   ],
-  "updatedAt": "2026-12-26T03:23:07.704Z"
+  "updatedAt": "2026-12-26T03:23:12.811Z"
 }
