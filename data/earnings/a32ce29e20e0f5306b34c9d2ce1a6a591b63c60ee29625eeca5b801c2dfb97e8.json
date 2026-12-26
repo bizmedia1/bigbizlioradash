@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 1250,
+    "leisure": 1600,
     "video": 3750,
-    "total": 5000
+    "total": 5350
   },
   "transactions": [
     {
@@ -806,7 +806,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-24T23:09:06.571Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1798255385341",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-26T03:23:07.704Z"
     }
   ],
-  "updatedAt": "2026-12-24T23:09:06.571Z"
+  "updatedAt": "2026-12-26T03:23:07.704Z"
 }
