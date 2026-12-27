@@ -1436,7 +1436,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:11:53.481Z"
+    },
+    {
+      "id": "comfort-trends:brand-comfort-trends-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 370.63,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:12:05.664Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:11:53.481Z"
+  "updatedAt": "2026-12-27T03:12:05.664Z"
 }
