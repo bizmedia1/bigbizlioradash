@@ -1176,7 +1176,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-27T11:11:54.084Z"
+    },
+    {
+      "id": "product-recommendation-brand-realme:1798369905987",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T11:12:05.682Z"
     }
   ],
-  "updatedAt": "2026-12-27T11:11:54.084Z"
+  "updatedAt": "2026-12-27T11:12:05.682Z"
 }
