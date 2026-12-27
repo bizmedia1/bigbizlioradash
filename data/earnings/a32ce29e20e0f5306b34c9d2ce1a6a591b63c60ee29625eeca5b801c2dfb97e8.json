@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
+    "leisure": 3200,
     "video": 3750,
-    "total": 6600
+    "total": 6950
   },
   "transactions": [
     {
@@ -1166,7 +1166,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-27T03:05:17.446Z"
+    },
+    {
+      "id": "product-recommendation-brand-fashion-shades:1798340723750",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:05:24.638Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:05:17.446Z"
+  "updatedAt": "2026-12-27T03:05:24.638Z"
 }
