@@ -1206,7 +1206,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-27T03:05:45.799Z"
+    },
+    {
+      "id": "calvin-klein:brand-calvin-klein-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 268.97,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:07:15.008Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:05:45.799Z"
+  "updatedAt": "2026-12-27T03:07:15.008Z"
 }
