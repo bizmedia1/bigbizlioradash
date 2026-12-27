@@ -1486,7 +1486,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:12:55.535Z"
+    },
+    {
+      "id": "fashion-co:brand-fashion-co-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 384.97,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:13:05.455Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:12:55.535Z"
+  "updatedAt": "2026-12-27T03:13:05.455Z"
 }
