@@ -1526,7 +1526,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:13:39.033Z"
+    },
+    {
+      "id": "fashion-shades:brand-fashion-shades-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 265.73,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:13:50.552Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:13:39.033Z"
+  "updatedAt": "2026-12-27T03:13:50.552Z"
 }
