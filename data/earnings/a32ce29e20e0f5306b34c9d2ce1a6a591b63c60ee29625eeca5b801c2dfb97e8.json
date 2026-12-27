@@ -1546,7 +1546,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:14:02.223Z"
+    },
+    {
+      "id": "fashion-trends:brand-fashion-trends-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 393.63,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:14:14.677Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:14:02.223Z"
+  "updatedAt": "2026-12-27T03:14:14.677Z"
 }
