@@ -1506,7 +1506,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:13:18.355Z"
+    },
+    {
+      "id": "fashion-fun:brand-fashion-fun-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 426.77,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:13:28.817Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:13:18.355Z"
+  "updatedAt": "2026-12-27T03:13:28.817Z"
 }
