@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3200,
+    "leisure": 3550,
     "video": 3750,
-    "total": 6950
+    "total": 7300
   },
   "transactions": [
     {
@@ -1176,7 +1176,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-27T03:05:24.638Z"
+    },
+    {
+      "id": "product-recommendation-brand-oppo:1798340730699",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:05:31.666Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:05:24.638Z"
+  "updatedAt": "2026-12-27T03:05:31.666Z"
 }
