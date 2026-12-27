@@ -1226,7 +1226,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:07:25.332Z"
+    },
+    {
+      "id": "chanel:brand-chanel-2026-12-27",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 488.03,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T03:07:35.713Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:07:25.332Z"
+  "updatedAt": "2026-12-27T03:07:35.713Z"
 }
