@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 4800,
+    "leisure": 5000,
     "video": 3750,
-    "total": 8550
+    "total": 8750
   },
   "transactions": [
     {
@@ -1596,7 +1596,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T00:38:21.995Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1798418305634",
+      "type": "leisure",
+      "amount": 200,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:38:27.681Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:38:21.995Z"
+  "updatedAt": "2026-12-28T00:38:27.681Z"
 }
