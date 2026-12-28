@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 10350,
+    "leisure": 10700,
     "video": 0,
-    "total": 10350
+    "total": 10700
   },
   "transactions": [
     {
@@ -1316,7 +1316,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T07:33:46.937Z"
+    },
+    {
+      "id": "product-recommendation-brand-fashion-shades:1798443211520",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T07:33:50.643Z"
     }
   ],
-  "updatedAt": "2026-12-28T07:33:46.937Z"
+  "updatedAt": "2026-12-28T07:33:50.643Z"
 }
