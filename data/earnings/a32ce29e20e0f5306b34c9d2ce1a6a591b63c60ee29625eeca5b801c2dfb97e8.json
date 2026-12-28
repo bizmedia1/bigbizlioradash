@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5350,
+    "leisure": 5700,
     "video": 3750,
-    "total": 9100
+    "total": 9450
   },
   "transactions": [
     {
@@ -2046,7 +2046,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T23:17:43.706Z"
+    },
+    {
+      "id": "product-recommendation-brand-annibale-colombo:1798499869166",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T23:17:50.855Z"
     }
   ],
-  "updatedAt": "2026-12-28T23:17:43.706Z"
+  "updatedAt": "2026-12-28T23:17:50.855Z"
 }
