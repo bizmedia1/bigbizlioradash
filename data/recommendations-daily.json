@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "reward": 350,
   "recommendations": {
-    "brand-apple": {
-      "creatorId": "brand-apple",
-      "creatorName": "Apple",
-      "profileImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+    "brand-vivo": {
+      "creatorId": "brand-vivo",
+      "creatorName": "Vivo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Apple MacBook Pro 14 Inch Space Grey",
-          "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+          "name": "Vivo S1",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
         },
         {
-          "name": "Apple Airpods",
-          "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+          "name": "Vivo V9",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
         }
       ]
     },
@@ -34,54 +34,54 @@
         }
       ]
     },
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "brand-chrysler": {
+      "creatorId": "brand-chrysler",
+      "creatorName": "Chrysler",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+          "name": "300 Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp"
         },
         {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+          "name": "Pacifica Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
         }
       ]
     },
-    "brand-samsung": {
-      "creatorId": "brand-samsung",
-      "creatorName": "Samsung",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+    "brand-urban-chic": {
+      "creatorId": "brand-urban-chic",
+      "creatorName": "Urban Chic",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Samsung Galaxy S7",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
+          "name": "Men Check Shirt",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
         },
         {
-          "name": "Samsung Galaxy S8",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+          "name": "White Faux Leather Backpack",
+          "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
         }
       ]
     },
-    "brand-realme": {
-      "creatorId": "brand-realme",
-      "creatorName": "Realme",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+    "brand-rolex": {
+      "creatorId": "brand-rolex",
+      "creatorName": "Rolex",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Realme C35",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+          "name": "Rolex Cellini Date Black Dial",
+          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
         },
         {
-          "name": "Realme X",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+          "name": "Rolex Cellini Moonphase",
+          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-26T23:36:31.067Z"
+  "updatedAt": "2026-12-28T00:37:48.846Z"
 }
