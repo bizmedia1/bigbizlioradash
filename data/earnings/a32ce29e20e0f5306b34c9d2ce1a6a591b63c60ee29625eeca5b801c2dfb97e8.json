@@ -2006,7 +2006,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:47:33.952Z"
+    },
+    {
+      "id": "generic-motors:brand-generic-motors-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 381.45,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:47:44.135Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:47:33.952Z"
+  "updatedAt": "2026-12-28T00:47:44.135Z"
 }
