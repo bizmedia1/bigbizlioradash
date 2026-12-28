@@ -1516,7 +1516,27 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T07:38:23.211Z"
+    },
+    {
+      "id": "fashion-co:brand-fashion-co-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 452.78,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T07:38:36.335Z"
+    },
+    {
+      "id": "essence:brand-essence-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 263.1,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T07:38:36.346Z"
     }
   ],
-  "updatedAt": "2026-12-28T07:38:23.211Z"
+  "updatedAt": "2026-12-28T07:38:36.346Z"
 }
