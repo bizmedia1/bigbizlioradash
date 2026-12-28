@@ -1966,7 +1966,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:46:46.088Z"
+    },
+    {
+      "id": "furniture-co:brand-furniture-co-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 446.26,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:46:55.560Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:46:46.088Z"
+  "updatedAt": "2026-12-28T00:46:55.560Z"
 }
