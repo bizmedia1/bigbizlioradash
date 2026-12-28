@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14700,
+    "leisure": 15050,
     "video": 0,
-    "total": 14700
+    "total": 15050
   },
   "transactions": [
     {
@@ -426,7 +426,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T10:30:02.033Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1798453806767",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T10:30:07.959Z"
     }
   ],
-  "updatedAt": "2026-12-28T10:30:02.033Z"
+  "updatedAt": "2026-12-28T10:30:07.959Z"
 }
