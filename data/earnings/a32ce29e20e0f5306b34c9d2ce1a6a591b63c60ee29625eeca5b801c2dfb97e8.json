@@ -1976,7 +1976,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:46:55.560Z"
+    },
+    {
+      "id": "vaseline:brand-vaseline-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 416.76,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:47:05.899Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:46:55.560Z"
+  "updatedAt": "2026-12-28T00:47:05.899Z"
 }
