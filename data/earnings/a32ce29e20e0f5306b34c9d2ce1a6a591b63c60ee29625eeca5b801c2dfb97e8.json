@@ -1946,7 +1946,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:46:26.480Z"
+    },
+    {
+      "id": "fashion-timepieces:brand-fashion-timepieces-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 320.98,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:46:36.041Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:46:26.480Z"
+  "updatedAt": "2026-12-28T00:46:36.041Z"
 }
