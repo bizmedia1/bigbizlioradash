@@ -1606,7 +1606,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T00:38:27.681Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1798418312212",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:38:34.501Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:38:27.681Z"
+  "updatedAt": "2026-12-28T00:38:34.501Z"
 }
