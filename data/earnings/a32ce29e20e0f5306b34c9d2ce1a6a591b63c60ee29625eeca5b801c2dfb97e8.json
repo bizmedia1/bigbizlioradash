@@ -1656,7 +1656,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:41:35.716Z"
+    },
+    {
+      "id": "fashionista:brand-fashionista-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 444.22,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:41:45.628Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:41:35.716Z"
+  "updatedAt": "2026-12-28T00:41:45.628Z"
 }
