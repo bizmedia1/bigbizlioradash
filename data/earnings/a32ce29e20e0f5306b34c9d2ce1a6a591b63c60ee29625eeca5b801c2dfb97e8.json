@@ -1636,7 +1636,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:41:16.440Z"
+    },
+    {
+      "id": "dior:brand-dior-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 343.64,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:41:25.034Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:41:16.440Z"
+  "updatedAt": "2026-12-28T00:41:25.034Z"
 }
