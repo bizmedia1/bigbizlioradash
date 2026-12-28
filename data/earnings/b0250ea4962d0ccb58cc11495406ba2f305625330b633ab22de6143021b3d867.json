@@ -1486,7 +1486,37 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T07:37:37.095Z"
+    },
+    {
+      "id": "annibale-colombo:brand-annibale-colombo-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 410.84,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T07:38:23.177Z"
+    },
+    {
+      "id": "calvin-klein:brand-calvin-klein-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 403.78,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T07:38:23.194Z"
+    },
+    {
+      "id": "classic-wear:brand-classic-wear-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 256.27,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T07:38:23.211Z"
     }
   ],
-  "updatedAt": "2026-12-28T07:37:37.095Z"
+  "updatedAt": "2026-12-28T07:38:23.211Z"
 }
