@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 6050,
+    "leisure": 6250,
     "video": 3750,
-    "total": 9800
+    "total": 10000
   },
   "transactions": [
     {
@@ -2066,7 +2066,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T23:17:59.481Z"
+    },
+    {
+      "id": "product-recommendation-brand-realme:1798499885766",
+      "type": "leisure",
+      "amount": 200,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T23:18:07.793Z"
     }
   ],
-  "updatedAt": "2026-12-28T23:17:59.481Z"
+  "updatedAt": "2026-12-28T23:18:07.793Z"
 }
