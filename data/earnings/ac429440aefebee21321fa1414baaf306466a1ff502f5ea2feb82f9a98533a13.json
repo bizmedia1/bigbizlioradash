@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14000,
+    "leisure": 14350,
     "video": 0,
-    "total": 14000
+    "total": 14350
   },
   "transactions": [
     {
@@ -406,7 +406,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-26T23:37:16.488Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1798453796315",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T10:29:57.297Z"
     }
   ],
-  "updatedAt": "2026-12-26T23:37:16.488Z"
+  "updatedAt": "2026-12-28T10:29:57.297Z"
 }
