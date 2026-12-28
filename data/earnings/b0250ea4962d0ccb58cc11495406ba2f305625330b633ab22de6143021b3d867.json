@@ -1576,7 +1576,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-28T23:08:23.479Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1798499288181",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 350,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T23:08:27.088Z"
     }
   ],
-  "updatedAt": "2026-12-28T23:08:23.479Z"
+  "updatedAt": "2026-12-28T23:08:27.088Z"
 }
