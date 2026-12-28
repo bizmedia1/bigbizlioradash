@@ -1906,7 +1906,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T00:45:48.346Z"
+    },
+    {
+      "id": "fashion-express:brand-fashion-express-2026-12-28",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 287.34,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:45:55.894Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:45:48.346Z"
+  "updatedAt": "2026-12-28T00:45:55.894Z"
 }
