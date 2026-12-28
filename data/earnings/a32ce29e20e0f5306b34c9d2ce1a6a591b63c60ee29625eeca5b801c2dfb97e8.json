@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3750,
+    "leisure": 4100,
     "video": 3750,
-    "total": 7500
+    "total": 7850
   },
   "transactions": [
     {
@@ -1566,7 +1566,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-27T03:14:28.737Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1798418287766",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T00:38:11.640Z"
     }
   ],
-  "updatedAt": "2026-12-27T03:14:28.737Z"
+  "updatedAt": "2026-12-28T00:38:11.640Z"
 }
