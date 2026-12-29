@@ -3056,7 +3056,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T23:47:45.664Z"
+    },
+    {
+      "id": "knoll:brand-knoll-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 463.59,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T23:47:56.311Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:47:45.664Z"
+  "updatedAt": "2026-12-29T23:47:56.311Z"
 }
