@@ -2,9 +2,9 @@
   "email": "christabelamulum161@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 6250,
+    "leisure": 6600,
     "video": 3750,
-    "total": 10000
+    "total": 10350
   },
   "transactions": [
     {
@@ -2566,7 +2566,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T23:27:07.718Z"
+    },
+    {
+      "id": "product-recommendation-brand-nike:1798587557026",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T23:39:19.379Z"
     }
   ],
-  "updatedAt": "2026-12-28T23:27:07.718Z"
+  "updatedAt": "2026-12-29T23:39:19.379Z"
 }
