@@ -3016,7 +3016,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T23:47:07.054Z"
+    },
+    {
+      "id": "gigabyte:brand-gigabyte-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 320.13,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T23:47:17.543Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:47:07.054Z"
+  "updatedAt": "2026-12-29T23:47:17.543Z"
 }
