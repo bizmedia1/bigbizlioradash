@@ -2806,7 +2806,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T23:43:44.155Z"
+    },
+    {
+      "id": "elegance-collection:brand-elegance-collection-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 399.73,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T23:43:54.587Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:43:44.155Z"
+  "updatedAt": "2026-12-29T23:43:54.587Z"
 }
