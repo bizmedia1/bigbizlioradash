@@ -2816,7 +2816,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T23:43:54.587Z"
+    },
+    {
+      "id": "bath-trends:brand-bath-trends-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 483.54,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T23:44:04.096Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:43:54.587Z"
+  "updatedAt": "2026-12-29T23:44:04.096Z"
 }
