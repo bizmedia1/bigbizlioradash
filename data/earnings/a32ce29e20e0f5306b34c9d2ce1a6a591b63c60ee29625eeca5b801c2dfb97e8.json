@@ -3076,7 +3076,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T23:48:06.201Z"
+    },
+    {
+      "id": "longines:brand-longines-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 396.44,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T23:48:14.711Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:48:06.201Z"
+  "updatedAt": "2026-12-29T23:48:14.711Z"
 }
