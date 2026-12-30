@@ -1936,7 +1936,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:11:35.475Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 376.65,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:11:44.239Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:11:35.475Z"
+  "updatedAt": "2026-12-30T05:11:44.240Z"
 }
