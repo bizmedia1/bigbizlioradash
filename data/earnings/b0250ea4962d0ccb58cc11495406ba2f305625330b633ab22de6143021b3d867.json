@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 12500,
+    "leisure": 12850,
     "video": 0,
-    "total": 12500
+    "total": 12850
   },
   "transactions": [
     {
@@ -1826,7 +1826,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-28T23:13:10.051Z"
+    },
+    {
+      "id": "product-recommendation-brand-nike:1798607392550",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:10:10.827Z"
     }
   ],
-  "updatedAt": "2026-12-28T23:13:10.051Z"
+  "updatedAt": "2026-12-30T05:10:10.827Z"
 }
