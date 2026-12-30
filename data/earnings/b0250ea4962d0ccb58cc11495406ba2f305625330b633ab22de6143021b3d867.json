@@ -2116,7 +2116,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:14:22.332Z"
+    },
+    {
+      "id": "chrysler:brand-chrysler-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 321.67,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:15:41.139Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:14:22.332Z"
+  "updatedAt": "2026-12-30T05:15:41.139Z"
 }
