@@ -2106,7 +2106,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:14:13.817Z"
+    },
+    {
+      "id": "chic-cosmetics:brand-chic-cosmetics-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 339.04,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:14:22.332Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:14:13.817Z"
+  "updatedAt": "2026-12-30T05:14:22.332Z"
 }
