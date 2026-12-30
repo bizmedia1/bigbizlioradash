@@ -1976,7 +1976,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:12:10.987Z"
+    },
+    {
+      "id": "dodge:brand-dodge-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 405.57,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:12:21.784Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:12:10.987Z"
+  "updatedAt": "2026-12-30T05:12:21.784Z"
 }
