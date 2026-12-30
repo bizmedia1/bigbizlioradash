@@ -1986,7 +1986,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:12:21.784Z"
+    },
+    {
+      "id": "gadgetmaster:brand-gadgetmaster-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 450.1,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:12:30.897Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:12:21.784Z"
+  "updatedAt": "2026-12-30T05:12:30.897Z"
 }
