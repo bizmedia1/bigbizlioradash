@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 12850,
+    "leisure": 13200,
     "video": 0,
-    "total": 12850
+    "total": 13200
   },
   "transactions": [
     {
@@ -1836,7 +1836,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-30T05:10:10.827Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1798607396311",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:10:14.352Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:10:10.827Z"
+  "updatedAt": "2026-12-30T05:10:14.352Z"
 }
