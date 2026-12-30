@@ -1,36 +1,52 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "reward": 350,
   "recommendations": {
-    "brand-nike": {
-      "creatorId": "brand-nike",
-      "creatorName": "Nike",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+    "brand-chrysler": {
+      "creatorId": "brand-chrysler",
+      "creatorName": "Chrysler",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Nike Air Jordan 1 Red And Black",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+          "name": "300 Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp"
         },
         {
-          "name": "Nike Baseball Cleats",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
+          "name": "Pacifica Touring",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
         }
       ]
     },
-    "brand-rolex": {
-      "creatorId": "brand-rolex",
-      "creatorName": "Rolex",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+    "brand-realme": {
+      "creatorId": "brand-realme",
+      "creatorName": "Realme",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Rolex Cellini Date Black Dial",
-          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
+          "name": "Realme C35",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
         },
         {
-          "name": "Rolex Cellini Moonphase",
-          "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
+          "name": "Realme X",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-apple": {
+      "creatorId": "brand-apple",
+      "creatorName": "Apple",
+      "profileImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Apple MacBook Pro 14 Inch Space Grey",
+          "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+        },
+        {
+          "name": "Apple Airpods",
+          "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
         }
       ]
     },
@@ -50,38 +66,22 @@
         }
       ]
     },
-    "brand-annibale-colombo": {
-      "creatorId": "brand-annibale-colombo",
-      "creatorName": "Annibale Colombo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+    "brand-fashion-shades": {
+      "creatorId": "brand-fashion-shades",
+      "creatorName": "Fashion Shades",
+      "profileImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Annibale Colombo Bed",
-          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+          "name": "Black Sun Glasses",
+          "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
         },
         {
-          "name": "Annibale Colombo Sofa",
-          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
-        },
-        {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+          "name": "Classic Sun Glasses",
+          "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-29T23:39:04.639Z"
+  "updatedAt": "2026-12-30T23:07:03.126Z"
 }
