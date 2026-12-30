@@ -2046,7 +2046,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:13:16.941Z"
+    },
+    {
+      "id": "essence:brand-essence-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 408.71,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:13:27.625Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:13:16.941Z"
+  "updatedAt": "2026-12-30T05:13:27.625Z"
 }
