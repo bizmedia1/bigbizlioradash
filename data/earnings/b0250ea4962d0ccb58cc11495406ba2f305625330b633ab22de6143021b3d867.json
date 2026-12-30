@@ -2016,7 +2016,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-30T05:12:49.169Z"
+    },
+    {
+      "id": "calvin-klein:brand-calvin-klein-2026-12-30",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 376.76,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T05:12:58.506Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:12:49.169Z"
+  "updatedAt": "2026-12-30T05:12:58.506Z"
 }
