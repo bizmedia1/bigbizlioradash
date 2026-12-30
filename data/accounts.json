@@ -1913,5 +1913,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "kaksks@gmail.com": {
+    "fullName": "KAKA’S’s jaksn",
+    "email": "kaksks@gmail.com",
+    "country": "NG",
+    "phone": "08111616181",
+    "passwordSalt": "41d0d5d5353cee9029cc7cdb584ee481",
+    "passwordHash": "b2bcfc25100c54f7ebdf391edeb65de719f82eccf79167c1bafc584898f9a9c0012e7dca2541a30d9a90ed8d0168f87a5b811d7d1de4e5c1b5c8802fcfe7467e",
+    "profileImage": "",
+    "createdAt": "2026-12-30T23:07:00.512Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
