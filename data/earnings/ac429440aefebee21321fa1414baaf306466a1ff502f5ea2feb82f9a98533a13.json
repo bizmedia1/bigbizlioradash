@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 19950,
+    "leisure": 20300,
     "video": 0,
-    "total": 19950
+    "total": 20300
   },
   "transactions": [
     {
@@ -576,7 +576,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-31T08:01:21.924Z"
+    },
+    {
+      "id": "product-recommendation-brand-apple:1798704085759",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-31T08:01:26.267Z"
     }
   ],
-  "updatedAt": "2026-12-31T08:01:21.924Z"
+  "updatedAt": "2026-12-31T08:01:26.267Z"
 }
