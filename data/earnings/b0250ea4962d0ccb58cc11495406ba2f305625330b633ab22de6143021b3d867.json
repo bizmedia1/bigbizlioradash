@@ -2356,7 +2356,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-31T22:28:35.533Z"
+    },
+    {
+      "id": "annibale-colombo:brand-annibale-colombo-2026-12-31",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 271.04,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-31T22:28:44.649Z"
     }
   ],
-  "updatedAt": "2026-12-31T22:28:35.533Z"
+  "updatedAt": "2026-12-31T22:28:44.649Z"
 }
