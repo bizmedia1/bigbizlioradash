@@ -1930,5 +1930,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "dorcadolumor@gmail.com": {
+    "fullName": "Olumor dorcas",
+    "email": "dorcadolumor@gmail.com",
+    "country": "NG",
+    "phone": "09058765395",
+    "passwordSalt": "820ffafbdcdf4f603b7eef2c2be9050e",
+    "passwordHash": "62045559f0bef2598d9a64e8cc3c6084f9c85baebd37dc2746c09d8baccaa8a34ea8f026837a504d4f53cc29693478da1e1abf8bf79318936e9e33b03e6aa16b",
+    "profileImage": "",
+    "createdAt": "2026-12-31T10:51:17.588Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
