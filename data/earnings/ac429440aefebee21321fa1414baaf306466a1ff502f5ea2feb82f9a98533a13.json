@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 22050,
+    "leisure": 22400,
     "video": 0,
-    "total": 22050
+    "total": 22400
   },
   "transactions": [
     {
@@ -636,7 +636,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2027-01-01T11:23:17.469Z"
+    },
+    {
+      "id": "product-recommendation-brand-nike:1798802602104",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-01T11:23:22.944Z"
     }
   ],
-  "updatedAt": "2027-01-01T11:23:17.469Z"
+  "updatedAt": "2027-01-01T11:23:22.944Z"
 }
