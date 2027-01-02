@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 15350,
+    "leisure": 15700,
     "video": 0,
-    "total": 15350
+    "total": 15700
   },
   "transactions": [
     {
@@ -2536,7 +2536,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2027-01-02T08:43:40.398Z"
+    },
+    {
+      "id": "product-recommendation-brand-apple:1798879423001",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:43:43.390Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:43:40.398Z"
+  "updatedAt": "2027-01-02T08:43:43.390Z"
 }
