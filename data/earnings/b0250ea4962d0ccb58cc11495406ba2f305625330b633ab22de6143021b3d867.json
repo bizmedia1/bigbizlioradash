@@ -2616,7 +2616,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2027-01-02T08:45:25.218Z"
+    },
+    {
+      "id": "fashion-gold:brand-fashion-gold-2027-01-02",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 284.73,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:45:33.882Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:45:25.218Z"
+  "updatedAt": "2027-01-02T08:45:33.882Z"
 }
