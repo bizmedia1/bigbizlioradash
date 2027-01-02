@@ -2,9 +2,9 @@
   "email": "ejimugwoukie08@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 15000,
+    "leisure": 15350,
     "video": 0,
-    "total": 15000
+    "total": 15350
   },
   "transactions": [
     {
@@ -2526,7 +2526,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-31T22:31:39.411Z"
+    },
+    {
+      "id": "product-recommendation-brand-annibale-colombo:1798879419683",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:43:40.398Z"
     }
   ],
-  "updatedAt": "2026-12-31T22:31:39.411Z"
+  "updatedAt": "2027-01-02T08:43:40.398Z"
 }
