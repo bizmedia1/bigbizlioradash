@@ -2746,7 +2746,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2027-01-02T08:47:27.780Z"
+    },
+    {
+      "id": "attitude:brand-attitude-2027-01-02",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 490.96,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:47:37.004Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:47:27.780Z"
+  "updatedAt": "2027-01-02T08:47:37.004Z"
 }
