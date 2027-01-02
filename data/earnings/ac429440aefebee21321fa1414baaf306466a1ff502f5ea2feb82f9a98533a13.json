@@ -2,9 +2,9 @@
   "email": "akeredolualia909@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 22750,
+    "leisure": 23100,
     "video": 0,
-    "total": 22750
+    "total": 23100
   },
   "transactions": [
     {
@@ -656,7 +656,17 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2027-01-01T11:23:32.756Z"
+    },
+    {
+      "id": "product-recommendation-brand-annibale-colombo:1798883358922",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T09:49:19.601Z"
     }
   ],
-  "updatedAt": "2027-01-01T11:23:32.756Z"
+  "updatedAt": "2027-01-02T09:49:19.601Z"
 }
