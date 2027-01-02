@@ -2726,7 +2726,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2027-01-02T08:47:07.804Z"
+    },
+    {
+      "id": "beats:brand-beats-2027-01-02",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 359.3,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:47:16.989Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:47:07.805Z"
+  "updatedAt": "2027-01-02T08:47:16.989Z"
 }
