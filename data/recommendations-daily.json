@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "reward": 350,
   "recommendations": {
     "brand-annibale-colombo": {
@@ -18,35 +18,19 @@
         }
       ]
     },
-    "brand-dodge": {
-      "creatorId": "brand-dodge",
-      "creatorName": "Dodge",
-      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+    "brand-apple": {
+      "creatorId": "brand-apple",
+      "creatorName": "Apple",
+      "profileImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Charger SXT RWD",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+          "name": "Apple MacBook Pro 14 Inch Space Grey",
+          "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
         },
         {
-          "name": "Dodge Hornet GT Plus",
-          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-oppo": {
-      "creatorId": "brand-oppo",
-      "creatorName": "Oppo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Oppo A57",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
-        },
-        {
-          "name": "Oppo F19 Pro Plus",
-          "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+          "name": "Apple Airpods",
+          "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
         }
       ]
     },
@@ -66,22 +50,38 @@
         }
       ]
     },
-    "brand-fashion-shades": {
-      "creatorId": "brand-fashion-shades",
-      "creatorName": "Fashion Shades",
-      "profileImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+    "brand-realme": {
+      "creatorId": "brand-realme",
+      "creatorName": "Realme",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
       "reward": 350,
       "products": [
         {
-          "name": "Black Sun Glasses",
-          "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+          "name": "Realme C35",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
         },
         {
-          "name": "Classic Sun Glasses",
-          "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+          "name": "Realme X",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-off-white": {
+      "creatorId": "brand-off-white",
+      "creatorName": "Off White",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Sports Sneakers Off White & Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+        },
+        {
+          "name": "Sports Sneakers Off White Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
         }
       ]
     }
   },
-  "updatedAt": "2027-01-01T01:06:58.225Z"
+  "updatedAt": "2027-01-02T08:44:01.583Z"
 }
