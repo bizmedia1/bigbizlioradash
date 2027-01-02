@@ -2716,7 +2716,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2027-01-02T08:46:58.833Z"
+    },
+    {
+      "id": "casual-comfort:brand-casual-comfort-2027-01-02",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 435.79,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:47:07.804Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:46:58.833Z"
+  "updatedAt": "2027-01-02T08:47:07.805Z"
 }
