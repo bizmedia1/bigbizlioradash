@@ -2646,7 +2646,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2027-01-02T08:45:53.835Z"
+    },
+    {
+      "id": "fashion-diva:brand-fashion-diva-2027-01-02",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 495.17,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:46:03.287Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:45:53.835Z"
+  "updatedAt": "2027-01-02T08:46:03.287Z"
 }
