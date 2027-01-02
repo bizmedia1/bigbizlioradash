@@ -2666,7 +2666,17 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2027-01-02T08:46:12.006Z"
+    },
+    {
+      "id": "dell:brand-dell-2027-01-02",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 489.54,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2027-01-02T08:46:21.867Z"
     }
   ],
-  "updatedAt": "2027-01-02T08:46:12.006Z"
+  "updatedAt": "2027-01-02T08:46:21.867Z"
 }
